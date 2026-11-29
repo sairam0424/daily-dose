@@ -1,0 +1,24 @@
+{
+  "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2611.34934",
+  "date": "2026-11-29",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ],
+  "interest_score": 7,
+  "why_read": "A substantive AI-safety methodology paper showing that measured detection rates for a monitoring system vary wildly depending on how adversarial test cases are generated, which is an important caution for anyone evaluating AI safety claims.",
+  "analysis": "This paper studies how AI safety monitors, which flag dangerous behavior from AI agents, are evaluated using simulated attack transcripts meant to represent real misbehavior. The authors find that the measured failure rate of a real OpenAI monitor varies enormously, from 0.5% to over 20%, just based on which attack-generation method and optimization level was used to create test cases. This is an important methodological warning: evaluations using weak or unoptimized attacks can give false confidence that a safety monitor is robust. It's a technically careful and practically important contribution to how the AI safety community should think about evaluating detection systems before deployment.",
+  "authors": [
+    "Charlie Griffin",
+    "Oliver Makins",
+    "Asa Cooper Stickland",
+    "Alessandro Abate",
+    "Yarin Gal",
+    "Abby D'Cruz",
+    "Xander Davies"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Marvisak/VIctory",
+  "source": "github",
+  "url": "https://github.com/Marvisak/VIctory",
+  "date": "2026-11-29",
+  "tags": [
+    "Rust"
+  ],
+  "interest_score": 4,
+  "why_read": "A community reverse-engineering effort to run an unreleased game's Xbox build on PC, more notable as a cultural/legal curiosity than a deep technical resource given minimal description.",
+  "analysis": "This repository claims to be an attempt to run GTA VI, a highly anticipated game, on PC via some kind of compatibility layer, written in Rust. There's very little real technical description provided beyond the title, so it's hard to assess the actual engineering depth or legitimacy. Given the game hasn't been released for PC, this likely involves reverse-engineering an Xbox build, which raises both technical interest and questionable legal/legitimacy concerns. The high star count suggests hype rather than confirmed technical substance.",
+  "authors": [],
+  "stars": 14177,
+  "image_url": "https://opengraph.githubassets.com/3a1b3d6223ff8b68ed077ea1bfff979f6d5c78d4da04ad016cd672442931375a/Marvisak/VIctory",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

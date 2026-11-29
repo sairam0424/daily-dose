@@ -1,0 +1,20 @@
+{
+  "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2611.34942",
+  "date": "2026-11-29",
+  "tags": [
+    "cs.NI",
+    "cs.AI",
+    "eess.SP"
+  ],
+  "interest_score": 5,
+  "why_read": "A solid but narrow systems paper on adapting learned physical-layer communication models to new wireless channel conditions efficiently.",
+  "analysis": "This paper studies autoencoder-based end-to-end wireless communication systems, where neural networks replace traditional modulation and coding blocks. The authors show that models trained only on simple noise channels fail badly under more realistic fading conditions, and propose a transfer-learning method that fine-tunes only a small subset of layers to adapt quickly and cheaply. This is a practical contribution to AI-native wireless systems research, relevant mainly to specialists in signal processing and telecom engineering. The result, that partial fine-tuning can approach full retraining performance while saving compute, is a believable and useful efficiency finding.",
+  "authors": [
+    "Yalin E. Sagduyu",
+    "Tugba Erpek"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

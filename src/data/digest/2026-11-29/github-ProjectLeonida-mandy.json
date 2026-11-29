@@ -1,0 +1,16 @@
+{
+  "title": "ProjectLeonida/mandy",
+  "source": "github",
+  "url": "https://github.com/ProjectLeonida/mandy",
+  "date": "2026-11-29",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 4,
+  "why_read": "A related sibling project in the same GTA VI PC-porting effort, with Python as the primary language suggesting a different architectural approach from the Rust-based forks.",
+  "analysis": "This repository describes itself as a continuation of a previous project called Leonida, aimed at creating an interface to port an Xbox version of GTA VI to PC. The use of Python as the primary language, versus Rust in the sibling repos, suggests this handles a different layer of the problem, possibly tooling or orchestration. There's minimal technical detail provided about how the port actually works. Like its sibling repos, the real-world legality and completeness of such a project before the game's official PC release remain uncertain.",
+  "authors": [],
+  "stars": 3282,
+  "image_url": "https://opengraph.githubassets.com/1a89c3f0b80e311e1ae556d1c8dbe75b77fe98b9bbb8068f64716d2126b096d5/ProjectLeonida/mandy",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

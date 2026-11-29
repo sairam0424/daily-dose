@@ -1,0 +1,16 @@
+{
+  "title": "trustno1-coder/VIctory-NVIDIA",
+  "source": "github",
+  "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+  "date": "2026-11-29",
+  "tags": [
+    "Rust"
+  ],
+  "interest_score": 4,
+  "why_read": "A fork tuning a GTA VI Xbox-to-PC compatibility layer for NVIDIA GPUs, interesting as reverse-engineering trivia but light on verifiable technical depth.",
+  "analysis": "This repository is a variant of the VIctory project specifically tuned for NVIDIA RTX graphics cards, claiming specific framerates and DLSS settings for an unreleased game running via some compatibility layer. It provides concrete performance numbers like 26-30 fps on an RTX 5070, which is unusually specific for what appears to be a reverse-engineered or emulated environment. The description notes it's built by combining many other repositories rather than being original engineering. Given the game is not out on PC, this sits in a legally and factually murky area that limits how seriously to weigh its technical claims.",
+  "authors": [],
+  "stars": 7057,
+  "image_url": "https://opengraph.githubassets.com/b6690f171cb3809f633f8b64acc19a2c6fd7f500dda40ee252e6c6e909ad13fc/trustno1-coder/VIctory-NVIDIA",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

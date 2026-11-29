@@ -1,0 +1,15 @@
+{
+  "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+  "source": "hn",
+  "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "date": "2026-11-29",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A direct empirical look at how prompt framing affects an AI coding agent's behavior is genuinely useful for anyone building or using these tools.",
+  "analysis": "This is apparently a study examining whether the way a task is phrased or framed changes how Claude Code, an AI coding assistant, approaches and solves problems. This matters because prompt engineering and task framing effects are underexplored yet practically important for developers relying on AI agents for real work. If it's a careful empirical study rather than anecdote, it could offer actionable guidance on how to phrase requests for better results. The high engagement suggests it sparked substantive discussion among practitioners who use these tools daily.",
+  "authors": [
+    "abedelez"
+  ],
+  "hn_id": 50676390,
+  "points": 917
+}

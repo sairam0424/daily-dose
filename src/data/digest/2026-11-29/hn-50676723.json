@@ -1,0 +1,16 @@
+{
+  "title": "Audible removes download option for purchased audiobooks",
+  "source": "hn",
+  "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+  "date": "2026-11-29",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "A concrete, consumer-facing DRM/ownership controversy that engineers care about because it illustrates how 'buying' digital media rarely means owning it.",
+  "analysis": "Audible apparently removed the ability to download purchased audiobook files locally, forcing users to stream through its app instead. This is a classic digital-rights-management story about the gap between purchasing and owning digital goods. It matters to engineers because it touches on DRM design, user rights, and the tradeoffs platforms make between piracy prevention and customer trust. The high comment count suggests a lively debate about alternatives like audiobook rippers and legal recourse.",
+  "authors": [
+    "DeepLogin"
+  ],
+  "hn_id": 50676723,
+  "points": 1098,
+  "favicon_url": "https://consumerrights.wiki/images/favicon-96x96.png"
+}

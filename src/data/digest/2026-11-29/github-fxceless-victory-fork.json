@@ -1,0 +1,15 @@
+{
+  "title": "fxceless/victory-fork",
+  "source": "github",
+  "url": "https://github.com/fxceless/victory-fork",
+  "date": "2026-11-29",
+  "tags": [
+    "Rust"
+  ],
+  "interest_score": 3,
+  "why_read": "Another fork in the same cluster of GTA VI Xbox-compatibility projects, offering little additional technical detail beyond being 'work in progress'.",
+  "analysis": "This is yet another fork of the same VIctory project aimed at getting an Xbox Series title to run on Windows PC, explicitly noted as work-in-progress. The description is sparse and doesn't explain the underlying technique, such as whether it's emulation, API translation, or something else. Given three near-identical repos in this batch, the digest value of including multiple forks is low beyond noting the phenomenon itself.",
+  "authors": [],
+  "stars": 3386,
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

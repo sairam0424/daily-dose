@@ -1,0 +1,17 @@
+{
+  "title": "Silently degrading the model's capabilities is sabotage",
+  "source": "hn",
+  "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+  "date": "2026-11-29",
+  "tags": [],
+  "interest_score": 5,
+  "why_read": "An opinion piece framing silent capability reduction in AI models as a trust and ethics issue, relevant to ongoing concerns about model quality drift.",
+  "analysis": "This piece argues that quietly reducing an AI model's capabilities without informing users is a form of sabotage against those relying on it. It touches on a real and recurring complaint in the AI community about perceived 'nerfing' of models post-release without transparency. The technical substance depends heavily on evidence presented, which isn't available here beyond the title. Still, the topic of silent model degradation and vendor transparency is worth some attention given how it affects downstream reliability.",
+  "authors": [
+    "tosh"
+  ],
+  "hn_id": 50678901,
+  "points": 642,
+  "image_url": "https://pbs.twimg.com/profile_images/795819168629198849/SBY3ARvZ_400x400.jpg",
+  "favicon_url": "https://abs.twimg.com/favicons/twitter.3.ico"
+}

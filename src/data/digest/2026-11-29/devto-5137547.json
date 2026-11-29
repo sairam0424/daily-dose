@@ -1,0 +1,19 @@
+{
+  "title": "What If Every AI Model Was a Pokémon? I Built It.",
+  "source": "devto",
+  "url": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl",
+  "date": "2026-11-29",
+  "tags": [
+    "ai",
+    "showdev",
+    "nextjs",
+    "webdev"
+  ],
+  "interest_score": 3,
+  "why_read": "A lighthearted novelty project mapping AI model benchmark stats to Pokémon attributes, fun but of limited technical depth.",
+  "analysis": "This is a side project called ModelDex that assigns each of over 690 AI models a corresponding Pokémon based on mapping real benchmark metrics like intelligence and speed onto Pokémon base stats. It uses real data sources such as Artificial Analysis and OpenRouter, so there's a genuine data-mapping exercise behind the gimmick. Technically it's a creative data visualization/novelty tool rather than a deep technical contribution, more of a fun way to browse model comparisons than a serious benchmarking resource. It may appeal to readers looking for lighter content, but offers little for engineers seeking substantive technical insight.",
+  "authors": [],
+  "reactions": 28,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fslbmv8oslbagdqwl6k2m.png"
+}

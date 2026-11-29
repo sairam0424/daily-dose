@@ -1,0 +1,26 @@
+{
+  "title": "Can image generation help visual reasoning? An empirical study",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2611.34935",
+  "date": "2026-11-29",
+  "tags": [
+    "cs.LG",
+    "cs.CL",
+    "cs.CV"
+  ],
+  "interest_score": 6,
+  "why_read": "A useful negative result showing that letting multimodal models generate helper images to aid their own reasoning mostly hurts rather than helps accuracy.",
+  "analysis": "This paper empirically tests whether vision-language models improve their answers to visual questions by first generating an auxiliary image to reason with, an idea inspired by chain-of-thought prompting but using images instead of text. Across 13 model and generator combinations and most of ten benchmark tasks, image generation actually lowered accuracy, with notable drops on some tasks. This is a valuable negative result for the field, since it tempers enthusiasm for 'thinking in images' as a straightforward extension of chain-of-thought reasoning. The mixed results, with isolated gains on one benchmark after repeated edits, suggest the approach needs much more refinement before it's useful.",
+  "authors": [
+    "Xueyang Yu",
+    "Yifan Jing",
+    "Taiming Lu",
+    "Linrong Cai",
+    "Zhipeng Cai",
+    "Yunyang Xiong",
+    "Gabriel Sarch",
+    "Zhuang Liu"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

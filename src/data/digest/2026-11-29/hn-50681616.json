@@ -1,0 +1,17 @@
+{
+  "title": "Show HN: I made a tiny live replica of SFO",
+  "source": "hn",
+  "url": "https://tinysfo.com/",
+  "date": "2026-11-29",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "A fun, well-engineered hobby project showing a live miniature replica of a real airport, likely involving interesting sensor/data integration.",
+  "analysis": "This is a Show HN post about someone's tiny physical or virtual live replica of San Francisco International Airport, likely syncing real-time flight data to a miniature model or simulation. The appeal is in the engineering creativity: pulling live flight tracking data and rendering it in a small-scale representation involves real technical work around APIs, data visualization or physical model building. It's a lighter, maker-style project rather than groundbreaking research, but these kinds of show-and-tell projects are often technically delightful and spark good discussion. Interest is moderate since it's more of a novelty demo than something broadly applicable.",
+  "authors": [
+    "eiiot"
+  ],
+  "hn_id": 50681616,
+  "points": 296,
+  "image_url": "https://tinysfo.com/og-takeoff.jpg",
+  "favicon_url": "https://tinysfo.com/favicon.png"
+}

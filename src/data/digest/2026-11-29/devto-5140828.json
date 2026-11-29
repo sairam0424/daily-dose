@@ -1,0 +1,19 @@
+{
+  "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
+  "source": "devto",
+  "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
+  "date": "2026-11-29",
+  "tags": [
+    "ai",
+    "discuss",
+    "programming",
+    "beginners"
+  ],
+  "interest_score": 4,
+  "why_read": "A casual, personal reflection on formal verification sparked by a WIRED article, giving an accessible but shallow take on a genuinely important and technical topic.",
+  "analysis": "This post is the author's informal, non-expert reaction to a WIRED article about formal verification being used to make AI-generated code safer, framed around the author's own curiosity rather than original research or technical depth. It does explain the basic distinction between testing, which finds bugs by sampling inputs, and formal proof, which checks all possible cases, in a reasonably clear way. However, it offers no new technical content, data, or implementation detail beyond restating and reflecting on someone else's reporting. Readers interested in formal verification would get more value from the original WIRED piece than this derivative reflection.",
+  "authors": [],
+  "reactions": 16,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1fja80djatkvj23vbbwi.jpg"
+}

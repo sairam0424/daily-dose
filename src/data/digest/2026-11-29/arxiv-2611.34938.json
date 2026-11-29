@@ -1,0 +1,21 @@
+{
+  "title": "Tokenisation is not in APX",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2611.34938",
+  "date": "2026-11-29",
+  "tags": [
+    "cs.CL",
+    "cs.LG"
+  ],
+  "interest_score": 7,
+  "why_read": "A rigorous complexity-theory result proving that optimal tokenization is provably hard to approximate, which is intellectually sharp and relevant to NLP practitioners who tune tokenizers heuristically.",
+  "analysis": "This paper proves a theoretical computer science result: finding the best possible tokenizer, the component that splits text into subword units for language models, cannot be efficiently approximated within any constant factor unless P equals NP. This formalizes something many NLP engineers suspected empirically, that tokenization algorithms like BPE are heuristics rather than optimal solutions. The proof covers multiple formulations, including compression-based and likelihood-based objectives, and multiple alphabet sizes, giving it broad applicability. It's a niche but intellectually satisfying contribution that explains why practical tokenizers are built on heuristics rather than provably optimal algorithms.",
+  "authors": [
+    "Violeta Kastreva",
+    "Philip Whittington",
+    "Dennis Komm",
+    "Tiago Pimentel"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}
