@@ -1,0 +1,17 @@
+{
+  "title": "Why I can't sell you a €1 email inbox",
+  "source": "hn",
+  "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+  "date": "2026-11-30",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A real-world dive into why email hosting at scale is far harder and costlier than it looks, which is useful grounding for anyone building SaaS infra.",
+  "analysis": "This appears to be a post explaining the hidden operational costs of running an email inbox service, likely covering spam fighting, deliverability, storage, and abuse handling. Email is deceptively simple to prototype but extremely costly to operate reliably at scale due to anti-spam reputation management and infrastructure needs. The high comment count suggests real debate among people with hosting experience, which often surfaces concrete numbers and tradeoffs. Useful for engineers considering building or evaluating email infrastructure products.",
+  "authors": [
+    "amaccuish"
+  ],
+  "hn_id": 50690685,
+  "points": 685,
+  "image_url": "https://www.jannis.io/content/images/2026/11/mp-og-fd0dc740-3fbd-4b86-8659-3d0b258bb27c.png",
+  "favicon_url": "https://www.google.com/s2/favicons?domain=www.jannis.io&sz=32"
+}

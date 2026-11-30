@@ -1,0 +1,26 @@
+{
+  "title": "Can image generation help visual reasoning? An empirical study",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2611.34935",
+  "date": "2026-11-30",
+  "tags": [
+    "cs.LG",
+    "cs.CL",
+    "cs.CV"
+  ],
+  "interest_score": 7,
+  "why_read": "A careful empirical study showing that letting multimodal models generate helper images to reason visually mostly hurts rather than helps accuracy.",
+  "analysis": "The researchers test whether vision-language models can improve their answers by generating an intermediate helper image, akin to how models use chain-of-thought text reasoning. Across 13 model-generator combinations and ten tasks, this image-based reasoning approach reduced accuracy on most tasks, including notable drops on visual reasoning benchmarks like VSTAR. Only a couple of unified models and specific tasks showed modest gains after repeated editing. This is a useful negative result that tempers hype around generative visual reasoning and will interest anyone building multimodal reasoning systems.",
+  "authors": [
+    "Xueyang Yu",
+    "Yifan Jing",
+    "Taiming Lu",
+    "Linrong Cai",
+    "Zhipeng Cai",
+    "Yunyang Xiong",
+    "Gabriel Sarch",
+    "Zhuang Liu"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

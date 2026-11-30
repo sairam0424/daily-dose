@@ -1,0 +1,20 @@
+{
+  "title": "No model grades the model. Then who grades the gate?",
+  "source": "devto",
+  "url": "https://dev.to/nikolai_38/no-model-grades-the-model-then-who-grades-the-gate-i2c",
+  "date": "2026-11-30",
+  "tags": [
+    "ai",
+    "agents",
+    "testing",
+    "discuss"
+  ],
+  "interest_score": 5,
+  "why_read": "A critical, well-reasoned pushback on an AI-agent code review gate's claimed reliability, highlighting a real methodological flaw in how its success is measured.",
+  "analysis": "The piece critiques another blog post's system for automatically rejecting AI-agent pull requests that can't prove their fixes, using deterministic checks instead of trusting the AI's self-report. The author's key insight is that the gate's self-reported success metric only counts one kind of error, rejecting bad fixes, while ignoring the other kind, wrongly rejecting correct fixes, so the system's accuracy claims aren't actually verified. This is a genuinely sharp methodological critique applicable broadly to any 'trust but verify' AI tooling claims. Worth reading for anyone evaluating AI-driven code review or gating systems, though it is commentary on a secondary source rather than a primary technical deep-dive.",
+  "authors": [],
+  "reactions": 4,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi6tyeved39nof6api3u5.png",
+  "favicon_url": "https://media2.dev.to/dynamic/image/width=32,height=,fit=scale-down,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F8j7kvp660rqzt99zui8e.png"
+}

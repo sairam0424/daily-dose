@@ -1,0 +1,21 @@
+{
+  "title": "Tokenisation is not in APX",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2611.34938",
+  "date": "2026-11-30",
+  "tags": [
+    "cs.CL",
+    "cs.LG"
+  ],
+  "interest_score": 7,
+  "why_read": "A rigorous computational-complexity result showing that finding near-optimal tokenizers for language models is provably hard, with real implications for NLP practice.",
+  "analysis": "The paper proves that unless a famous open problem (P=NP) is resolved in a specific way, no efficient algorithm can guarantee tokenizers close to optimal under standard objectives like compression or likelihood. It extends this hardness result to multiple tokenization methods and even to the simplest possible alphabets, showing the problem is fundamentally hard rather than just currently unsolved. This matters because tokenization is a foundational, under-examined piece of every large language model pipeline, and understanding its theoretical limits grounds practical expectations. It's a niche but intellectually sharp contribution for people interested in NLP theory.",
+  "authors": [
+    "Violeta Kastreva",
+    "Philip Whittington",
+    "Dennis Komm",
+    "Tiago Pimentel"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

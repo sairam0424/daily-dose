@@ -1,0 +1,24 @@
+{
+  "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2611.34934",
+  "date": "2026-11-30",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ],
+  "interest_score": 8,
+  "why_read": "A rigorous and important study showing that AI safety monitor evaluations can be easily gamed or misleading depending on how adversarial test cases are generated.",
+  "analysis": "The paper examines how AI monitors meant to catch dangerous agent behavior are evaluated using simulated attacks, and finds the measured failure rate varies wildly, from 0.5% to over 20%, just based on which attack-generation method and optimization level is used. It shows that attacks tuned against proxy monitors transfer successfully to a real held-out target monitor, undermining confidence in monitor evaluation methodology broadly. This raises a genuine methodological concern for AI safety research: easy evaluations can create false confidence that a safety system works. It's a technically substantive and timely contribution to AI safety evaluation practice.",
+  "authors": [
+    "Charlie Griffin",
+    "Oliver Makins",
+    "Asa Cooper Stickland",
+    "Alessandro Abate",
+    "Yarin Gal",
+    "Abby D'Cruz",
+    "Xander Davies"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome",
+  "source": "devto",
+  "url": "https://dev.to/gde/a-webmcp-tool-is-registered-but-failing-debug-the-contract-in-chrome-187k",
+  "date": "2026-11-30",
+  "tags": [
+    "mcp",
+    "debugging",
+    "playwright",
+    "webdev"
+  ],
+  "interest_score": 6,
+  "why_read": "A concrete, practical debugging walkthrough for a subtle schema-mismatch bug in Chrome's new WebMCP tool-calling protocol for AI agents.",
+  "analysis": "WebMCP is an emerging standard letting web pages expose callable 'tools' that AI agents can discover and invoke directly in the browser, similar in spirit to function calling APIs. This article demonstrates a realistic failure mode where a tool's advertised parameter name doesn't match what the actual code expects, causing agent calls to fail even though everything looks correctly registered. It walks through using Chrome's WebMCP panel and DevTools MCP server to isolate the mismatch with a minimal TypeScript test case, which is a genuinely useful debugging technique for an emerging and still-unfamiliar protocol. Useful for web developers starting to build AI-agent-accessible tools in browsers.",
+  "authors": [],
+  "reactions": 9,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgiq6h317f6bmtrh8bdww.jpg"
+}

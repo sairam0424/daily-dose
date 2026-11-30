@@ -1,0 +1,22 @@
+{
+  "title": "A gene informed benchmark for BioScoring of pathology foundation models",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2611.34930",
+  "date": "2026-11-30",
+  "tags": [
+    "cs.LG"
+  ],
+  "interest_score": 6,
+  "why_read": "A clever unsupervised benchmark that checks whether pathology image models actually capture real cell biology rather than just task performance.",
+  "analysis": "The authors build BioScore, a benchmark that uses spatial transcriptomics data (gene expression tied to tissue location) as ground truth to check if image embeddings from pathology foundation models correspond to real cell identities. They use a sparse autoencoder to decompose model embeddings into interpretable features, then measure how well these features align with known marker genes for 52 cell types, without any labeled training. All pathology-specific models outperformed general natural-image models, and the benchmark distinguishes clear performance tiers among them. This is a meaningful methodological contribution for evaluating biological validity of medical foundation models, of real interest to computational pathology researchers.",
+  "authors": [
+    "Paul Vilars",
+    "Vincent Quoc-Huy Trinh",
+    "Maria Vakalopoulou",
+    "Dimitris Samaras",
+    "Stergios Christodoulidis",
+    "Mahdi S. Hosseini"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

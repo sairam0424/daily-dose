@@ -1,0 +1,16 @@
+{
+  "title": "fxceless/victory-fork",
+  "source": "github",
+  "url": "https://github.com/fxceless/victory-fork",
+  "date": "2026-11-30",
+  "tags": [
+    "Rust"
+  ],
+  "interest_score": 3,
+  "why_read": "A work-in-progress fork trying to get an Xbox game running on PC, interesting mainly to a narrow community following console compatibility hacking.",
+  "analysis": "This is another fork of the same Xbox Series compatibility layer project, focused on getting a title to run on Windows PCs, explicitly without distributing copyrighted game files. It represents ongoing community reverse-engineering work rather than a finished or well-documented technical artifact. The high star/fork counts reflect gaming community excitement around console emulation rather than demonstrated engineering depth in the description itself. Relevant mainly to console reverse-engineering hobbyists rather than general software engineering audiences.",
+  "authors": [],
+  "stars": 3400,
+  "image_url": "https://opengraph.githubassets.com/2a299107c402a6b6e3326f9cb4f7725fe149ae05d6344e2ff8b19e9c7c241866/fxceless/victory-fork",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

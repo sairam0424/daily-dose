@@ -1,0 +1,16 @@
+{
+  "title": "alesha-pro/llm.asm",
+  "source": "github",
+  "url": "https://github.com/alesha-pro/llm.asm",
+  "date": "2026-11-30",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 8,
+  "why_read": "An impressive low-level feat: running LLM inference and even training a tiny GPT entirely in raw x86-64 assembly with no OS or libraries.",
+  "analysis": "This project implements LLM inference for a small Qwen model, a bootable bare-metal operating system, and a from-scratch GPT trainer, all written purely in x86-64 NASM assembly with zero dependencies. That is an extreme low-level engineering exercise demonstrating deep understanding of CPU instructions, memory management, and numerical computation without any abstraction layers. While not practically useful for production AI work, it's a genuinely impressive demonstration of systems programming skill and a fun deep dive for anyone curious how computation really happens at the hardware level. This kind of project has strong educational and curiosity value for engineers who enjoy low-level programming.",
+  "authors": [],
+  "stars": 3746,
+  "image_url": "https://opengraph.githubassets.com/622978055dda7d8d24cfde1ee8c80885ade292748c003caf9b9576d84162b18e/alesha-pro/llm.asm",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

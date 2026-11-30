@@ -1,0 +1,19 @@
+{
+  "title": "I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly broke me",
+  "source": "devto",
+  "url": "https://dev.to/nandan_das_369/i-built-a-3d-formula-style-racing-game-in-the-browser-with-online-multiplayer-and-the-bugs-nearly-21c",
+  "date": "2026-11-30",
+  "tags": [
+    "webdev",
+    "javascript",
+    "gamedev",
+    "threejs"
+  ],
+  "interest_score": 5,
+  "why_read": "A personal build log of a browser-based 3D racing game using three.js and WebRTC multiplayer, offering some practical lessons on game dev debugging.",
+  "analysis": "The author built a free browser racing game with real-time 3D rendering via three.js, peer-to-peer multiplayer using WebRTC through PeerJS, and custom animation systems for driver models, all without a framework. This is a solid practical case study in client-side game engineering challenges, particularly around WebRTC's handshake-then-direct-connection model and frame loop control. It's not groundbreaking, but it offers concrete, hands-on detail about the hard parts of building multiplayer web games that other developers could learn from. Useful for web game developers interested in similar from-scratch builds.",
+  "authors": [],
+  "reactions": 10,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fanq2at7zfndzxg59dixv.png"
+}

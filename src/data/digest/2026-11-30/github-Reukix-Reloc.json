@@ -1,0 +1,16 @@
+{
+  "title": "Reukix/Reloc",
+  "source": "github",
+  "url": "https://github.com/Reukix/Reloc",
+  "date": "2026-11-30",
+  "tags": [
+    "Swift"
+  ],
+  "interest_score": 5,
+  "why_read": "A tool for simulating GPS/location data at the iOS accessory protocol level, useful for testing location-based apps but also usable for location spoofing.",
+  "analysis": "This project implements location spoofing by emulating Apple's MFi accessory protocols (iAP2) and NMEA GPS data streams, so an iPhone believes it's receiving location data from a connected hardware accessory. This is a legitimate technique used by developers for testing location-aware apps without needing to physically move, and by researchers studying device protocols. It also has clear potential for misuse like faking fitness app locations or bypassing location-based verification, though the tool itself is a general-purpose testing utility rather than something built specifically for fraud. Technically interesting for its protocol-level reverse engineering of Apple's accessory ecosystem.",
+  "authors": [],
+  "stars": 3436,
+  "image_url": "https://opengraph.githubassets.com/9ff193fda9db74466a5d8b5d7cb1c6566f067f5c4f71ad90021c81b04168332b/Reukix/Reloc",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Banned from Google?",
+  "source": "hn",
+  "url": "https://bannedfromgoogle.com/",
+  "date": "2026-11-30",
+  "tags": [],
+  "interest_score": 5,
+  "why_read": "Another account of an opaque algorithmic account ban, a common but frustrating topic that rarely offers new technical insight beyond anecdote.",
+  "analysis": "This is likely a personal account of being banned from a Google service with little explanation, a recurring theme on HN reflecting broader concerns about opaque automated moderation and lack of recourse. While emotionally resonant and socially important, these stories rarely contain deep technical content beyond screenshots and speculation about the cause. The large comment count usually reflects shared frustration rather than technical depth. Still relevant as a case study in platform risk for anyone building on major cloud or account-based ecosystems.",
+  "authors": [
+    "ondas"
+  ],
+  "hn_id": 50693315,
+  "points": 277,
+  "favicon_url": "https://bannedfromgoogle.com/favicon.ico"
+}

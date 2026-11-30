@@ -1,0 +1,16 @@
+{
+  "title": "If you want failover to work well, use it often",
+  "source": "hn",
+  "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+  "date": "2026-11-30",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A pragmatic systems-reliability argument that untested failover paths are effectively broken, a lesson every infrastructure engineer eventually learns the hard way.",
+  "analysis": "The core claim is that failover mechanisms which are rarely exercised in production will not work reliably when actually needed, so routine, frequent testing of failover is essential. This matches long-standing distributed-systems wisdom, similar to Netflix's chaos engineering philosophy, and is likely illustrated with real incidents or examples. It's a conceptually simple but important point that many teams still ignore, making it a useful reminder rather than a novel discovery. Good for reliability engineers and SREs looking to validate their own failover processes.",
+  "authors": [
+    "madflojo"
+  ],
+  "hn_id": 50689816,
+  "points": 305,
+  "favicon_url": "https://bencane.com/favicon.ico"
+}
