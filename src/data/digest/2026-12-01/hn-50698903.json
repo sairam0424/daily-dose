@@ -1,0 +1,17 @@
+{
+  "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+  "source": "hn",
+  "url": "https://github.com/QuixiAI/nvdriver",
+  "date": "2026-12-01",
+  "tags": [],
+  "interest_score": 8,
+  "why_read": "A clean-room open-source Rust kernel driver for Nvidia GPUs on Linux is a significant systems-engineering effort with real implications for the open-source graphics stack.",
+  "analysis": "This project reimplements an Nvidia GPU kernel driver for Linux from scratch in Rust, avoiding any reuse of Nvidia's proprietary or leaked source code. Clean-room means the authors studied behavior and documentation rather than copying code, which matters legally and technically for long-term maintainability. Writing kernel drivers in Rust is also part of a broader push to bring memory safety to the Linux kernel. High community engagement reflects genuine technical interest from people who care about open graphics drivers and kernel safety.",
+  "authors": [
+    "rreyes1979"
+  ],
+  "hn_id": 50698903,
+  "points": 884,
+  "image_url": "https://opengraph.githubassets.com/d456094a8297853322e71537ec5d99c9a9380ad47abe118cac404f8b094bdc01/QuixiAI/nvdriver",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

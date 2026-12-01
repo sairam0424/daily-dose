@@ -1,0 +1,23 @@
+{
+  "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2611.41908",
+  "date": "2026-12-01",
+  "tags": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+  ],
+  "interest_score": 7,
+  "why_read": "A striking robotics result showing a sim-to-real pipeline that takes a dexterous manipulation task from 0% to 98% success, with real engineering depth in bridging simulation and reality.",
+  "analysis": "The paper describes a three-stage method for teaching robot hands to spin pens reliably, a task requiring precise timing and changing contact forces that typically breaks simulation-trained policies. The key technical contribution is a hybrid simulator that learns per-contact correction terms from real-world trials, closing the gap between simulated and real physics. They then refine the controller with real-world reinforcement learning on top of this improved simulator. The reported results, sustained rotations lasting over 20 minutes and generalization to new objects with limited extra data, are genuinely impressive for dexterous manipulation research.",
+  "authors": [
+    "Xueyi Liu",
+    "Haozhe Cui",
+    "Xizhe Feng",
+    "He Wang",
+    "Li Yi"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

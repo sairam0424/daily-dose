@@ -1,0 +1,21 @@
+{
+  "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2611.41894",
+  "date": "2026-12-01",
+  "tags": [
+    "cs.LG"
+  ],
+  "interest_score": 4,
+  "why_read": "A mathematically dense theoretical analysis of signal propagation in simplicial complex neural networks, of interest mainly to specialists in topological deep learning.",
+  "analysis": "The paper extends known over-smoothing and over-sharpening analyses from graph neural networks to simplicial neural networks, which operate on higher-dimensional structures like triangles and tetrahedra rather than just graph edges. Using Hodge decomposition, a mathematical tool that splits signals into distinct components, the authors characterize how features evolve through network depth and predict which component will dominate. This is solid theoretical work but has a narrow audience limited to researchers in topological deep learning rather than general practitioners.",
+  "authors": [
+    "Iris Liao",
+    "Maximilian Krahn",
+    "Emre Ulusoy",
+    "Lennart Bastian",
+    "Tolga Birdal"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

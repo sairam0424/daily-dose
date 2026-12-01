@@ -1,0 +1,29 @@
+{
+  "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2611.41901",
+  "date": "2026-12-01",
+  "tags": [
+    "cs.AI"
+  ],
+  "interest_score": 5,
+  "why_read": "A framework for closing the loop between an AI agent's behavior and the training environments used to improve it, relevant to people building self-improving tool-using agents.",
+  "analysis": "The paper targets a specific failure mode in self-improvement pipelines for AI agents: the process of generating new training environments drifts away from faithfully representing what the model actually needs to learn. EnvOpt tries to fix this by tracking recurring behavior patterns and refining environments and feedback over successive training rounds. It's tested on established agent benchmarks like tau2-Bench and AppWorld, showing consistent improvement over a baseline that otherwise stalls. This is a fairly specialized contribution mostly of interest to people actively building agent training pipelines.",
+  "authors": [
+    "Zisu Huang",
+    "Zicong Zhang",
+    "Jingwen Xu",
+    "Rui Wang",
+    "Yifan Yang",
+    "Muzhao Tian",
+    "Xuemei Gao",
+    "Qi Dai",
+    "Bei Liu",
+    "Kai Qiu",
+    "Dongdong Chen",
+    "Xiaoqing Zheng",
+    "Chong Luo"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

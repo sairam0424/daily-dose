@@ -1,0 +1,24 @@
+{
+  "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2611.41906",
+  "date": "2026-12-01",
+  "tags": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL",
+    "math.OC",
+    "stat.ML"
+  ],
+  "interest_score": 8,
+  "why_read": "A rigorous theoretical explanation for why the Muon optimizer beats SGD in LLM training, filling a real gap between empirical results and formal understanding.",
+  "analysis": "Muon is a newer optimizer that has shown empirical speedups training large language models, but nobody had proven mathematically why it should be better than standard SGD. This paper shows that if you measure optimization progress using matrix norms that match the actual structure of neural network weight matrices, rather than standard vector-based measures, SGD suffers a provable dimension-dependent penalty that Muon avoids. They connect this theoretical gap to an empirical property of LLM layers, specifically that their gradient noise is concentrated in a few directions, which doesn't hold in CNN layers where the Muon advantage disappears. This is a solid piece of theory work that gives practitioners a principled reason to trust an increasingly popular optimizer choice.",
+  "authors": [
+    "Hongyi Tao",
+    "Dingzhi Yu",
+    "Difan Zou",
+    "Lijun Zhang"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

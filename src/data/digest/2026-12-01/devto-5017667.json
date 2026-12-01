@@ -1,0 +1,19 @@
+{
+  "title": "Placeholder não é instrução: uma lição de UX no meu MVP",
+  "source": "devto",
+  "url": "https://dev.to/he4rt/placeholder-nao-e-instrucao-uma-licao-de-ux-no-meu-mvp-2203",
+  "date": "2026-12-01",
+  "tags": [
+    "braziliandevs",
+    "ux",
+    "webdev",
+    "beginners"
+  ],
+  "interest_score": 4,
+  "why_read": "A practical UX lesson about distinguishing placeholder text from instructional labels in form design, drawn from a real small-business app the author built for their parents.",
+  "analysis": "The author shares a concrete UX mistake from a food delivery MVP app, where using placeholder text instead of proper labels led users to submit incomplete orders. The piece walks through practical lessons like choosing between placeholder, label, and helper text, and how to split or validate phone number fields without needing an external API. This is a modest but genuine real-world UX debugging story, useful for developers who often overlook basic form design principles. It's a small-scale personal project writeup rather than deep technical content, but it has honest practical value.",
+  "authors": [],
+  "reactions": 92,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9r8b4x9xdzsg95nud1sk.png"
+}

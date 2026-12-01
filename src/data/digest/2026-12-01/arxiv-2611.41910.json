@@ -1,0 +1,23 @@
+{
+  "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2611.41910",
+  "date": "2026-12-01",
+  "tags": [
+    "cs.AI"
+  ],
+  "interest_score": 5,
+  "why_read": "A self-supervised approach to detecting multimodal jailbreaks tackles a real and hard security problem for vision-language models, though it's one of many such defense papers.",
+  "analysis": "SelfGuard trains a detector using only benign data, synthesizing fake 'harmful' examples through controlled perturbations so it doesn't need real attack data to learn from. It targets three specific failure signatures: mismatches between image and text meaning, weird formatting tricks, and toxic content hidden in otherwise normal inputs. This self-supervised framing is a reasonable response to the fact that real jailbreak examples are scarce and constantly changing. The approach is incremental in the broader AI safety literature but addresses a genuine practical gap.",
+  "authors": [
+    "Chenchen Jing",
+    "Hongli Guo",
+    "Huarong Jia",
+    "Tianwei Bai",
+    "Che Sun",
+    "Yang Liu",
+    "Chunhua Shen"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

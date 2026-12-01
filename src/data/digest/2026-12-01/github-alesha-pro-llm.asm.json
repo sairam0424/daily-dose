@@ -1,0 +1,16 @@
+{
+  "title": "alesha-pro/llm.asm",
+  "source": "github",
+  "url": "https://github.com/alesha-pro/llm.asm",
+  "date": "2026-12-01",
+  "tags": [
+    "Assembly"
+  ],
+  "interest_score": 7,
+  "why_read": "A genuinely impressive low-level feat: running LLM inference and even training entirely in raw x86-64 assembly with no dependencies, which is a great learning resource on how these systems actually work under the hood.",
+  "analysis": "This project implements a small language model's inference, a bootable bare-metal OS, and a from-scratch GPT trainer, all in pure x86-64 NASM assembly with zero libraries. Stripping away all the usual abstraction layers like C, libc, and OS services forces the implementation to directly confront memory layout, numerical computation, and I/O at the hardware level. Projects like this are valuable for deepening understanding of what high-level ML frameworks are actually doing underneath, even though it's impractical for real-world use. The live Braille TUI for visualizing training is also a fun and clever detail for an otherwise minimalist environment.",
+  "authors": [],
+  "stars": 4385,
+  "image_url": "https://opengraph.githubassets.com/84cafbe2466314eb3347c8b0be7b90f9c87bc332d6846f0fa1606547acdb9213/alesha-pro/llm.asm",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

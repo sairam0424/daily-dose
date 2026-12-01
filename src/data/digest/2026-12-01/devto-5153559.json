@@ -1,0 +1,19 @@
+{
+  "title": "What to do when users create multiple accounts to abuse your AI",
+  "source": "devto",
+  "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
+  "date": "2026-12-01",
+  "tags": [
+    "ai",
+    "webdev",
+    "security",
+    "privacy"
+  ],
+  "interest_score": 6,
+  "why_read": "A concrete, practical writeup on detecting and stopping multi-accounting abuse against AI usage limits, with real numbers and a believable attack narrative from someone actually running a paid AI product.",
+  "analysis": "The author describes a real incident where a user created six Google accounts to bypass per-account AI usage quotas on an AI-powered game, costing about $20 before being caught. The piece walks through why naive defenses like IP or cookie tracking fail against motivated abuse, and sets up a discussion of device or behavioral fingerprinting as a more robust identifier. This is a useful case study for anyone building a freemium AI product with real inference costs, since account abuse is a common and underdiscussed problem. The practical, specific framing makes it more valuable than generic fraud-prevention advice.",
+  "authors": [],
+  "reactions": 21,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fazelianouski.dev%2Fimages%2Fmulti-accounts%2F01-header-werewolf-masks.jpg"
+}

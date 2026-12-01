@@ -1,0 +1,16 @@
+{
+  "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+  "source": "hn",
+  "url": "https://cirg.org/statements/1/",
+  "date": "2026-12-01",
+  "tags": [],
+  "interest_score": 8,
+  "why_read": "A technical response to a major cryptography claim from Anthropic about lattice-based cryptography deserves attention from anyone tracking post-quantum crypto security.",
+  "analysis": "The post is an independent assessment of findings Anthropic published about weaknesses or behavior in lattice cryptography, which underlies most post-quantum encryption standards. Lattice cryptography is central to NIST's post-quantum standards, so any credible critique or confirmation of flaws has real consequences for future security infrastructure. The high comment count suggests active expert debate, which is a good sign of substantive content rather than hype.",
+  "authors": [
+    "nwcs"
+  ],
+  "hn_id": 50707834,
+  "points": 626,
+  "favicon_url": "https://www.google.com/s2/favicons?domain=cirg.org&sz=32"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "CrowdGPT – A Collaboratively Trained AI",
+  "source": "hn",
+  "url": "https://www.crowdgpt.net/",
+  "date": "2026-12-01",
+  "tags": [],
+  "interest_score": 5,
+  "why_read": "A crowdsourced/collaboratively-trained AI model is a novel experiment in distributed training, interesting but unproven as to scale or output quality.",
+  "analysis": "CrowdGPT appears to be a project for training a language model through distributed, crowdsourced contributions rather than a single centralized compute cluster. This touches on real open problems in decentralized machine learning like coordinating gradient updates, incentive design, and verifying honest participation. It's intriguing as a model for democratizing AI training, but without more detail on methodology and results, it's hard to assess rigor versus novelty-seeking.",
+  "authors": [
+    "Vxtzq"
+  ],
+  "hn_id": 50705136,
+  "points": 452,
+  "favicon_url": "https://raw.githubusercontent.com/Vxtzq/CrowdGPT/328458e0d5b6025718e6c040fee7dad66accda20/docs/logo-white.svg"
+}
