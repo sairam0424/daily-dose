@@ -1,0 +1,15 @@
+{
+  "title": "readmet3xt-lab/foxhound",
+  "source": "github",
+  "url": "https://github.com/readmet3xt-lab/foxhound",
+  "date": "2026-12-02",
+  "tags": [
+    "Rust"
+  ],
+  "interest_score": 7,
+  "why_read": "A compatibility layer translating Xbox Series console graphics and system calls to run on Windows PCs is a genuinely hard reverse-engineering and graphics translation project.",
+  "analysis": "This project implements a compatibility layer that lets executables built for Microsoft's Xbox Series development kit run on ordinary Windows PCs, translating console-specific Direct3D 12 calls and shaders into PC-equivalent DXIL code. It also reimplements the console's memory, file, audio, and input APIs, which is a substantial reverse-engineering and systems programming effort similar in spirit to Proton for Linux gaming. The project explicitly notes it has only been tested against one title and ships no actual game files, which is an important legal and scope clarification. This is technically serious work bridging console and PC graphics stacks, of real interest to graphics and systems engineers.",
+  "authors": [],
+  "stars": 3171,
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

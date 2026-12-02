@@ -1,0 +1,17 @@
+{
+  "title": "Cryptopocalypse",
+  "source": "hn",
+  "url": "https://www.argmin.net/p/cryptopocalypse",
+  "date": "2026-12-02",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "Likely a discussion of the cryptographic 'Q-day' threat from quantum computers, a topic of real long-term engineering relevance but often discussed with more alarm than precision.",
+  "analysis": "The title suggests this concerns the anticipated breakdown of current public-key cryptography once sufficiently powerful quantum computers exist, often called the cryptopocalypse. This matters because systems using RSA and elliptic-curve cryptography would become vulnerable to a capable quantum adversary, and migration to post-quantum algorithms is a slow, industry-wide effort. Without the actual article text, it's hard to judge whether this is a rigorous technical treatment or a more speculative take. The high comment count hints at a genuinely engaging discussion even if alarmist framing is common in this space.",
+  "authors": [
+    "_delirium"
+  ],
+  "hn_id": 50716305,
+  "points": 717,
+  "image_url": "https://substackcdn.com/image/fetch/$s_!tXrc!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffeacda57-ab01-45a1-ac7b-ef05db0a9884_840x600.jpeg",
+  "favicon_url": "https://substackcdn.com/image/fetch/$s_!9ufr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F54811d23-ba18-4f77-ae4c-e9ed743d681f%2Ffavicon.ico"
+}

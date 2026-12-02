@@ -1,0 +1,19 @@
+{
+  "title": "Approved, but Locked Outside My Own House 🐝🔑",
+  "source": "devto",
+  "url": "https://dev.to/necoz/approved-but-locked-outside-my-own-house-5b2m",
+  "date": "2026-12-02",
+  "tags": [
+    "wordpress",
+    "php",
+    "opensource",
+    "devjournal"
+  ],
+  "interest_score": 2,
+  "why_read": "A lighthearted personal anecdote about getting locked out of WordPress.org accounts, with essentially no technical depth.",
+  "analysis": "This is a casual, humorous blog post recounting the author's frustrating experience getting their WordPress.org account blocked twice while trying to publish a small plugin, despite the plugin itself being approved. There is no real technical content about the plugin's implementation, architecture, or any broader lesson about WordPress plugin development. It may resonate with other WordPress plugin developers who have faced account friction, but it offers nothing instructive for a technical digest audience. It reads more like a personal diary entry than engineering content.",
+  "authors": [],
+  "reactions": 30,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft69ja0jw41arlx05ld81.jpg"
+}

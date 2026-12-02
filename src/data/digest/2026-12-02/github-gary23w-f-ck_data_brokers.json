@@ -1,0 +1,16 @@
+{
+  "title": "gary23w/f-ck_data_brokers",
+  "source": "github",
+  "url": "https://github.com/gary23w/f-ck_data_brokers",
+  "date": "2026-12-02",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 5,
+  "why_read": "A practical privacy tool automating opt-out requests to data brokers, useful for personal privacy management though more a utility script than deep technical innovation.",
+  "analysis": "This is a Python script that automates sending data deletion and opt-out requests to data broker companies on behalf of the user. It addresses a real and tedious privacy problem, since manually opting out of dozens of data brokers is time-consuming and often repeated periodically. The technical approach is likely templated requests or scraping broker opt-out forms rather than anything algorithmically novel. It's a useful tool for personal privacy hygiene rather than something that teaches new engineering concepts.",
+  "authors": [],
+  "stars": 3962,
+  "image_url": "https://opengraph.githubassets.com/afa3da4e7303153decae9c3c9087a1c56e2cfda8f0ffa4b49ef2bb35617cc328/gary23w/f-ck_data_brokers",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

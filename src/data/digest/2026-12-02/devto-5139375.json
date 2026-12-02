@@ -1,0 +1,19 @@
+{
+  "title": "I Provisioned My Keycloak Infrastructure With Terraform. Here’s What I’d Automate",
+  "source": "devto",
+  "url": "https://dev.to/hadil/i-provisioned-my-keycloak-infrastructure-with-terraform-heres-what-id-automate-57oa",
+  "date": "2026-12-02",
+  "tags": [
+    "keycloak",
+    "terraform",
+    "automation",
+    "security"
+  ],
+  "interest_score": 4,
+  "why_read": "A fairly promotional walkthrough of automating Keycloak identity infrastructure with Terraform, useful mainly to teams already considering this specific vendor's tooling.",
+  "analysis": "The piece describes using Terraform, including a vendor-specific provider called Skycloak, to manage Keycloak identity infrastructure such as realms, roles, and applications as version-controlled code. Infrastructure-as-code for identity systems is a legitimate and valuable practice, since manual configuration through dashboards is error-prone and hard to audit. However, the article reads largely as a product walkthrough for a specific commercial provider rather than a broadly applicable technical deep-dive. It may be useful to readers already using Keycloak and evaluating Terraform providers, but offers limited general insight beyond that audience.",
+  "authors": [],
+  "reactions": 35,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp5rvhdy90lp7gjz85swu.png"
+}

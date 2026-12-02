@@ -1,0 +1,17 @@
+{
+  "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+  "source": "hn",
+  "url": "https://www.aboutamazon.com/amazon-ergo",
+  "date": "2026-12-02",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A new open-weights model release from Amazon is notable given the shift toward open models from major cloud providers, though details matter more than the headline.",
+  "analysis": "This is a release announcement for an open-weights language model from Amazon, apparently positioned as fast and cost-effective relative to competitors. Open-weights releases from major cloud vendors are strategically significant because they shape what developers can self-host versus rent via API. The high engagement suggests strong community interest in benchmarking it against existing open models like Llama, Qwen, or Mistral. Without more detail on architecture or benchmarks in the given text, the technical substance can't be fully assessed from the title alone.",
+  "authors": [
+    "mtw14"
+  ],
+  "hn_id": 50718402,
+  "points": 1687,
+  "image_url": "https://assets.aboutamazon.com/dims4/default/2949f79/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F06%2F6f%2Ff4da98dd4557afc36ebf304929a7%2Fergo-hyphen.jpg",
+  "favicon_url": "https://www.aboutamazon.com/_next/static/media/favicon-32x32.2b6b6c3a.png"
+}

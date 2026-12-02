@@ -1,0 +1,16 @@
+{
+  "title": "sol1560/Captae",
+  "source": "github",
+  "url": "https://github.com/sol1560/Captae",
+  "date": "2026-12-02",
+  "tags": [
+    "Rust"
+  ],
+  "interest_score": 4,
+  "why_read": "A cross-platform local media downloader with an AI assistant integration, a fairly common category of tool with modest technical novelty beyond the MCP server addition.",
+  "analysis": "Captae is a media downloading and library management tool for desktop platforms, with a browser extension and an MCP server allowing AI assistants to interact with it programmatically. The MCP server piece is the most novel part, reflecting the growing trend of exposing local tools to AI agents through standardized protocols. Media downloaders are a crowded category, so the core functionality itself isn't groundbreaking. It's a reasonable utility but not something offering deep new technical insight.",
+  "authors": [],
+  "stars": 1760,
+  "image_url": "https://opengraph.githubassets.com/f436559d34c25ccfd25e6f382b6761107310be009a79d3b009cd7d7c7be55f9b/sol1560/Captae",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

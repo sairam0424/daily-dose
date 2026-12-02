@@ -1,0 +1,28 @@
+{
+  "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.02442",
+  "date": "2026-12-02",
+  "tags": [
+    "cs.AI",
+    "cs.CL",
+    "cs.SE"
+  ],
+  "interest_score": 7,
+  "why_read": "A well-argued and empirically backed claim that today's elaborate AI agent harnesses are overengineered scaffolding that frontier models now outgrow, with a released open-source implementation.",
+  "analysis": "The paper argues that the detailed scripted behavior built into popular agent harnesses, like fixed prompts, tool suites, timeouts, and memory compaction rules, actually hurts strong frontier models by constraining choices the model could make better itself. Their proposed harness, Freehand, strips this down to just a shell, memory, and a resource budget, letting the model decide its own strategy. Across several domains and three major model families it reportedly beats the vendors' own harnesses like Claude Code and Codex on score, cost, and speed simultaneously. This is a meaningful and testable claim for anyone building or evaluating AI coding agents, backed by an open-source release on GitHub.",
+  "authors": [
+    "Zezi Zeng",
+    "Yuke Zhao",
+    "Muzhao Tian",
+    "Yifan Yang",
+    "Qi Dai",
+    "Bei Liu",
+    "Kai Qiu",
+    "Bohan Zhuang",
+    "Jihua Zhu",
+    "Chong Luo"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

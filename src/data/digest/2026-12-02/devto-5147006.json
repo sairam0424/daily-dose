@@ -1,0 +1,19 @@
+{
+  "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
+  "source": "devto",
+  "url": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
+  "date": "2026-12-02",
+  "tags": [
+    "ai",
+    "security",
+    "startup",
+    "webdev"
+  ],
+  "interest_score": 6,
+  "why_read": "A clear, concrete explanation of why ordinary request-count rate limiting fails to protect against runaway LLM API costs, with a real numeric example.",
+  "analysis": "The article makes a specific and valid point: unlike traditional API endpoints where each request costs roughly the same, LLM calls vary wildly in cost depending on input and output token counts, so counting requests per minute does not actually cap spending. The author demonstrates this with a small test showing a rate limiter that let through 10 requests burning 160,000 tokens, and extrapolates to a worst-case scenario of millions of tokens per hour. This is a genuinely useful operational lesson for anyone deploying LLM-backed APIs in production, since token-based or cost-based throttling is a different and less commonly implemented safeguard. The advice is practical rather than theoretical, grounded in a real failure mode engineers are likely to encounter.",
+  "authors": [],
+  "reactions": 40,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxjq6skey45p80ak27kvq.jpg"
+}

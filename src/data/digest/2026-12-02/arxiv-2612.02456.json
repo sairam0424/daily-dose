@@ -1,0 +1,24 @@
+{
+  "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.02456",
+  "date": "2026-12-02",
+  "tags": [
+    "cs.AI"
+  ],
+  "interest_score": 6,
+  "why_read": "A focused benchmark isolating where web-browsing AI agents actually fail after finding the right page, useful for anyone building agentic search systems.",
+  "analysis": "The paper introduces InSite-Bench, a benchmark of 802 tasks across 145 real websites, designed to separate the skill of finding the right source from the skill of actually extracting the needed evidence from it. The key finding is that agents often navigate to the correct resource but still fail because they don't inspect the right view or moment within that resource, like scrolling to a specific table or checking a particular screen state. This distinction matters for engineers building retrieval-augmented or browsing agents, since it points to evidence extraction, not just search, as the weak link. It's a useful diagnostic contribution rather than a flashy new capability.",
+  "authors": [
+    "John Lau",
+    "Ziheng Tan",
+    "Chenyu Lu",
+    "Sing Wing Shu",
+    "Ben Fei",
+    "Qiushi Sun",
+    "Hao Zhu",
+    "Qifeng Chen"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

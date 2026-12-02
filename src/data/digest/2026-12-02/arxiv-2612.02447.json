@@ -1,0 +1,29 @@
+{
+  "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.02447",
+  "date": "2026-12-02",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "interest_score": 6,
+  "why_read": "A practical efficiency improvement for vision-language agents doing 3D spatial reasoning, trading multi-turn tool-calling for a single-pass text summary with notable speedups.",
+  "analysis": "SpatialPaw replaces the typical slow loop of a vision-language model writing and running code repeatedly to reason about 3D space, instead computing object positions and motion externally and handing the model a compact text summary once. This lets the model reuse its cached internal state to generate multiple candidate answers in parallel, cutting latency substantially while working across model sizes from under 1 billion to 125 billion parameters. The reported speedups of 2.7x to 10.6x over existing training-free agents are significant for anyone building real-time spatial reasoning systems. It's a solid systems-level optimization rather than a new capability, but useful for practitioners building VLM-based agents.",
+  "authors": [
+    "Minkyeong Jeon",
+    "Seokju Cho",
+    "Eunju Yang",
+    "Donghwan Shin",
+    "Honggyu An",
+    "Seojeong Park",
+    "Wooseok Jang",
+    "Jaewoo Jung",
+    "Mungyeom Kim",
+    "Min-Hung Chen",
+    "Hyunjung Shim",
+    "Seungryong Kim"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

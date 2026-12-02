@@ -1,0 +1,17 @@
+{
+  "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.02448",
+  "date": "2026-12-02",
+  "tags": [
+    "cs.LG"
+  ],
+  "interest_score": 6,
+  "why_read": "A technical fix for a specific instability in reinforcement learning training of large language models, relevant mainly to researchers running RL post-training at scale.",
+  "analysis": "The paper addresses a subtle numerical mismatch problem that arises when the engine generating rollouts differs slightly from the engine used for training in RL fine-tuning of LLMs, causing drift that destabilizes training. Their method, sequence-level score centering, corrects this drift specifically for methods that weight whole responses rather than individual tokens, which matters for efficiently training mixture-of-experts models without expensive routing replay. They report solid accuracy gains and faster convergence across multiple RL methods and model sizes up to 30B parameters. This is a fairly specialized but technically sound contribution for people working on large-scale RL training infrastructure.",
+  "authors": [
+    "Ruixiang Zhang"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}
