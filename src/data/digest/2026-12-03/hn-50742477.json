@@ -1,0 +1,15 @@
+{
+  "title": "Anatomy of an AI Kill Chain",
+  "source": "hn",
+  "url": "https://ai-killchain.airwars.org",
+  "date": "2026-12-03",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A security-focused breakdown of how AI systems can be chained together into an attack sequence, useful for engineers thinking about AI system threat models.",
+  "analysis": "A 'kill chain' is a security term describing the sequence of steps an attacker takes from initial access to final objective, and applying it to AI systems suggests a structured look at how AI-specific vulnerabilities (prompt injection, data poisoning, model manipulation) can be strung together. This matters because as more products embed LLMs and agents, security teams need frameworks to reason about novel attack surfaces beyond traditional software vulnerabilities. The strong engagement suggests practitioners found concrete, actionable detail rather than abstract speculation. It's a useful read for anyone building or securing AI-integrated products.",
+  "authors": [
+    "tastyface"
+  ],
+  "hn_id": 50742477,
+  "points": 522
+}

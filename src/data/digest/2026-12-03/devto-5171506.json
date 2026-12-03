@@ -1,0 +1,19 @@
+{
+  "title": "🛠️🐈 Catbot's Job Hunting Tool",
+  "source": "devto",
+  "url": "https://dev.to/annavi11arrea1/catbots-job-hunting-tool-1bp1",
+  "date": "2026-12-03",
+  "tags": [
+    "ai",
+    "webdev",
+    "productivity",
+    "claude"
+  ],
+  "interest_score": 4,
+  "why_read": "A personal project log about building a semi-automated job application bot, interesting as a practical agentic AI use case but ethically and technically modest.",
+  "analysis": "The author describes building 'Catbot', a tool that scores job postings for fit, drafts tailored resumes and cover letters, and semi-automates the application process while keeping a human-in-the-loop for final submission to avoid violating platform bot policies. This is a fairly common pattern in current AI agent tooling (resume tailoring + job matching), without any particularly novel technical architecture described in the excerpt. The author's own ambivalence about automating job applications, and care taken to avoid outright ban-triggering automation, adds a bit of nuance. It's a modestly interesting personal build log rather than a broadly significant technical contribution.",
+  "authors": [],
+  "reactions": 23,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fytf9ej4cvt783iry69so.png"
+}

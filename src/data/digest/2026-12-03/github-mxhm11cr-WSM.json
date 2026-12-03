@@ -1,0 +1,16 @@
+{
+  "title": "mxhm11cr/WSM",
+  "source": "github",
+  "url": "https://github.com/mxhm11cr/WSM",
+  "date": "2026-12-03",
+  "tags": [
+    "C++"
+  ],
+  "interest_score": 6,
+  "why_read": "A compatibility layer letting macOS apps run natively-windowed on Windows is a technically interesting cross-platform engineering challenge.",
+  "analysis": "This project appears to provide a runtime that lets macOS applications run on Windows with integrated app windows rather than inside a full virtual machine window, which is a significant compatibility engineering challenge given the differences in graphics APIs, system frameworks, and binary formats between the two operating systems. Achieving this likely requires some form of API translation layer, similar in spirit to how Wine lets Windows apps run on Linux. The C++ codebase and reasonable GitHub traction (2079 stars) suggest a serious, functioning implementation rather than a toy. This is of interest to systems programmers and anyone curious about cross-platform compatibility shims.",
+  "authors": [],
+  "stars": 2079,
+  "image_url": "https://opengraph.githubassets.com/0df914ff6d1aea3402b109a4a67cd505aa23762ee008cd6644ed66f97fc41654/mxhm11cr/WSM",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

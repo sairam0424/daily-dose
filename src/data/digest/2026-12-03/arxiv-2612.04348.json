@@ -1,0 +1,20 @@
+{
+  "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.04348",
+  "date": "2026-12-03",
+  "tags": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CE"
+  ],
+  "interest_score": 4,
+  "why_read": "A fairly narrow applied forecasting architecture paper likely of interest mainly to supply-chain/demand-planning specialists.",
+  "analysis": "The paper proposes a hybrid neural network architecture (DCA) meant to refine existing demand forecasts by adjusting for volume and controlling deviation against an external reference signal, tested across nine datasets and several neural network combinations. It reports statistically significant improvements in standard forecasting error metrics (WAPE, sMAPE) though results vary depending on the type of demand being forecast. This is incremental, applied work in time-series forecasting rather than a novel architectural idea with broad applicability. Useful mainly for practitioners in retail/supply-chain forecasting rather than general ML audiences.",
+  "authors": [
+    "Adolfo Gonzalez",
+    "Victor Parada"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

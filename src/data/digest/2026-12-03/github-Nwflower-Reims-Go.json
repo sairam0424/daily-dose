@@ -1,0 +1,16 @@
+{
+  "title": "Nwflower/Reims-Go",
+  "source": "github",
+  "url": "https://github.com/Nwflower/Reims-Go",
+  "date": "2026-12-03",
+  "tags": [
+    "Go"
+  ],
+  "interest_score": 5,
+  "why_read": "A practical tool for running GPU-accelerated macOS virtual machines on Windows PCs, useful for developers needing Mac environments without Apple hardware.",
+  "analysis": "This project provides a portable launcher for running macOS virtual machines with GPU acceleration on x86 Windows systems, addressing a common pain point for developers who need occasional access to macOS (for iOS builds, testing, etc.) without owning Apple hardware. GPU acceleration in a VM is notably hard to get working well, especially across different host/guest OS combinations, so this is a non-trivial technical achievement if it works as described. It's a fairly niche but genuinely useful tool, with decent community traction (2009 stars) suggesting real-world utility. Primarily relevant to developers doing cross-platform work who need macOS access on commodity PC hardware.",
+  "authors": [],
+  "stars": 2009,
+  "image_url": "https://opengraph.githubassets.com/79a9e93cae3d5e9c30318e861782548904df247de7bce481ee4a2153c2955a88/Nwflower/Reims-Go",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

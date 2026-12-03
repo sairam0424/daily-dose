@@ -1,0 +1,23 @@
+{
+  "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.04361",
+  "date": "2026-12-03",
+  "tags": [
+    "cs.RO",
+    "cs.CV",
+    "cs.LG"
+  ],
+  "interest_score": 6,
+  "why_read": "A robotics paper tackling the genuinely hard problem of two legged robots jointly carrying an object through unmapped spaces using only onboard sensors.",
+  "analysis": "The paper proposes a system called EgoCo that lets two humanoid robots carry a long object together without needing an external tracking system or predefined map, relying instead on onboard LiDAR, body-sense (proprioception), and robot-to-robot communication. It splits the problem into a high-level planner that picks waypoints for the object and a coordination layer that translates object motion into compatible commands for each robot, correcting for slipping and tracking errors. This is a meaningful step toward decentralized multi-robot collaboration in unstructured environments, tested both in 2,000 simulated runs and on real Unitree G1 humanoids. It's a solid, narrow robotics contribution rather than a broad breakthrough, interesting mainly to those in robotics/multi-agent control.",
+  "authors": [
+    "Qixin Xiao",
+    "Zhengjie Xu",
+    "Ye Li",
+    "Haochen Liu",
+    "Stella X. Yu"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

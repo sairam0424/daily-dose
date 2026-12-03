@@ -1,0 +1,22 @@
+{
+  "title": "Grounded Policy Learning for Computer Use Agents",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.04357",
+  "date": "2026-12-03",
+  "tags": [
+    "cs.AI",
+    "cs.CL",
+    "cs.CV"
+  ],
+  "interest_score": 8,
+  "why_read": "Addresses a real, practical failure mode in AI agents that operate computers by screenshots, where they act on assumptions rather than what's actually on screen.",
+  "analysis": "Computer-use agents are AI systems that look at screenshots and click/type to operate real software, and this paper identifies that they often take plausible-sounding actions without actually grounding them in the current screen state. The fix, Grounded Policy Learning, trains the agent using contrasting pairs of real and subtly altered screenshots so it's rewarded only when its action choice actually depends on reading the screen correctly. They show solid, measurable gains on standard desktop-agent benchmarks (OSWorld-Verified success rate improving by roughly 10 percentage points on two different base models). This is a concrete, benchmarked improvement to a known weakness in a fast-growing area of AI agent research, making it relevant to anyone building or evaluating such agents.",
+  "authors": [
+    "Hyunseo Yang",
+    "Byungwoo Jeon",
+    "Jinheon Baek",
+    "Jinwoo Shin"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

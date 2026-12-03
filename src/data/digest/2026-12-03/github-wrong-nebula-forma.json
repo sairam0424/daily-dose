@@ -1,0 +1,16 @@
+{
+  "title": "wrong-nebula/forma",
+  "source": "github",
+  "url": "https://github.com/wrong-nebula/forma",
+  "date": "2026-12-03",
+  "tags": [
+    "Rust"
+  ],
+  "interest_score": 7,
+  "why_read": "A genuinely interesting systems engineering feat, a full 3D modeling engine comparable to headless Blender rewritten in just 1.2MB of pure Rust, aimed at AI agent tooling.",
+  "analysis": "This project reimplements core 3D boundary-representation (B-rep) modeling capability, similar to what headless Blender offers, but compressed into a 1.2 megabyte Rust binary with a CLI and an MCP (model context protocol) server for AI agent integration. The small footprint matters because it makes 3D modeling tooling vastly easier to embed, deploy, and call programmatically compared to a full Blender installation. The MCP server component signals this is explicitly built so AI coding agents can generate and manipulate 3D models as part of agentic workflows. This is a notable engineering achievement combining both a systems-level rewrite and a timely AI-tooling integration angle.",
+  "authors": [],
+  "stars": 4505,
+  "image_url": "https://opengraph.githubassets.com/0b215e248ac69ad88daca0403b2efc1186c18b848ee4faa31630b0571fea2d29/wrong-nebula/forma",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

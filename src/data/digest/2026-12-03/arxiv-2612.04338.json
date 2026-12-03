@@ -1,0 +1,21 @@
+{
+  "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.04338",
+  "date": "2026-12-03",
+  "tags": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "interest_score": 7,
+  "why_read": "An interesting demonstration that letting an AI system evolve its own reasoning pipeline can rediscover classic computer vision techniques and match hand-built systems with far less compute.",
+  "analysis": "The paper studies whether vision-language models' weak spatial reasoning (understanding things like relative positions and distances in images) is mainly a procedural problem rather than a perception problem, by letting an AI coding agent automatically evolve the reasoning 'harness' around a fixed underlying model. Notably, the automatically evolved systems converged on classic multi-view geometry techniques, including feature-matching methods like SIFT and optical flow, which predate deep learning. The evolved harness nearly matches the best hand-designed expert system's accuracy on a spatial reasoning benchmark while using over 12 times fewer inference tokens, and the results transfer to new benchmarks and models without retuning. This is a genuinely interesting result about automated discovery of known-good techniques and efficiency gains, relevant to anyone working on agentic systems or vision-language reasoning.",
+  "authors": [
+    "Shwetha Ram",
+    "Fabian Caba Heilbron",
+    "Pankaj Nathani"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

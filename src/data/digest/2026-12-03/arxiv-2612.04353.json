@@ -1,0 +1,20 @@
+{
+  "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.04353",
+  "date": "2026-12-03",
+  "tags": [
+    "cs.LG",
+    "cs.AI",
+    "math.OC"
+  ],
+  "interest_score": 7,
+  "why_read": "A solid theoretical and practical contribution to efficiently bounding neural network sensitivity, useful for robustness and safety-critical ML work.",
+  "analysis": "The Lipschitz constant measures how much a neural network's output can change given a small change in input, and tight estimates of it matter for robustness guarantees, control systems, and training stability. This paper reformulates a known but slow optimization method (semidefinite programming) into a faster recursive form, breaking the big problem into many small, easily solvable one-dimensional convex subproblems. The claimed result is a speedup of multiple orders of magnitude while producing tighter bounds, scaling to networks with 100 million parameters in seconds. This is a meaningful engineering and theory contribution for people working on certified robustness or safety analysis of large models.",
+  "authors": [
+    "Hongbo Chen",
+    "Zihao Ren"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

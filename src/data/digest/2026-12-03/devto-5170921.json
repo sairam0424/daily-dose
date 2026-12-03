@@ -1,0 +1,19 @@
+{
+  "title": "Pip the Robot Who Forgot Everything: A Storybook Guide to AI Agent Memory",
+  "source": "devto",
+  "url": "https://dev.to/amananandrai/pip-the-robot-who-forgot-everything-a-storybook-guide-to-ai-agent-memory-10cp",
+  "date": "2026-12-03",
+  "tags": [
+    "ai",
+    "agents",
+    "rag",
+    "beginners"
+  ],
+  "interest_score": 4,
+  "why_read": "A storybook-style explainer of AI agent memory techniques, accessible but likely light on technical depth given its format.",
+  "analysis": "This piece uses a children's-story framing (a robot named Pip who forgets everything) to introduce real concepts in AI agent memory systems, like different retrieval and storage strategies. The approach suggests it's aimed at readers new to the topic rather than practitioners already familiar with agent memory architectures. It references real memory tools and concepts in 2026-era agent building, but the whimsical format likely trades depth for accessibility. Worth a quick read for beginners, less useful for engineers already building production agent memory systems.",
+  "authors": [],
+  "reactions": 26,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F20uztefe7u9j21tqymtm.jpg"
+}

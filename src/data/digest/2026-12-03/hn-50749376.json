@@ -1,0 +1,17 @@
+{
+  "title": "Prelude 9B open European model",
+  "source": "hn",
+  "url": "https://openeurollm.eu/blog/prelude-announcement",
+  "date": "2026-12-03",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "Announcement of a new open-weight European language model, relevant to those tracking alternatives to US/Chinese-dominated model ecosystems.",
+  "analysis": "This seems to be about a 9-billion parameter open model positioned as a European alternative, likely tied to sovereignty and regulatory concerns (data residency, EU AI Act compliance). Technically, a 9B model is small enough to run on consumer or modest server hardware, which matters for accessibility and local deployment. The interest here is more geopolitical and ecosystem-related than a technical breakthrough, since many open models of similar size already exist. Worth a skim for people tracking the open-model landscape rather than a must-read for core ML researchers.",
+  "authors": [
+    "magru"
+  ],
+  "hn_id": 50749376,
+  "points": 466,
+  "image_url": "https://openeurollm.eu/opengraph-image.jpg",
+  "favicon_url": "https://openeurollm.eu/favicon.ico?favicon.0e20dyklho1l9.ico"
+}
