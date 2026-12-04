@@ -1,0 +1,17 @@
+{
+  "title": "Qwen4-35B-A3B",
+  "source": "hn",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "date": "2026-12-04",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A new large mixture-of-experts open model release (Qwen4-35B-A3B) is relevant to anyone evaluating or deploying open LLMs.",
+  "analysis": "The title names a specific model size and architecture, 35B total parameters with roughly 3B active via mixture-of-experts routing, continuing the Qwen series. Mixture-of-experts models trade some complexity for better compute efficiency at inference, which matters for anyone self-hosting large models. Given Qwen's track record of strong open releases, this is likely of real interest to practitioners, though the actual benchmarks and license details aren't shown here.",
+  "authors": [
+    "Philpax"
+  ],
+  "hn_id": 50755448,
+  "points": 718,
+  "image_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+  "favicon_url": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=32"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Prelude 9B open European model",
+  "source": "hn",
+  "url": "https://openeurollm.eu/blog/prelude-announcement",
+  "date": "2026-12-04",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A new open European foundation model is noteworthy for the ongoing push toward non-US/non-Chinese AI sovereignty, though substance depends on benchmarks not shown here.",
+  "analysis": "This refers to a new open-weight language model called Prelude 9B, apparently developed in Europe. The high engagement suggests it's being discussed as part of the broader trend of regional alternatives to US and Chinese AI labs. Without more detail on training data, benchmarks, or licensing, it's hard to judge real technical merit versus geopolitical interest. Still, open European models are relatively rare and worth tracking for engineers interested in model diversity and sovereignty concerns.",
+  "authors": [
+    "magru"
+  ],
+  "hn_id": 50749376,
+  "points": 901,
+  "image_url": "https://openeurollm.eu/opengraph-image.jpg",
+  "favicon_url": "https://openeurollm.eu/favicon.ico?favicon.0e20dyklho1l9.ico"
+}

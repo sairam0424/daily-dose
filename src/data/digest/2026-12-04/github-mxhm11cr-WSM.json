@@ -1,0 +1,16 @@
+{
+  "title": "mxhm11cr/WSM",
+  "source": "github",
+  "url": "https://github.com/mxhm11cr/WSM",
+  "date": "2026-12-04",
+  "tags": [
+    "C++"
+  ],
+  "interest_score": 4,
+  "why_read": "A tool claiming to run macOS apps on Windows is interesting in concept but likely relies on murky compatibility layers or virtualization tricks worth scrutinizing before trusting.",
+  "analysis": "This project advertises running macOS applications directly on a Windows desktop with integrated windows, which typically implies either emulation, a hidden virtual machine, or some compatibility layer since macOS binaries don't natively run on Windows. Such projects often raise questions about licensing, since macOS's EULA restricts running it outside Apple hardware, and about how seamless and reliable the 'integration' really is. It could be a genuinely clever engineering hack worth understanding, but without more technical detail it's hard to judge robustness or legality. The idea is more of a curiosity than a tool most engineers would adopt in production.",
+  "authors": [],
+  "stars": 2656,
+  "image_url": "https://opengraph.githubassets.com/2b5958f25dbe6acf512f5e89f24309f96efde7871fd624c6a6f8c4090aa5ef7c/mxhm11cr/WSM",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

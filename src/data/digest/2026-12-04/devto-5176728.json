@@ -1,0 +1,19 @@
+{
+  "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
+  "source": "devto",
+  "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
+  "date": "2026-12-04",
+  "tags": [
+    "ai",
+    "googlecloud",
+    "gemini",
+    "agents"
+  ],
+  "interest_score": 5,
+  "why_read": "A concrete first-person account of building an AI-driven video editing pipeline using Gemini's agentic tools, useful if you're exploring AI-assisted content production workflows.",
+  "analysis": "The author, a staff engineer, describes replacing traditional video editing software like Premiere or DaVinci Resolve with an agent-driven pipeline built around a tool called Gemini Neon inside an 'Antigravity' agent environment. The pipeline reportedly handles audio-video syncing, cutting, and animations through natural language conversation rather than manual timeline editing. This is a practical case study in applying LLM agents to a creative workflow, which is useful as a pattern even if the specific tools are proprietary and Google-centric. It's more of a product demo than a deep technical dive into how the underlying system works.",
+  "authors": [],
+  "reactions": 31,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.patrickjohnkelly.com%2Fimages%2Fhow-i-turned-gemini-neon-into-a-full-video-production-pipeline%2Fbanner-how-i-turned-gemini-neon-into-a-full-video-production-pipeline.png"
+}

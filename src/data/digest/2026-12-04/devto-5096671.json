@@ -1,0 +1,19 @@
+{
+  "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
+  "source": "devto",
+  "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai",
+  "date": "2026-12-04",
+  "tags": [
+    "mcp",
+    "ai",
+    "testing",
+    "typescript"
+  ],
+  "interest_score": 7,
+  "why_read": "A small but rigorous controlled experiment testing whether more explicit tool descriptions actually improve an AI agent's tool-selection accuracy, which is a practically useful and underexplored question.",
+  "analysis": "The piece investigates a very concrete and testable question for anyone building AI agent tool-calling systems: does writing clearer, more explicit descriptions of what a tool does actually improve the agent's ability to pick the right one? The author designs a controlled evaluation holding tool names, argument schemas, and ordering constant while varying only the description text between brief and explicit versions, which is good experimental hygiene. They explicitly guard against a common confound, changing multiple things at once and misattributing the effect to wording alone. This kind of small, well-controlled empirical test is more useful to practitioners than many larger, noisier benchmark claims about agent tool use.",
+  "authors": [],
+  "reactions": 20,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi1cbwsvtdnmgkx6mts7m.jpg"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Cloudflare will be fully post-quantum in 2027",
+  "source": "hn",
+  "url": "https://blog.cloudflare.com/project-quantum-leap/",
+  "date": "2026-12-04",
+  "tags": [],
+  "interest_score": 8,
+  "why_read": "A concrete migration timeline for post-quantum cryptography from a major infrastructure provider is directly relevant to anyone building secure systems.",
+  "analysis": "Cloudflare is committing to a specific date, 2027, for being fully post-quantum in its cryptographic protocols across its network. This matters because post-quantum migration is one of the largest looming changes in applied cryptography, affecting TLS, key exchange, and certificate infrastructure at internet scale. Engineers who build on top of Cloudflare or manage their own TLS stacks will need to understand the new algorithms, like lattice-based schemes, and their performance and compatibility tradeoffs. The topic is technically substantive and has real deadlines attached, not just speculation.",
+  "authors": [
+    "jupenur"
+  ],
+  "hn_id": 50744609,
+  "points": 854,
+  "image_url": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW4A9XHK978VWC1J7FZFR2.01M8XW4AMK5YM74353F3PXW3B8.png",
+  "favicon_url": "https://blog.cloudflare.com/favicon.ico"
+}

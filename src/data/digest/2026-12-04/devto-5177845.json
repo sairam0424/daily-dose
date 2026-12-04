@@ -1,0 +1,20 @@
+{
+  "title": "Catbot Skin Update and Performance Optimization 🪞",
+  "source": "devto",
+  "url": "https://dev.to/annavi11arrea1/catbot-skin-update-and-performance-optimization-1n5g",
+  "date": "2026-12-04",
+  "tags": [
+    "ai",
+    "blender",
+    "claude",
+    "webdev"
+  ],
+  "interest_score": 3,
+  "why_read": "A hobbyist devlog about optimizing a 3D character model's rendering performance, interesting mainly to indie game/graphics developers rather than general engineers.",
+  "analysis": "This is a personal project update describing how the author redesigned a 3D character ('Catbot') to cut draw calls by 86% and significantly reduce file size and mesh complexity for better frame rates. The specific numbers, like reducing 347 draw calls to 47 and texture data from 12.9MB to 0.7MB, show real, concrete graphics optimization work rather than vague claims. It's a decent practical example of mesh and material optimization techniques in real-time 3D rendering, likely using something like Three.js or a web-based engine. The scope is narrow and casual, more of a fun devlog than a broadly applicable technical article.",
+  "authors": [],
+  "reactions": 24,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fphstkgjya57kdbmjv3vg.png",
+  "favicon_url": "https://media2.dev.to/dynamic/image/width=32,height=,fit=scale-down,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F8j7kvp660rqzt99zui8e.png"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "lobomfz/VIctory-xmem",
+  "source": "github",
+  "url": "https://github.com/lobomfz/VIctory-xmem",
+  "date": "2026-12-04",
+  "tags": [
+    "Rust"
+  ],
+  "interest_score": 2,
+  "why_read": "No description is provided, and the name suggests possible game-cheat or memory-hacking tooling, making it hard to assess genuine technical value.",
+  "analysis": "There's no description text to evaluate, only a repo name and stats, and 'xmem' combined with high fork count hints this could be a memory-editing or cheat-engine style tool, common in gaming communities. Without more context it's impossible to confirm whether this is a legitimate reverse-engineering or debugging utility or something more dubious like a game cheat. Given the ambiguity, it doesn't meet the bar for a professional technical digest focused on substantive engineering content. It's not clearly harmful enough to exclude outright, but there's too little verifiable technical substance to recommend.",
+  "authors": [],
+  "stars": 1953,
+  "image_url": "https://opengraph.githubassets.com/51a18928708210830c9aabbf3807aac4310714ea01d3981ecd91d9448dcdcf32/lobomfz/VIctory-xmem",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

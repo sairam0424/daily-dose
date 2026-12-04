@@ -1,0 +1,33 @@
+{
+  "title": "Agentic Geometric Perception",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.06322",
+  "date": "2026-12-04",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "interest_score": 7,
+  "why_read": "An interesting demonstration that letting an AI agent dynamically write and run its own geometry-processing code beats hand-built pipelines across many 3D vision tasks.",
+  "analysis": "This paper applies the agentic coding paradigm, where an AI writes and executes programs on the fly, to classic computer vision problems like camera pose estimation, point tracking, and view synthesis. Instead of training a new model, the authors give an off-the-shelf coding agent access to existing geometric methods as callable tools and let it assemble a custom pipeline per input. The headline result, beating the best fixed pipeline in 15 of 16 settings with up to 5.8x accuracy gains, is notable because it suggests search over algorithms, not just better algorithms, is a real lever. This matters for anyone in robotics or 3D vision who currently relies on brittle, hand-tuned pipelines for real-world geometric reasoning.",
+  "authors": [
+    "Seokju Cho",
+    "Chan Hee Song",
+    "Abhishek Badki",
+    "Hang Su",
+    "Bowen Wen",
+    "Ryo Hachiuma",
+    "Byung-Kwan Lee",
+    "Siyi Chen",
+    "Valts Blukis",
+    "Chiao-An Yang",
+    "Sifei Liu",
+    "Stan Birchfield",
+    "Jan Kautz",
+    "Seungryong Kim",
+    "Yu-Chiang Frank Wang",
+    "Min-Hung Chen"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}
