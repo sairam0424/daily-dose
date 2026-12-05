@@ -1,0 +1,16 @@
+{
+  "title": "Wangdev0/ebti",
+  "source": "github",
+  "url": "https://github.com/Wangdev0/ebti",
+  "date": "2026-12-05",
+  "tags": [
+    "TypeScript"
+  ],
+  "interest_score": 5,
+  "why_read": "An open-source event engine for normalizing financial market events across Solana, Robinhood Chain, and file imports into a recomputable, auditable record format.",
+  "analysis": "This project appears to build a unified event schema for financial/market activity, capturing who performed an action, what asset was involved, when it happened, and a cryptographic or computational proof that lets the record be independently recomputed and verified. This kind of standardization is useful in fintech and crypto contexts where data provenance and auditability matter, especially across heterogeneous sources like blockchain data and manual file imports. The emphasis on \"proof you can recompute\" suggests some attention to verifiability rather than just raw data logging, which is a reasonable engineering goal. Without more detail on implementation, it's hard to judge technical depth, but the problem framing is a legitimate and moderately interesting data-engineering challenge.",
+  "authors": [],
+  "stars": 1161,
+  "image_url": "https://opengraph.githubassets.com/49d8b8954e82dd372be11ade30ccd74a731c424dcf404c1ae3d04a907c489835/Wangdev0/ebti",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

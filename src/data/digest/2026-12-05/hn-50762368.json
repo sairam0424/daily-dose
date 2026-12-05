@@ -1,0 +1,17 @@
+{
+  "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+  "source": "hn",
+  "url": "https://cleanyour.tv",
+  "date": "2026-12-05",
+  "tags": [],
+  "interest_score": 4,
+  "why_read": "A practical ad-blocking tool for Android TV that is useful to some people but technically shallow compared to other items in this digest.",
+  "analysis": "This is a utility project aimed at removing ads and preinstalled bloatware from Android TV and Google TV devices. It likely works through ADB debloating, hosts-file blocking, or similar established techniques rather than introducing novel engineering. It is useful for consumers and hobbyists who want cleaner smart TV interfaces, but it doesn't present new technical ideas for a professional audience. The high engagement reflects general consumer interest in ad removal rather than deep technical substance.",
+  "authors": [
+    "kls0e"
+  ],
+  "hn_id": 50762368,
+  "points": 427,
+  "image_url": "https://cleanyour.tv/docs/og.png",
+  "favicon_url": "https://cleanyour.tv/icon.svg"
+}

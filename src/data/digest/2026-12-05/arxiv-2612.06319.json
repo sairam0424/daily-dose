@@ -1,0 +1,25 @@
+{
+  "title": "Learning to Learn Experiential Knowledge",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.06319",
+  "date": "2026-12-05",
+  "tags": [
+    "cs.CL",
+    "cs.LG"
+  ],
+  "interest_score": 7,
+  "why_read": "A concrete and well-evaluated approach to having language model agents build genuinely reusable notes from experience, with measurable gains over naive memory approaches.",
+  "analysis": "The paper tackles a real limitation of current LLM agents: they don't reliably convert past task experience into generalizable lessons, often just recording irrelevant specifics instead of reusable rules. The authors train a separate small model, called NoteTaker, whose job is specifically to update a persistent notebook after each task, trained first by imitating a teacher and then by reinforcement learning that rewards notes based on their effect on later tasks. On 40-task streams across three different benchmark environments, this trained notebook model roughly doubles average success rate, and the improvement reportedly transfers to new tools, environments, and longer task streams. This is a meaningful, measurable step toward lifelong-learning agents rather than just a prompting trick, which makes it worth attention from people building agent systems.",
+  "authors": [
+    "Tong Chen",
+    "Teng Xiao",
+    "Mohan Cao",
+    "Chuanyang Jin",
+    "Faeze Brahman",
+    "Akari Asai",
+    "Hannaneh Hajishirzi",
+    "Luke Zettlemoyer"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

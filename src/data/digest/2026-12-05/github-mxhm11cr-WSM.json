@@ -1,0 +1,16 @@
+{
+  "title": "mxhm11cr/WSM",
+  "source": "github",
+  "url": "https://github.com/mxhm11cr/WSM",
+  "date": "2026-12-05",
+  "tags": [
+    "C++"
+  ],
+  "interest_score": 5,
+  "why_read": "A practical compatibility tool letting users run macOS apps on Windows, interesting mainly as an engineering feat of cross-platform app virtualization or emulation.",
+  "analysis": "This project appears to let Windows users run native macOS applications through some kind of background runtime that renders app windows within the Windows desktop, implying either emulation, a translation layer, or virtualization under the hood. Getting macOS binaries to run outside Apple hardware is technically nontrivial given Apple's architecture and licensing restrictions, so the approach taken (whether QEMU-based, Darling-like, or a VM wrapper) would be the most interesting technical detail, which isn't specified here. It's a useful tool for specific workflows but the lack of technical detail in the description limits how much can be assessed about its real sophistication. The C++ codebase and reasonable star count suggest an active, nontrivial project worth a look for cross-platform engineers.",
+  "authors": [],
+  "stars": 3245,
+  "image_url": "https://opengraph.githubassets.com/a80e082bb8746dc6b7819cef595dabf902b1516213229aab948424d61a52aeea/mxhm11cr/WSM",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

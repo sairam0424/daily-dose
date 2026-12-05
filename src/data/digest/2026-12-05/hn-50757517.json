@@ -1,0 +1,17 @@
+{
+  "title": "Intellectual Debt After Generative AI",
+  "source": "hn",
+  "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+  "date": "2026-12-05",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A thoughtful essay topic on how generative AI changes what kind of understanding and skill humans retain, which is a substantive and under-discussed concern for engineers relying on AI tools.",
+  "analysis": "\"Intellectual debt\" is a concept originally used to describe situations where we gain working systems or predictions without understanding why they work, and this piece seems to extend that idea to generative AI. For software engineers, this is directly relevant because AI coding assistants can produce working code or designs without the engineer building a mental model of why it works. The discussion volume suggests many practitioners have opinions grounded in real experience with AI-assisted development. It is more of a reflective essay than a technical deep-dive, so its value depends heavily on the quality of argument rather than new data.",
+  "authors": [
+    "theanonymousone"
+  ],
+  "hn_id": 50757517,
+  "points": 491,
+  "image_url": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+  "favicon_url": "https://www.noemamag.com/wp-content/uploads/2020/06/cropped-ms-icon-310x310-1-32x32.png"
+}

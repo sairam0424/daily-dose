@@ -1,0 +1,23 @@
+{
+  "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.06318",
+  "date": "2026-12-05",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "interest_score": 6,
+  "why_read": "A practical efficiency technique for speeding up diffusion transformer image/video generation by caching features far more compactly than existing approaches.",
+  "analysis": "Diffusion transformer models are slow because they repeat similar computations across many denoising steps, and feature caching tries to reuse results from previous steps instead of recomputing them. This paper notices that certain normalization parameters inside these models have a simple, low-rank structure, letting them store a much smaller compressed version of the cache instead of full feature maps. They report 90 to 99 percent memory reduction compared to standard caching, while also improving both speed and output quality through an added correction step. This is a solid, practically useful systems-level optimization for anyone deploying diffusion models at scale, though it is incremental rather than conceptually new.",
+  "authors": [
+    "Mian-Heng Shan",
+    "Cheng-De Fan",
+    "Cheng-Yu Yang",
+    "Cheng-Kuan Lin",
+    "Yu-Chee Tseng",
+    "Yu-Lun Liu"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

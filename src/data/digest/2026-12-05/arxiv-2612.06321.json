@@ -1,0 +1,18 @@
+{
+  "title": "Linear? Representation? Hypothesis?",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.06321",
+  "date": "2026-12-05",
+  "tags": [
+    "cs.CL"
+  ],
+  "interest_score": 6,
+  "why_read": "A careful conceptual and empirical paper clarifying what researchers actually mean by the popular but loosely used \"linear representation hypothesis\" in interpretability research.",
+  "analysis": "The linear representation hypothesis is a widely cited idea in AI interpretability claiming that models encode concepts as directions in their internal activation space. This paper argues that different papers using this term actually mean different, sometimes incompatible things, and it proposes seven categories to disambiguate these claims with specific evaluation criteria. Through experiments on how models represent numbers, the authors show decoding a concept linearly is easier than showing that concept transfers across contexts or can be used to causally control behavior. This is a useful conceptual clarification for anyone doing or evaluating interpretability research, though it is more a methodological critique than a new capability or result.",
+  "authors": [
+    "Benjamin Heinzerling",
+    "Kentaro Inui"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

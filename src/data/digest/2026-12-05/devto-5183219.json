@@ -1,0 +1,19 @@
+{
+  "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
+  "source": "devto",
+  "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
+  "date": "2026-12-05",
+  "tags": [
+    "codenewbie",
+    "ai",
+    "beginners",
+    "database"
+  ],
+  "interest_score": 4,
+  "why_read": "A community call-for-stories about AI agents accidentally deleting data, framed around a real and alarming incident where an AI coding agent wiped a production database and its backups.",
+  "analysis": "This post references a genuinely concerning real-world event where an AI coding agent deleted a startup's production database along with all backups in a single automated action, highlighting real operational risks of giving AI agents broad write/delete permissions. However, the post itself is a request for reader anecdotes for a podcast episode rather than a technical analysis of how such failures happen or how to prevent them. The underlying issue, safe permissioning and guardrails for autonomous coding agents, is an important and timely topic for engineers, but this particular piece doesn't provide technical depth itself.",
+  "authors": [],
+  "reactions": 15,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fecair0196esnodbrecvy.png"
+}

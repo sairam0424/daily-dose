@@ -1,0 +1,16 @@
+{
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "source": "hn",
+  "url": "https://an.dywa.ng/ecc.html",
+  "date": "2026-12-05",
+  "tags": [],
+  "interest_score": 8,
+  "why_read": "A juicy question about whether an AI system independently rediscovered a known NSA-level cryptographic attack is genuinely interesting to security-minded engineers.",
+  "analysis": "This item discusses a claim that an AI model, likely during some security research or fuzzing exercise, independently surfaced a cryptographic weakness that the NSA reportedly already knew about since 2015. The technical interest lies in what it reveals about AI's ability to do novel-seeming analysis versus pattern-matching on leaked or public knowledge. It touches on real questions in applied cryptography and AI capability evaluation, which are both active and contested areas. The large discussion volume suggests the community found real substance to debate, not just hype.",
+  "authors": [
+    "cbeuw"
+  ],
+  "hn_id": 50762585,
+  "points": 784,
+  "favicon_url": "https://an.dywa.ng/favicon.png"
+}

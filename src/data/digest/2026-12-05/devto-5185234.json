@@ -1,0 +1,18 @@
+{
+  "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
+  "source": "devto",
+  "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e",
+  "date": "2026-12-05",
+  "tags": [
+    "devchallenge",
+    "mlhacks",
+    "hackathon"
+  ],
+  "interest_score": 2,
+  "why_read": "An announcement of a hackathon writing contest winner, interesting mainly to the hackathon community rather than to engineers seeking technical depth.",
+  "analysis": "This post announces the winner of a monthly writing challenge for hackathon participants, highlighting a project called Provenance that verifies video authenticity by chaining frame hashes to a physical RFID tag. The underlying project concept, proving video came directly from a camera using hash chains and short segment verification against deepfakes, is mildly interesting, but this post itself is just an announcement and prize notice rather than a technical writeup. Readers wanting real detail would need to follow the embedded link to the actual project post rather than this summary.",
+  "authors": [],
+  "reactions": 57,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0yu7irwoz3q4c5pla6rj.png"
+}

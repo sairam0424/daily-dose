@@ -1,0 +1,16 @@
+{
+  "title": "How I almost found the eMudhra d=4 Private Key",
+  "source": "hn",
+  "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+  "date": "2026-12-05",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A detailed account of a near-miss cryptographic key recovery attempt against a real certificate authority, which offers concrete lessons in applied cryptanalysis and PKI security.",
+  "analysis": "This piece appears to describe an attempt to recover or guess a private key associated with eMudhra, an Indian certificate authority, related to a specific key parameter labeled d=4. This is the kind of deep technical narrative that illustrates real weaknesses in RSA or similar key generation, and such near-misses are valuable because they show practical attack methodology even when they fail. The relatively high point count with moderate comments suggests strong technical interest without devolving into unproductive debate. This is a solid, concrete security research writeup likely to interest cryptography and PKI practitioners.",
+  "authors": [
+    "hannob"
+  ],
+  "hn_id": 50758376,
+  "points": 349,
+  "favicon_url": "https://blog.hboeck.de/bicon.svg"
+}
