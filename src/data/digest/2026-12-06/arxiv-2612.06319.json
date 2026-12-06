@@ -1,0 +1,25 @@
+{
+  "title": "Learning to Learn Experiential Knowledge",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.06319",
+  "date": "2026-12-06",
+  "tags": [
+    "cs.CL",
+    "cs.LG"
+  ],
+  "interest_score": 7,
+  "why_read": "A solid empirical result showing that training a model to explicitly learn what to keep in a persistent memory notebook substantially outperforms ad hoc memory strategies for language model agents across many tasks.",
+  "analysis": "The paper addresses a real limitation of current language model agents: they struggle to turn past task experience into generalizable lessons rather than just task-specific trivia. The authors train a separate 'notebook' model using supervised fine-tuning followed by reinforcement learning, where the memory updates are rewarded based on how much they help with later, not just immediate, tasks. Tested on 40-task streams across three benchmark environments, their trained 9B model nearly doubles the success rate compared to prior memory approaches with the same underlying model. The gains also transfer to new tools, environments, and longer task streams, suggesting the learned memory policy captures something genuinely reusable rather than overfitting to the training setup.",
+  "authors": [
+    "Tong Chen",
+    "Teng Xiao",
+    "Mohan Cao",
+    "Chuanyang Jin",
+    "Faeze Brahman",
+    "Akari Asai",
+    "Hannaneh Hajishirzi",
+    "Luke Zettlemoyer"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

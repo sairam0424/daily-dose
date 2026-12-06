@@ -95,3 +95,4 @@
 {"date":"2026-12-03","model":"global.anthropic.claude-sonnet-5","inputTokens":8289,"outputTokens":5944,"costUsd":0.076018,"itemCount":20,"flaggedAnomalous":false}
 {"date":"2026-12-04","model":"global.anthropic.claude-sonnet-5","inputTokens":8002,"outputTokens":5834,"costUsd":0.074344,"itemCount":20,"flaggedAnomalous":false}
 {"date":"2026-12-05","model":"global.anthropic.claude-sonnet-5","inputTokens":7904,"outputTokens":5639,"costUsd":0.072198,"itemCount":20,"flaggedAnomalous":false}
+{"date":"2026-12-06","model":"global.anthropic.claude-sonnet-5","inputTokens":8181,"outputTokens":6120,"costUsd":0.077562,"itemCount":20,"flaggedAnomalous":false}

@@ -1,0 +1,17 @@
+{
+  "title": "Mistral Vibe: The coding agent for chonky codebases",
+  "source": "hn",
+  "url": "https://mistral.ai/products/vibe/",
+  "date": "2026-12-06",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "A new coding agent product release from Mistral targeting large codebases is relevant for engineers evaluating AI coding tools, though it's primarily a product announcement.",
+  "analysis": "Mistral Vibe is apparently a coding agent designed to handle large, complex codebases, entering a crowded field already occupied by tools like Cursor, Aider, and Copilot Workspace. The technical interest here lies in how it handles context management, retrieval, and code navigation at scale, which is the hard part of agentic coding tools. Without deeper technical detail in the title alone, this reads as a product launch rather than a research contribution, but worth a skim for engineers tracking the agentic coding tool landscape.",
+  "authors": [
+    "doener"
+  ],
+  "hn_id": 50774578,
+  "points": 329,
+  "image_url": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+  "favicon_url": "https://www.google.com/s2/favicons?domain=mistral.ai&sz=32"
+}

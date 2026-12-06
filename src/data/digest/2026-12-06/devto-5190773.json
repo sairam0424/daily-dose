@@ -1,0 +1,19 @@
+{
+  "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
+  "source": "devto",
+  "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
+  "date": "2026-12-06",
+  "tags": [
+    "ai",
+    "buildinpublic",
+    "opensource",
+    "javascript"
+  ],
+  "interest_score": 3,
+  "why_read": "A beginner's casual walkthrough of building a simple Q-learning game is a decent entry point for newcomers to reinforcement learning but offers little for experienced engineers.",
+  "analysis": "The author describes building a fighting game where an AI opponent learns from the player using Q-learning, a classic and relatively simple reinforcement learning technique suitable for small discrete-action games. The post is written in a casual, narrative style describing the exploratory process of going from a basic game to adding a learning component, rather than providing deep technical analysis of the algorithm or its tuning. This is a fine project for someone learning reinforcement learning basics for the first time, but it doesn't introduce new techniques or deep insights for experienced practitioners. The writing suggests heavy reliance on AI assistance throughout the ideation and development process.",
+  "authors": [],
+  "reactions": 54,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbgjlcuoz7kfmdwob952c.png"
+}

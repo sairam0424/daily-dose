@@ -1,0 +1,19 @@
+{
+  "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails Fresh After Compaction",
+  "source": "devto",
+  "url": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4",
+  "date": "2026-12-06",
+  "tags": [
+    "ai",
+    "programming",
+    "architecture",
+    "softwareengineering"
+  ],
+  "interest_score": 3,
+  "why_read": "A heavily jargon-laden post about maintaining AI agent instruction files uses invented pseudo-scientific terminology that makes it hard to extract concrete, verifiable technical guidance.",
+  "analysis": "This post is part of an ongoing series about maintaining AGENTS.md files, which are instruction documents used to guide AI coding agents, and it proposes rules of thumb for when to replace prose instructions with deterministic code checks. The core idea, that you should automate a check with code once the cost of repeatedly verifying something manually exceeds the one-time cost of writing deterministic validation, is a reasonable and fairly old software engineering principle dressed up in new terminology. The heavy use of invented formulas and percentages like a '9.87% reflex ceiling' without clear derivation makes it read more like marketing framing than rigorous measurement. There may be a kernel of practical insight buried in the piece, but the presentation makes it hard to trust the specific numbers without independently verifying the underlying methodology.",
+  "authors": [],
+  "reactions": 10,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx8b026cqr5do5st1iypo.jpg"
+}

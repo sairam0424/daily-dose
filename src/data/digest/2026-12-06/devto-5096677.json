@@ -1,0 +1,19 @@
+{
+  "title": "Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage",
+  "source": "devto",
+  "url": "https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj",
+  "date": "2026-12-06",
+  "tags": [
+    "nestjs",
+    "node",
+    "ai",
+    "backend"
+  ],
+  "interest_score": 5,
+  "why_read": "A concrete, practical explanation of using Node's AsyncLocalStorage in NestJS to safely isolate concurrent request state, a genuinely useful pattern for backend engineers building concurrent AI agent services.",
+  "analysis": "The post addresses a real and common concurrency bug: using a single mutable variable to track request-specific state breaks down when multiple requests run concurrently, since one can silently overwrite another's data. It explains and demonstrates using Node's AsyncLocalStorage to give each request its own isolated context that persists correctly across asynchronous operations like awaited tool calls. The example includes a concrete test with two simultaneous HTTP requests where one is cancelled, verifying the other keeps its correct identity and completes properly. This is a solid, narrowly-scoped practical pattern applicable well beyond AI-specific use cases, useful for anyone building concurrent request-scoped services in Node.js.",
+  "authors": [],
+  "reactions": 9,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzav2ukm73nysaoygqz2t.jpg"
+}

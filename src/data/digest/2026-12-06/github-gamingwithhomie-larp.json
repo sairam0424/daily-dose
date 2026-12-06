@@ -1,0 +1,16 @@
+{
+  "title": "gamingwithhomie/larp",
+  "source": "github",
+  "url": "https://github.com/gamingwithhomie/larp",
+  "date": "2026-12-06",
+  "tags": [
+    "HLSL"
+  ],
+  "interest_score": 6,
+  "why_read": "A reverse-engineered compatibility layer translating Xbox Series graphics calls to Windows D3D12 is a serious low-level systems and reverse engineering effort, interesting to graphics and emulation specialists despite obvious legal gray areas.",
+  "analysis": "This project is a compatibility layer that translates graphics API calls made by Xbox Series console software into Direct3D 12 calls that can run on Windows, similar in spirit to projects like Proton but targeting Xbox rather than Linux-to-Windows translation. The explicit disclaimer that it contains no game files, code, or assets indicates the maintainers are trying to stay within legal boundaries by sharing only the compatibility shim rather than copyrighted game content. This kind of low-level API translation work, written largely in shader language (HLSL), is technically demanding and relevant to people interested in console emulation or graphics API internals. The project's legal footing remains murky since reverse-engineering console runtimes can raise intellectual property concerns.",
+  "authors": [],
+  "stars": 2293,
+  "image_url": "https://opengraph.githubassets.com/6f03ec9ecbba3e7cec5ad87e8810a7eef648f2bbceaf2f362b00d00fd72f0d31/gamingwithhomie/larp",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

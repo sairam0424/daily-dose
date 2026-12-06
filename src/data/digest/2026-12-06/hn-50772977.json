@@ -1,0 +1,17 @@
+{
+  "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+  "source": "hn",
+  "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+  "date": "2026-12-06",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A concrete, consequential change to OpenSSH's default key generation algorithm matters directly to anyone managing SSH infrastructure or key rotation policies.",
+  "analysis": "OpenSSH reportedly is switching its default generated key type from ED25519 to ECDSA NISTP384, a notable change given ED25519 has been the recommended modern default for years. This matters because NIST curves have faced scrutiny over potential backdoors and trust concerns compared to Curve25519, so such a reversal would be controversial among security engineers. The large comment count suggests significant debate about the rationale, possibly tied to post-quantum transition plans or government/compliance requirements. This is a genuinely consequential infrastructure decision worth understanding before it affects key generation defaults.",
+  "authors": [
+    "throw0101d"
+  ],
+  "hn_id": 50772977,
+  "points": 553,
+  "image_url": "https://opengraph.githubassets.com/d56e23d470abcdd8daf4f01d75a0b1e6abfb5b078bf445023dfdb45da1b868c7/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

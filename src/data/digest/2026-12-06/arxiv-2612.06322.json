@@ -1,0 +1,33 @@
+{
+  "title": "Agentic Geometric Perception",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.06322",
+  "date": "2026-12-06",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "interest_score": 8,
+  "why_read": "A genuinely novel approach letting an AI agent write and execute custom programs per-sample for 3D geometry tasks, with strong empirical gains across 12 diverse benchmarks.",
+  "analysis": "This paper proposes using a coding agent to dynamically write and run custom inference programs for each individual 3D geometry problem, rather than relying on one fixed pipeline for all inputs. The agent can call existing geometry tools, inspect its own intermediate outputs, and adjust its approach when something looks wrong, which is different from standard feed-forward or optimization-based 3D vision methods. It achieves large accuracy improvements, up to 5.8 times, across 12 tasks including camera pose estimation and view synthesis, without any task-specific training. The result suggests agentic test-time search over the inference procedure itself could become a general strategy beyond just geometry.",
+  "authors": [
+    "Seokju Cho",
+    "Chan Hee Song",
+    "Abhishek Badki",
+    "Hang Su",
+    "Bowen Wen",
+    "Ryo Hachiuma",
+    "Byung-Kwan Lee",
+    "Siyi Chen",
+    "Valts Blukis",
+    "Chiao-An Yang",
+    "Sifei Liu",
+    "Stan Birchfield",
+    "Jan Kautz",
+    "Seungryong Kim",
+    "Yu-Chiang Frank Wang",
+    "Min-Hung Chen"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

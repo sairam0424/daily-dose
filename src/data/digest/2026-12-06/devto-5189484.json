@@ -1,0 +1,19 @@
+{
+  "title": "I Built a Programming Language with Inline Assembly in 5 Hours (On a $150 Phone). Here’s How H-Code Works.",
+  "source": "devto",
+  "url": "https://dev.to/hynaweb/i-built-a-programming-language-with-inline-assembly-in-5-hours-on-a-150-phone-heres-how-h-code-54i8",
+  "date": "2026-12-06",
+  "tags": [
+    "c",
+    "opensource",
+    "buildinpublic",
+    "assembly"
+  ],
+  "interest_score": 4,
+  "why_read": "A fun personal project building a toy programming language that transpiles to C on a phone, interesting as a learning exercise but not a substantive technical contribution.",
+  "analysis": "The author built a small experimental language called H-code that compiles to C99/C11 source code rather than building an interpreter or bytecode virtual machine, which is a reasonable design choice to piggyback on mature C compiler optimizations. The pipeline follows a standard structure of lexer, recursive descent parser, and AST generation, which is a well-trodden but genuinely educational path for understanding compiler construction. Building it entirely on a budget Android phone using Termux is an interesting personal constraint, but the technical content itself covers well-known compiler design basics. This is best suited as an inspirational or beginner-friendly read rather than offering novel techniques.",
+  "authors": [],
+  "reactions": 34,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo5nxtryde0xzrnbhvhjj.jpg"
+}

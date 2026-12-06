@@ -1,0 +1,19 @@
+{
+  "title": "Monuments of India, Part 5: 24 Courts and Colleges, an Anatomy View and Camera Angles for Every Monument",
+  "source": "devto",
+  "url": "https://dev.to/amananandrai/monuments-of-india-part-5-24-courts-and-colleges-an-anatomy-view-and-camera-angles-for-every-i9c",
+  "date": "2026-12-06",
+  "tags": [
+    "javascript",
+    "threejs",
+    "webdev",
+    "showdev"
+  ],
+  "interest_score": 4,
+  "why_read": "An impressive creative and visualization project modeling Indian monuments entirely in three.js code without using scanned assets, more of a design/graphics showcase than a technical deep dive.",
+  "analysis": "This project procedurally builds detailed 3D models of historical Indian monuments purely through three.js code, without relying on any downloaded or scanned 3D assets, which is a substantial manual modeling effort. The described features, like hand-placed camera angles, labeled anatomical breakdowns, and stylized map icons, show significant polish and attention to user experience. It's primarily a content and visualization project rather than one demonstrating new technical techniques, though the scale of 225 hand-modeled monuments is impressive as a sustained personal effort. Readers interested in three.js, procedural modeling, or cultural heritage visualization may find it inspiring, but there's limited transferable technical insight for most software engineers.",
+  "authors": [],
+  "reactions": 13,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhm3nudvvvx4faypjrdog.jpg"
+}

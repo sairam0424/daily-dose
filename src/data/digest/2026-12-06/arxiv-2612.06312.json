@@ -1,0 +1,20 @@
+{
+  "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.06312",
+  "date": "2026-12-06",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "interest_score": 7,
+  "why_read": "A notable efficiency result training a competitive video-based 'world model' for Minecraft from scratch in under 50 GPU hours, which is remarkably cheap compared to typical video diffusion training costs.",
+  "analysis": "World models are systems that learn to simulate how an environment changes over time, and training them with video diffusion techniques is normally extremely expensive, often limiting research to just fine-tuning existing large models. This paper introduces a training recipe combining a highly compressed video autoencoder, a diffusion-based decoder, and an efficient predictor architecture to make training dramatically cheaper. The resulting Minecraft world model reportedly beats existing open-source alternatives despite needing only 50 GPU hours of training from scratch, and does so without relying on pretrained visual encoders or privileged 3D position information. This kind of efficiency breakthrough could meaningfully lower the barrier for more researchers to experiment with world model architectures.",
+  "authors": [
+    "Jerry Xiong",
+    "Ying Shen",
+    "Ismini Lourentzou"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

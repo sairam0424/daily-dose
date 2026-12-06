@@ -1,0 +1,17 @@
+{
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "source": "hn",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "date": "2026-12-06",
+  "tags": [],
+  "interest_score": 4,
+  "why_read": "A joint PR-style statement between two AI labs about cryptography advances is likely thin on technical substance and heavy on messaging, but the title and framing (and its heavy comment count) suggest it may be satire or a notable governance moment worth checking.",
+  "analysis": "This item claims to be a joint statement from Anthropic and OpenAI about cryptography advances, which is an unusual pairing given these are typically rival AI labs, so this may be either a significant genuine disclosure or satire/clickbait. Without the actual text, it's hard to verify the technical claims, but a real joint cryptography disclosure between two major AI labs would be noteworthy for security practitioners. The high engagement suggests controversy or confusion rather than purely technical interest. Readers should approach skeptically until the actual content is verified.",
+  "authors": [
+    "aghuang"
+  ],
+  "hn_id": 50775641,
+  "points": 915,
+  "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+  "favicon_url": "https://www.anthropic.com/favicon.ico"
+}
