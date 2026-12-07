@@ -1,0 +1,15 @@
+{
+  "title": "larpcity/larp",
+  "source": "github",
+  "url": "https://github.com/larpcity/larp",
+  "date": "2026-12-07",
+  "tags": [
+    "HLSL"
+  ],
+  "interest_score": 5,
+  "why_read": "A compatibility layer project aiming to run Xbox Series titles on Windows via D3D12, interesting to reverse-engineering and graphics enthusiasts but with likely legal/IP complications.",
+  "analysis": "This project describes itself as a compatibility layer translating Xbox Series API calls to Direct3D 12 on Windows, written largely in HLSL (shader code), which implies deep low-level graphics and API emulation work. The explicit disclaimer 'no game files, code, or assets' signals awareness of the legal gray zone such console compatibility projects typically operate in. Technically this kind of work is interesting for graphics engineers curious about console-to-PC API translation, similar in spirit to projects like Xenia or Proton. The lack of further detail in the description makes it hard to assess actual engineering depth versus aspiration.",
+  "authors": [],
+  "stars": 6043,
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

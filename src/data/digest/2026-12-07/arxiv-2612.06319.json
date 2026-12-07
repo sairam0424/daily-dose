@@ -1,0 +1,25 @@
+{
+  "title": "Learning to Learn Experiential Knowledge",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.06319",
+  "date": "2026-12-07",
+  "tags": [
+    "cs.CL",
+    "cs.LG"
+  ],
+  "interest_score": 7,
+  "why_read": "A concrete method for training language models to write and reuse their own notes across tasks, showing solid gains over simpler memory approaches on agent benchmarks.",
+  "analysis": "The paper tackles a real limitation of current language model agents: they don't reliably extract generalizable lessons from past tasks, often jotting down overly specific details that don't help later. Their method, NoteTaker, trains a separate smaller model to maintain a persistent notebook, using supervised fine-tuning followed by reinforcement learning that credits notebook updates based on how much they help future tasks. On 40-task streams across three agent benchmarks, the trained 9B notebook model lifts average success from 33.6 to 53.8, beating untrained memory approaches and even larger models. This is a meaningful empirical contribution to the growing area of agent memory and continual learning without retraining the base model.",
+  "authors": [
+    "Tong Chen",
+    "Teng Xiao",
+    "Mohan Cao",
+    "Chuanyang Jin",
+    "Faeze Brahman",
+    "Akari Asai",
+    "Hannaneh Hajishirzi",
+    "Luke Zettlemoyer"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

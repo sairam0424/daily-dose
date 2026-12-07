@@ -1,0 +1,16 @@
+{
+  "title": "Making open-source models reliable research assistants for mathematicians",
+  "source": "hn",
+  "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+  "date": "2026-12-07",
+  "tags": [],
+  "interest_score": 8,
+  "why_read": "A practical account of making open-source LLMs trustworthy enough for real mathematical research, which is a hard and underexplored reliability problem.",
+  "analysis": "This piece discusses efforts to turn open-source language models into tools mathematicians can actually trust for research assistance. The core challenge is reliability: math requires exact correctness, not plausible-sounding text, so hallucination and subtle logical errors are much more damaging than in casual chat use. High engagement suggests the HN community sees this as a genuine frontier problem rather than hype, touching on verification, tool use, and evaluation methodology. Worth reading for anyone interested in where LLM reasoning actually holds up under rigorous scrutiny.",
+  "authors": [
+    "iamjs"
+  ],
+  "hn_id": 50784883,
+  "points": 788,
+  "favicon_url": "https://cdn-front.hy.tencent.ai/logo.svg"
+}

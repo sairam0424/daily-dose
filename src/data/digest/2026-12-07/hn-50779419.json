@@ -1,0 +1,17 @@
+{
+  "title": "The bitter lesson for agent memory",
+  "source": "hn",
+  "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+  "date": "2026-12-07",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "Applies Sutton's well-known 'bitter lesson' framing to agent memory systems, a timely and conceptually useful angle on a messy design space.",
+  "analysis": "The 'bitter lesson' originally argued that general-purpose learning and search beat hand-crafted domain knowledge as compute scales; this piece seems to apply that lesson to how AI agents should manage memory. Agent memory design right now is full of ad hoc heuristics like summarization, vector retrieval, and manual note-taking, and the argument is likely that these will be superseded by more general learned approaches. This is a conceptually interesting framing for a problem many teams are currently solving with duct tape. Useful for engineers building agent systems to think about the long-term trajectory rather than just the current best hack.",
+  "authors": [
+    "tosh"
+  ],
+  "hn_id": 50779419,
+  "points": 571,
+  "image_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image",
+  "favicon_url": "https://hatchery.build/icon.svg?v=3"
+}

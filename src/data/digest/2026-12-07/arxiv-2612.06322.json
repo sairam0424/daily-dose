@@ -1,0 +1,33 @@
+{
+  "title": "Agentic Geometric Perception",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.06322",
+  "date": "2026-12-07",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "interest_score": 8,
+  "why_read": "A clever demonstration that letting an AI agent write and adapt its own inference program, rather than following a fixed pipeline, meaningfully beats specialized 3D vision methods.",
+  "analysis": "This paper studies 3D geometric perception tasks like camera pose estimation and point tracking, where current methods use a fixed pipeline decided in advance by researchers. The authors instead let a general coding agent write a custom program for each input, choosing which existing tools and reasoning steps to apply, without any task-specific training. Across 12 tasks and 16 benchmark settings this beat the best specialized method in 15 cases, sometimes by nearly 6x in accuracy, which is a striking result. It is technically interesting because it suggests the bottleneck in many perception problems is not raw model capability but the rigidity of how methods are combined.",
+  "authors": [
+    "Seokju Cho",
+    "Chan Hee Song",
+    "Abhishek Badki",
+    "Hang Su",
+    "Bowen Wen",
+    "Ryo Hachiuma",
+    "Byung-Kwan Lee",
+    "Siyi Chen",
+    "Valts Blukis",
+    "Chiao-An Yang",
+    "Sifei Liu",
+    "Stan Birchfield",
+    "Jan Kautz",
+    "Seungryong Kim",
+    "Yu-Chiang Frank Wang",
+    "Min-Hung Chen"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

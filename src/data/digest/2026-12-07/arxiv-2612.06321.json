@@ -1,0 +1,18 @@
+{
+  "title": "Linear? Representation? Hypothesis?",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.06321",
+  "date": "2026-12-07",
+  "tags": [
+    "cs.CL"
+  ],
+  "interest_score": 6,
+  "why_read": "A conceptual clarification of the 'linear representation hypothesis' in interpretability research, useful for anyone trying to make sense of inconsistent findings in that literature.",
+  "analysis": "The linear representation hypothesis claims that neural networks encode concepts as directions in their internal activation space, but the paper argues that different studies silently mean different things by 'linear' and 'representation.' The authors split this into seven distinct empirical claims, like whether a concept is linearly decodable, has a specific geometric structure, transfers across contexts, or can be used to causally control behavior. Their own experiments on number representations find good decoding accuracy but poor transfer and failed interventions, showing these claims really are separable. This is a useful conceptual tidying exercise for interpretability researchers rather than a flashy new result.",
+  "authors": [
+    "Benjamin Heinzerling",
+    "Kentaro Inui"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

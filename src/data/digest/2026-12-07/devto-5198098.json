@@ -1,0 +1,19 @@
+{
+  "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️",
+  "source": "devto",
+  "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la",
+  "date": "2026-12-07",
+  "tags": [
+    "discuss",
+    "community",
+    "showdev",
+    "devto"
+  ],
+  "interest_score": 2,
+  "why_read": "A lightweight 'Spotify Wrapped'-style recap tool for Dev.to profiles, fun but with minimal technical substance beyond basic frontend/data aggregation.",
+  "analysis": "This is a small side project that generates a personalized year-end recap slideshow from a user's public Dev.to activity, modeled on Spotify Wrapped. The author mentions using AI to help with frontend code and wording, suggesting it's a fairly simple data-visualization and templating exercise rather than a deep technical build. It may be a nice community engagement tool but offers little for engineers looking for substantive technical content.",
+  "authors": [],
+  "reactions": 120,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhe2gr4ype3wp8m7mc952.webp"
+}

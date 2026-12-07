@@ -1,0 +1,16 @@
+{
+  "title": "luka0x12/Lyra",
+  "source": "github",
+  "url": "https://github.com/luka0x12/Lyra",
+  "date": "2026-12-07",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 7,
+  "why_read": "A fully documented from-scratch LLM pretraining pipeline trained on a single consumer GPU, valuable as an educational and reproducibility resource.",
+  "analysis": "This project trains a 326-million-parameter decoder-only transformer from scratch on 6.4 billion tokens using just one RTX 3060 Ti, a consumer-grade GPU, and shares the full pretraining, fine-tuning, and inference code. While the resulting model is far smaller and weaker than frontier LLMs, the value here is educational transparency: it shows exactly what it takes to train a real language model end-to-end on modest hardware. This kind of fully open, reproducible pipeline is useful for engineers and students wanting to understand LLM training mechanics firsthand rather than just using an API. The GitHub star count suggests the community finds this a valuable learning resource.",
+  "authors": [],
+  "stars": 1727,
+  "image_url": "https://opengraph.githubassets.com/b14dd5cb16120645a395da7107d7206e16c5dc4079a1ffe4b8889aae7c5f0d0a/luka0x12/Lyra",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}
