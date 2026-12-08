@@ -1,0 +1,15 @@
+{
+  "title": "wrong-nebula/sculta",
+  "source": "github",
+  "url": "https://github.com/wrong-nebula/sculta",
+  "date": "2026-12-08",
+  "tags": [
+    "Rust"
+  ],
+  "interest_score": 7,
+  "why_read": "A pure-Rust headless 3D B-rep modeling engine at 1.2 MB with an MCP server interface is a genuinely unusual systems artifact worth examining for anyone building AI-driven CAD or geometry pipelines.",
+  "analysis": "Sculta is a rewrite of Blender's core 3D geometry functionality in Rust, targeting headless use by AI agents rather than human users. It exposes a CLI and an MCP (Model Context Protocol) server, making it directly callable by LLM tool-use frameworks. Boundary representation (B-rep) modeling is the standard approach for precise CAD geometry, as opposed to the mesh-based modeling common in games and visual effects. The 1.2 MB binary size and pure-Rust implementation suggest strong portability and low overhead, which matters when embedding a geometry engine inside a larger AI pipeline.",
+  "authors": [],
+  "stars": 13127,
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

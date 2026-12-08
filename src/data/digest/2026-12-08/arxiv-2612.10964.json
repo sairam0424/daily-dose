@@ -1,0 +1,20 @@
+{
+  "title": "Structured Intervention Modeling and Reinforcement Alignment for Cognitive Behavioral Therapy Counseling",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.10964",
+  "date": "2026-12-08",
+  "tags": [
+    "cs.AI"
+  ],
+  "interest_score": 4,
+  "why_read": "The CBT annotation schema and dialogue dataset are potentially useful artifacts, but the ML contributions (two-stage SFT plus RL alignment) are incremental and the domain is applied NLP rather than core engineering.",
+  "analysis": "The paper builds a Cognitive Behavioral Therapy dialogue dataset of about 81,000 utterances taken from real counseling sessions, annotated with CBT skills and dialogue strategies. This structured annotation is the most distinctive contribution, since most therapy LLM datasets lack professional intervention labeling. The model training approach—supervised fine-tuning followed by reinforcement alignment—is standard and not novel on its own. Engineers interested in LLM fine-tuning for structured dialogue or in building annotated mental health datasets may find the methodology and dataset construction useful, but the core ML technique is familiar.",
+  "authors": [
+    "Wenjie Zheng",
+    "Qiming Xie",
+    "Jianfei Yu",
+    "Rui Xia"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

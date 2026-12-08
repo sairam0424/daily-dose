@@ -1,0 +1,22 @@
+{
+  "title": "CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.10972",
+  "date": "2026-12-08",
+  "tags": [
+    "cs.LG"
+  ],
+  "interest_score": 8,
+  "why_read": "Presents a technically grounded solution to a real problem—FP8 precision degradation in RL training—with strong empirical memory savings (~74% persistent state, ~63% peak GPU) and no exotic hardware requirements.",
+  "analysis": "FP8 training cuts memory and compute costs, but reinforcement learning is unusually sensitive to rounding errors because the training targets keep changing and the data distribution shifts as the policy improves. The core finding is that standard independent stochastic rounding lets locally unbiased noise compound into real optimization damage over time. CoSR fixes this by coordinating rounding errors across forward/backward passes and Adam moment updates, using the natural correlations already present in those operations rather than adding per-parameter correction buffers. The result is a 73.7% reduction in persistent training-state memory and a 62.8% reduction in peak GPU memory, which lets practitioners fit wider critic networks and improve multitask performance without buying more hardware.",
+  "authors": [
+    "Yuliang Cai",
+    "Qiyang Zhou",
+    "Yuanjian Wu",
+    "Peng Wang",
+    "Liang Ding",
+    "Li Shen"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.10971",
+  "date": "2026-12-08",
+  "tags": [
+    "cs.AI",
+    "cs.AR"
+  ],
+  "interest_score": 6,
+  "why_read": "Addresses a real bottleneck in hardware verification—writing non-vacuous SystemVerilog assertions—using a multi-agent LLM loop with formal feedback, which is more principled than simple one-shot generation.",
+  "analysis": "Writing SystemVerilog Assertions (SVAs) for hardware designs requires deep knowledge of the hardware's intended timing behavior and formal proof techniques, making it slow and expert-intensive. EvoSVA uses a multi-agent LLM pipeline that generates candidate assertions, checks them with a formal verification tool, scores them on coverage, and iterates. Crucially, it stores lessons from past successful and failed attempts as reusable skills that guide later rounds, so the system improves across iterations rather than generating independently each time. The approach targets a genuine industrial pain point, though the paper's scope is limited to coverage and syntactic validity, leaving questions about how well it handles subtle semantic requirements in complex designs.",
+  "authors": [
+    "Wenbin Che",
+    "Hongce Zhang"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

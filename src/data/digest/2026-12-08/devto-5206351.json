@@ -1,0 +1,19 @@
+{
+  "title": "The latent heat of developer tools",
+  "source": "devto",
+  "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b",
+  "date": "2026-12-08",
+  "tags": [
+    "devtools",
+    "devrel",
+    "productivity",
+    "programming"
+  ],
+  "interest_score": 3,
+  "why_read": "The latent-heat metaphor for developer tool switching costs is a reasonable framing device, but the article is an opinion piece without data or novel technical insight.",
+  "analysis": "The article uses the physics concept of latent heat—energy absorbed during a phase transition that does not change temperature—as an analogy for the hidden friction cost of switching developer tools. The analogy is apt: engineers tolerate compounding workarounds until the accumulated pain finally triggers a switch. This is an observational essay rather than a technical analysis, and it does not offer data, case studies, or actionable frameworks beyond the metaphor itself. It may be a light but worthwhile read for engineering managers thinking about tooling decisions, but it adds little for engineers focused on technical problems.",
+  "authors": [],
+  "reactions": 26,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8rrrow81nmaiwjx3gtcm.png"
+}

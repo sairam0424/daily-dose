@@ -1,0 +1,16 @@
+{
+  "title": "mxhm11cr/WSM",
+  "source": "github",
+  "url": "https://github.com/mxhm11cr/WSM",
+  "date": "2026-12-08",
+  "tags": [
+    "C++"
+  ],
+  "interest_score": 4,
+  "why_read": "Running macOS applications on Windows is a well-explored but technically hard problem, and the C++ implementation details would be the main draw—but no source details are provided to assess the approach.",
+  "analysis": "This project claims to run macOS applications on a Windows desktop with integrated windowing, which would require either API translation (similar to Wine's approach for macOS frameworks like AppKit/Cocoa) or some form of virtualization or binary translation. The C++ implementation and 5,000+ stars suggest it has real traction, but the description is too sparse to evaluate whether it handles the Darwin kernel, Objective-C runtime, and macOS frameworks or takes a narrower approach. Projects like this have historically struggled with completeness and legal grey areas around Apple's SDK. Without more detail, the technical merit is hard to assess.",
+  "authors": [],
+  "stars": 5247,
+  "image_url": "https://opengraph.githubassets.com/a30100d9879eedc9ec1557131c3798c21e967f7f509113cc3c3b665b47303699/mxhm11cr/WSM",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

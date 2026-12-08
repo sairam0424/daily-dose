@@ -1,0 +1,16 @@
+{
+  "title": "larpcity/larp",
+  "source": "github",
+  "url": "https://github.com/larpcity/larp",
+  "date": "2026-12-08",
+  "tags": [
+    "HLSL"
+  ],
+  "interest_score": 5,
+  "why_read": "An Xbox Series to Windows D3D12 compatibility layer written in HLSL is technically interesting for graphics engineers, though the project framing is unusual and details are sparse.",
+  "analysis": "This appears to be a compatibility shim that translates Xbox Series GPU calls into Windows Direct3D 12 calls, written primarily in HLSL shader code. That is an unusual approach—most compatibility layers are written in C/C++ at the API level rather than in shader language. The GPL-3.0 license and the explicit note that no game files or assets are included position it as a legal reverse-engineering effort, similar to Wine or DXVK. The high star count relative to description length suggests community interest, but the lack of documentation makes the technical scope difficult to judge from the surface description alone.",
+  "authors": [],
+  "stars": 9955,
+  "image_url": "https://opengraph.githubassets.com/803629adf3e2a067b06586f65ed97ffa6899db64cc05cf1695f74d16fe60d5b6/larpcity/larp",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.10965",
+  "date": "2026-12-08",
+  "tags": [
+    "cs.CL"
+  ],
+  "interest_score": 7,
+  "why_read": "Demonstrates a genuinely surprising finding—that masking attention to a reasoning-termination token controls reasoning depth without any retraining—and backs it with solid cross-model, cross-benchmark results.",
+  "analysis": "The core discovery is that pre-inserting a 'stop reasoning' boundary token into a prompt shapes how much reasoning a model does, and that masking the model's attention to that boundary at inference time gives continuous, fine-grained control over reasoning effort. This requires no additional training or labeled data, which makes it practically deployable on existing models. The authors build on this to do step-level uncertainty-driven effort allocation at test time, cutting token use by up to 77.6% with small accuracy gains. The finding holds across full-attention and hybrid-attention architectures at multiple scales, which suggests it reflects something structural about how these models work rather than a quirk of one architecture.",
+  "authors": [
+    "Weiyang Huang",
+    "Xuefeng Bai",
+    "Kehai Chen",
+    "Yibin Chen",
+    "Min Zhang"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

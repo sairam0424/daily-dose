@@ -1,0 +1,20 @@
+{
+  "title": "Relaxing the Equal-Weight Assumption: A Citation Intent-Framework for Novelty Measurement of Academic Papers",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.10968",
+  "date": "2026-12-08",
+  "tags": [
+    "cs.DL",
+    "cs.CL",
+    "cs.IR"
+  ],
+  "interest_score": 3,
+  "why_read": "The citation-intent weighting idea is conceptually reasonable but the paper is primarily a scientometrics methodology study, with limited technical depth relevant to most software engineers.",
+  "analysis": "This paper proposes weighting citation pairs differently based on whether a citation is for background, method, or result comparison when measuring how novel an academic paper is. The novelty metric being improved (combinatorial novelty from recombinant innovation theory) is a niche scientometrics concept, not a general ML or systems technique. The improvement over baseline is modest—better directional alignment with expert judgments—and the deep learning models used are tools, not contributions. Engineers working on academic search or recommendation systems might find the citation intent classification useful, but most software engineers have little reason to read this.",
+  "authors": [
+    "Yi Xiang",
+    "Chenggang Yang",
+    "Chengzhi Zhang"
+  ],
+  "reading_minutes": 1
+}

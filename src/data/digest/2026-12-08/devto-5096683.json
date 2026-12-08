@@ -1,0 +1,19 @@
+{
+  "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
+  "source": "devto",
+  "url": "https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k",
+  "date": "2026-12-08",
+  "tags": [
+    "ai",
+    "webdev",
+    "typescript",
+    "performance"
+  ],
+  "interest_score": 5,
+  "why_read": "Concisely explains a real design decision in Chrome's browser-based Prompt API—when to create, reuse, or clone a session context—which is practically relevant for engineers building in-browser AI features.",
+  "analysis": "Chrome's built-in Prompt API exposes a local language model to web pages, and each session retains conversational context. The article explains that the choice between creating a fresh session, reusing an existing one, or cloning a base session is actually a product decision about whether information from one task should influence another. The three-strategy table (recreate, reuse, clone) is a clean taxonomy for a genuinely tricky stateful API design problem. The article is light on benchmarks—it defers actual timing measurements to a real device run—but the conceptual framing is useful for anyone building multi-task browser AI features.",
+  "authors": [],
+  "reactions": 21,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4sqlbt8ffb5dy9v88lef.jpg"
+}

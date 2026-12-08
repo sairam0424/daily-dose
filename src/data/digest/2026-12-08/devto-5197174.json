@@ -1,0 +1,19 @@
+{
+  "title": "I built a Necoz-inspired website to see who doesn't follow you back on GitHub 🙈🙉",
+  "source": "devto",
+  "url": "https://dev.to/necoz/i-built-a-necoz-inspired-website-to-see-who-doesnt-follow-you-back-on-github-570g",
+  "date": "2026-12-08",
+  "tags": [
+    "opensource",
+    "github",
+    "showdev",
+    "tools"
+  ],
+  "interest_score": 2,
+  "why_read": "A simple GitHub follower-tracking web app built as a weekend project—technically trivial and not worth time in a professional digest.",
+  "analysis": "The project is a static GitHub Pages site that calls the GitHub API to compare the lists of accounts you follow and accounts that follow you back. This is a very common beginner project and uses no advanced techniques. The post is framed around social dynamics of the GitHub follow system rather than any engineering challenge. The tool works and is harmless, but the implementation offers nothing instructive for experienced engineers.",
+  "authors": [],
+  "reactions": 60,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvizlx6qd0sm8wzq0y9i8.png"
+}
