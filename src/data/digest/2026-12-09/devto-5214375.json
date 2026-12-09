@@ -1,0 +1,19 @@
+{
+  "title": "What's the One Thing You Never Let AI Touch in Your Codebase?",
+  "source": "devto",
+  "url": "https://dev.to/harsh2644/whats-the-one-thing-you-never-let-ai-touch-in-your-codebase-ken",
+  "date": "2026-12-09",
+  "tags": [
+    "discuss",
+    "ai",
+    "programming",
+    "career"
+  ],
+  "interest_score": 5,
+  "why_read": "A practical discussion of where engineers should draw boundaries on AI code generation, illustrated with a concrete authorization bug, offers a genuinely useful cautionary example.",
+  "analysis": "This piece poses a thought exercise about which parts of a codebase (commonly auth, payments, migrations) should be off-limits for AI-generated code, and backs it with a clear, realistic example of an authorization bug an AI might plausibly introduce. The code sample demonstrating a missing ownership check in a delete endpoint is a genuinely instructive, concrete illustration of a subtle but serious security flaw. This kind of practical, example-driven caution about AI-assisted coding risk is more substantive than typical AI-hype commentary. It's still informal blog content rather than rigorous research, but the technical example has real teaching value.",
+  "authors": [],
+  "reactions": 38,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fknhgzo57ibcbtmcg84rm.png"
+}

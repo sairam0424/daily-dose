@@ -1,0 +1,16 @@
+{
+  "title": "larpcity/larp",
+  "source": "github",
+  "url": "https://github.com/larpcity/larp",
+  "date": "2026-12-09",
+  "tags": [
+    "HLSL"
+  ],
+  "interest_score": 5,
+  "why_read": "A reverse-engineered Xbox-to-Windows D3D12 compatibility layer is a technically interesting systems project, though its legal status and disclaimed scope are worth noting.",
+  "analysis": "This repository claims to be source code for a compatibility layer that lets Xbox Series titles run via Direct3D12 translation on Windows, built from a leaked or reverse-engineered build. The engagement numbers are very high for what the description insists is 'no game files, code, or assets', which is a bit contradictory given the project's evident purpose. Technically, building compatibility shims between console graphics APIs and desktop D3D12 is genuinely hard systems work worth understanding. The ambiguous legal and licensing situation around console emulation/compatibility layers makes this one to read with some skepticism about provenance.",
+  "authors": [],
+  "stars": 12491,
+  "image_url": "https://opengraph.githubassets.com/8ddf5fd53665aea6eb3fe3f347b04bc39e41274e04b5f82e66578905c36280a3/larpcity/larp",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

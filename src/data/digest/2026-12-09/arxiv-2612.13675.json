@@ -1,0 +1,23 @@
+{
+  "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.13675",
+  "date": "2026-12-09",
+  "tags": [
+    "cs.AI"
+  ],
+  "interest_score": 6,
+  "why_read": "A reinforcement learning technique that squeezes more training signal out of limited agent rollouts is a solid, if incremental, contribution to sample-efficient agent training.",
+  "analysis": "OSCP is a training trick for RL-based LLM agents that adds an auxiliary task: predicting an ordered sequence of future state changes from successful trajectories, rather than just the next observation. This extra signal is reused from existing rollouts, so it costs no additional environment interaction or inference-time overhead, which is valuable since environment interactions in agent RL are often the real bottleneck. The reported gains over GRPO on ALFWorld and WebShop, plus needing 40% fewer rollouts on ScienceWorld, are concrete efficiency improvements. It's a fairly specialized paper mainly useful to people actually training these kinds of agents.",
+  "authors": [
+    "Yaoyin Zhang",
+    "Chongjun Tu",
+    "Zhibo Wang",
+    "Wei Cheng",
+    "Shuang Li",
+    "Difan Zou",
+    "Gang Yu"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

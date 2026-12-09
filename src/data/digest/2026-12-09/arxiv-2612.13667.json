@@ -1,0 +1,18 @@
+{
+  "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.13667",
+  "date": "2026-12-09",
+  "tags": [
+    "cs.LG",
+    "cs.CL"
+  ],
+  "interest_score": 6,
+  "why_read": "An interpretability study showing language models can internally 'know' a correct causal answer even when their visible output is wrong is a notable finding about model internals.",
+  "analysis": "The researchers test whether a language model's hidden internal states contain the correct answer to a causal reasoning question, even when the model's actual spoken answer is wrong or just always says 'No'. Using a simple linear probe trained on hidden states, they recover the correct answer with high accuracy, well above what the model itself outputs when asked directly. This is a clean demonstration of the known gap between what models represent internally and what they choose to say, relevant to interpretability and alignment research. It's a focused, modest-scale study but the dissociation result is a useful data point for people building probing or intervention techniques.",
+  "authors": [
+    "Mina Mikhael"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

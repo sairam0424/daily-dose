@@ -1,0 +1,17 @@
+{
+  "title": "The EU is sneaking Chat Control through the backdoor",
+  "source": "hn",
+  "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+  "date": "2026-12-09",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "EU surveillance and encryption-undermining legislation directly affects software architecture decisions and privacy engineering across the industry.",
+  "analysis": "This piece covers the EU's ongoing 'Chat Control' proposal, which would mandate scanning of private communications including end-to-end encrypted messages, and alleges a procedural move to push it through without full scrutiny. This matters deeply to engineers building messaging, cloud, and privacy-preserving systems because such regulation could force architectural changes or client-side scanning backdoors. It's a policy story with concrete technical implications for encryption and privacy design.",
+  "authors": [
+    "iamnothere"
+  ],
+  "hn_id": 50810882,
+  "points": 734,
+  "image_url": "https://substackcdn.com/image/fetch/$s_!qnOz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26e9b47b-600c-49b2-baef-ce5c8d618484_1920x1280.webp",
+  "favicon_url": "https://substackcdn.com/image/fetch/$s_!HgR1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fec16382a-dbac-47b4-a7b4-f00327c0a846%2Ffavicon.ico"
+}

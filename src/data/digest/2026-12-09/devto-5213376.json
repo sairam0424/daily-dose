@@ -1,0 +1,19 @@
+{
+  "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
+  "source": "devto",
+  "url": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
+  "date": "2026-12-09",
+  "tags": [
+    "discuss",
+    "ai",
+    "productivity",
+    "beginners"
+  ],
+  "interest_score": 3,
+  "why_read": "A loosely-connected metaphor piece comparing a barista's mistake to a software debugging anecdote offers mild entertainment but minimal transferable technical insight.",
+  "analysis": "This article uses an extended personal anecdote about a coffee-shop mistake to set up a broader point about subtle bugs that pass 'happy path' testing but fail in real use, a point made mostly through narrative rather than technical explanation. The format—long storytelling buildup before any code or concrete lesson—limits its practical value to engineers looking for actionable debugging techniques. It may resonate emotionally with readers who've experienced similar debugging surprises, but it doesn't teach any new method, tool, or pattern. It reads more like personal blog content than technical digest material.",
+  "authors": [],
+  "reactions": 62,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqcvz6ntx2bzdy3d12z4k.jpg"
+}

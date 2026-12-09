@@ -1,0 +1,17 @@
+{
+  "title": "Security Update Regarding HashiCorp CI Systems",
+  "source": "hn",
+  "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+  "date": "2026-12-09",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A security incident disclosure from a widely-used infrastructure company is directly relevant to engineers who depend on HashiCorp's CI pipeline and supply chain.",
+  "analysis": "This is a security disclosure about a breach or incident affecting HashiCorp's continuous integration systems, a company whose tools like Terraform and Vault are widely embedded in enterprise infrastructure. Supply-chain and CI security incidents at major infra vendors are important because compromised build systems can lead to tainted software reaching many downstream users. The high comment count suggests the community is actively dissecting what happened and what the blast radius might be.",
+  "authors": [
+    "Arqu"
+  ],
+  "hn_id": 50807594,
+  "points": 768,
+  "image_url": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
+  "favicon_url": "https://global.discourse-cdn.com/hashicorp/optimized/1X/768b0c508ad4facc44cabe5a30aff4d7f8afa863_2_32x32.png"
+}

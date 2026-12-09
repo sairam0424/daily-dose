@@ -1,0 +1,16 @@
+{
+  "title": "sai2fast/zword",
+  "source": "github",
+  "url": "https://github.com/sai2fast/zword",
+  "date": "2026-12-09",
+  "tags": [
+    "Rust"
+  ],
+  "interest_score": 7,
+  "why_read": "A reverse-engineering tool built specifically for AI agents to decompile binaries with byte-level provenance is a genuinely novel and practically useful systems project.",
+  "analysis": "Zword positions itself as a reverse-engineering engine designed to let AI agents decompile entire binaries quickly, with every decompiled answer traceable back to the original bytes for verifiability. This addresses a real trust problem with LLM-based reverse engineering: hallucinated or unverifiable decompilation output is dangerous when analyzing unknown binaries for security work. Built in Rust, a well-suited language for fast, memory-safe binary analysis tooling, it also plugs into the trend of giving AI agents specialized, verifiable tool access rather than raw unchecked output. This is a solid, technically substantive security/tooling project worth a close look by anyone doing malware analysis or RE-assisted workflows.",
+  "authors": [],
+  "stars": 1449,
+  "image_url": "https://repository-images.githubusercontent.com/1486665636/975339f9-79a4-4542-9bd7-7bb284deba36",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

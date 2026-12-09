@@ -1,0 +1,28 @@
+{
+  "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.13684",
+  "date": "2026-12-09",
+  "tags": [
+    "cs.CL",
+    "cs.AI",
+    "cs.SD"
+  ],
+  "interest_score": 7,
+  "why_read": "A genuinely new open-source full-duplex voice agent system with released data, models, and benchmarks offers real technical substance for anyone building conversational AI.",
+  "analysis": "AmphionLive is an open-source system for real-time, two-way voice conversation with an AI agent, letting users interrupt or steer tasks mid-response the way humans naturally talk over each other. It pairs a small, fast speech model that handles turn-taking decisions every 80 milliseconds with a slower backend language model that does the actual reasoning and tool use. The team also released a large synthetic training dataset of 55,800 hours of two-channel dialogue, which is notable because full-duplex training data is scarce. Reported results beating other open full-duplex models on tool use and benchmarks make this a credible, reproducible contribution rather than just a demo.",
+  "authors": [
+    "Jiaqi Li",
+    "Yutong Bian",
+    "Yanglin Zhang",
+    "Zihao Wang",
+    "Wancheng Niu",
+    "Luoyuan Zhang",
+    "Junjie Ma",
+    "Yingda Shen",
+    "Yuxiang Wang",
+    "Zhizheng Wu"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

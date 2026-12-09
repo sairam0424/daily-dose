@@ -1,0 +1,16 @@
+{
+  "title": "xikhar/pixelcore",
+  "source": "github",
+  "url": "https://github.com/xikhar/pixelcore",
+  "date": "2026-12-09",
+  "tags": [
+    "JavaScript"
+  ],
+  "interest_score": 4,
+  "why_read": "A niche AI agent skill plugin for generating pixel art is a fun but narrow tool, more of a creative utility than a deep technical advance.",
+  "analysis": "Pixelcore is described as an 'Agent Skill' intended to let AI coding/creative agents generate pixel art games and animations, likely packaging prompt templates, asset generation rules, or pipeline scripts. This fits into the growing ecosystem of 'skills' or plugins that extend general AI agents into specific creative domains. The idea is useful for indie game developers experimenting with AI-assisted asset creation, but it's a narrow, low-complexity tool rather than a research contribution. Interest will be mostly from hobbyist game devs rather than systems or ML engineers.",
+  "authors": [],
+  "stars": 2037,
+  "image_url": "https://opengraph.githubassets.com/8fb85008ff467cde1325c7cf5730df352a40247ae02d85deed4617cd7e039d52/xikhar/pixelcore",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "What a DigitalOcean Droplet's shutdown action actually does",
+  "source": "devto",
+  "url": "https://dev.to/alexgeorgiev17/what-a-digitalocean-droplets-shutdown-action-actually-does-1e00",
+  "date": "2026-12-09",
+  "tags": [
+    "digitalocean",
+    "cloud",
+    "devops",
+    "infrastructure"
+  ],
+  "interest_score": 6,
+  "why_read": "A small, concrete empirical investigation into how DigitalOcean's shutdown versus power-off actions actually behave is a useful, practically grounded infrastructure debugging story.",
+  "analysis": "The author actually measured real timing differences between DigitalOcean's graceful 'shutdown' action, which can silently fail without error, and the hard 'power_off' action, which completed in seconds versus the shutdown sitting in-progress for over 150 seconds. This is valuable because cloud provider documentation often glosses over edge-case behavior, and this kind of empirical poking fills in operational knowledge that affects automation and incident response design. It's a narrow, specific investigation, but the methodology of polling actual API state rather than trusting docs is a good habit worth modeling. Useful for anyone writing infrastructure automation that depends on shutdown semantics.",
+  "authors": [],
+  "reactions": 20,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhn3tzucwtxeo7sjcrjap.png",
+  "favicon_url": "https://media2.dev.to/dynamic/image/width=32,height=,fit=scale-down,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F8j7kvp660rqzt99zui8e.png"
+}

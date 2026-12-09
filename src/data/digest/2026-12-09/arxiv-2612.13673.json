@@ -1,0 +1,21 @@
+{
+  "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.13673",
+  "date": "2026-12-09",
+  "tags": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "interest_score": 6,
+  "why_read": "A careful methodological paper on evaluating whether LLM-judge scores actually predict real-world outcomes in persuasion and negotiation, rather than just mimicking human raters.",
+  "analysis": "The paper points out a subtle flaw in how AI persuasion and negotiation are typically evaluated: agreement between an LLM judge and human raters only shows the judge scores like a human, not that its scores actually track the real decision outcome. The authors test whether a theory-based scoring rubric can predict the final negotiation or donation decision at different points in a conversation, finding it substantially outperforms generic quality scoring. This matters for anyone building or evaluating persuasive AI agents, since it offers a more rigorous way to validate that evaluation metrics actually mean something. It's a methods paper rather than flashy but addresses a real measurement gap in a fast-growing area.",
+  "authors": [
+    "Laurentiu-Georgian Vasilescu",
+    "Ritvik Gupta",
+    "Pavlos Andreadis"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

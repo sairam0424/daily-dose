@@ -1,0 +1,19 @@
+{
+  "title": "Show DEV: Building Forxé Cozy Cabin — A Zero-Asset Interactive Christmas-special Holiday Web App (PART 1) 🎄☕🔥",
+  "source": "devto",
+  "url": "https://dev.to/necoz/show-dev-building-forxe-cozy-cabin-a-zero-asset-interactive-holiday-web-app-part-1-46ck",
+  "date": "2026-12-09",
+  "tags": [
+    "showdev",
+    "react",
+    "typescript",
+    "webdev"
+  ],
+  "interest_score": 3,
+  "why_read": "A fun zero-asset holiday web app demo showcases creative use of procedural audio and canvas rendering, but it's a hobby showcase rather than substantial technical content.",
+  "analysis": "This is a show-and-tell post about a browser-based holiday-themed cabin scene built entirely with procedural techniques, generating visuals and sound without any external image or audio files, using React, TypeScript, and Web Audio API. The zero-asset constraint is a neat technical challenge involving procedural graphics and audio synthesis, which could interest front-end developers curious about generative visuals. However, the post is mostly promotional in tone, encouraging stars and screenshots rather than explaining implementation details in depth. It's a pleasant seasonal side project rather than content with broad technical takeaways.",
+  "authors": [],
+  "reactions": 43,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FQuantumTechCoder%2Fforxmas-2026%2Fmain%2Fassets%2Fcovers%2Fpart1-cover.jpg"
+}
