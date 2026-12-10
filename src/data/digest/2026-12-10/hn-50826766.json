@@ -1,0 +1,16 @@
+{
+  "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+  "source": "hn",
+  "url": "https://twitter.com/i/trending/2130681329087906197",
+  "date": "2026-12-10",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "A legal and ethical story about AI training data provenance involving a major AI lab's CEO, relevant to ongoing copyright litigation that could affect how models are built.",
+  "analysis": "This is a news item about court filings alleging Anthropic's CEO approved using a large pirated book corpus (LibGen) for model training. It's technically relevant because it touches on data provenance and copyright risk that shapes how labs source training data and what legal exposure exists industry-wide. It's more of a legal/business story than a deep technical one, but it has real implications for AI practitioners who care about dataset legality. Engagement is high because it involves a prominent figure and ongoing lawsuit.",
+  "authors": [
+    "bigwheels"
+  ],
+  "hn_id": 50826766,
+  "points": 943,
+  "favicon_url": "https://abs.twimg.com/favicons/twitter.3.ico"
+}

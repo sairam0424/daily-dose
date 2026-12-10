@@ -1,0 +1,22 @@
+{
+  "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.15491",
+  "date": "2026-12-10",
+  "tags": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "interest_score": 6,
+  "why_read": "A focused technical paper on improving contrastive distillation for language models by using a deliberately 'worsened' version of the teacher rather than a separately trained one.",
+  "analysis": "This paper proposes generating a 'bad teacher' by steering a strong model toward undesirable behavior with natural-language prompts, then using the gap between the strong and steered-bad versions as a training signal for a student model. This avoids the need for costly task-specific reinforcement learning to create a contrastive teacher, which could make the distillation technique more broadly applicable. The authors introduce a 'Steering-Success Rate' metric to explain why negative steering works better than positive steering, grounding the empirical result in some theory. This is a solid, narrow contribution relevant to researchers working on efficient LLM distillation and reasoning tasks.",
+  "authors": [
+    "Yunjae Won",
+    "Hyeonbin Hwang",
+    "Minjoon Seo",
+    "Seong Joon Oh"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

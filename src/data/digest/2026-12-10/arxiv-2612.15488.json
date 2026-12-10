@@ -1,0 +1,27 @@
+{
+  "title": "On the science of autonomous research and discovery I",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.15488",
+  "date": "2026-12-10",
+  "tags": [
+    "cs.AI",
+    "cond-mat.dis-nn",
+    "cs.LG",
+    "cs.MA"
+  ],
+  "interest_score": 7,
+  "why_read": "A systematic attempt to quantify how well multi-agent AI research systems learn and scale, addressing an important and underexplored measurement problem.",
+  "analysis": "This paper proposes a framework to measure how multi-agent LLM systems perform on code optimization tasks, breaking performance into continual learning, idea diversity, and speedup from adding more agents. It finds that performance gains from continual learning saturate over time and that a single well-tuned agent is often more compute-efficient than a team of agents, which is a useful and somewhat counterintuitive result. The combination of theoretical modeling and empirical tests on real LLM-driven optimization gives the claims more weight than typical benchmark papers. This matters for anyone designing agent-based automation systems, since it pushes back against the common assumption that more agents simply means better results.",
+  "authors": [
+    "Tianze Jiang",
+    "Dayal Singh Kalra",
+    "Dhruva Karkada",
+    "Ethan Lake",
+    "Noam Levi",
+    "Boris Shigida",
+    "Sanae Lotfi",
+    "Andrey Gromov"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

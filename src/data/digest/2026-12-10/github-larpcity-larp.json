@@ -1,0 +1,15 @@
+{
+  "title": "larpcity/larp",
+  "source": "github",
+  "url": "https://github.com/larpcity/larp",
+  "date": "2026-12-10",
+  "tags": [
+    "HLSL"
+  ],
+  "interest_score": 6,
+  "why_read": "A compatibility layer project translating Xbox Series API calls to Windows D3D12, potentially useful for emulation and graphics API research.",
+  "analysis": "This appears to be a low-level graphics compatibility shim that lets code written for the Xbox Series console API (CNF Build) run against Windows' D3D12 graphics API, written largely in HLSL shader code. Such compatibility layers are technically interesting because they require deep understanding of console-specific GPU abstractions and how to map them onto a different but related API. The high star count suggests significant community interest, likely from emulation and homebrew development circles. The sparse description makes it hard to fully assess scope or quality without digging into the actual source.",
+  "authors": [],
+  "stars": 14847,
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

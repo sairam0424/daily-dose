@@ -1,0 +1,20 @@
+{
+  "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.15475",
+  "date": "2026-12-10",
+  "tags": [
+    "cs.AI"
+  ],
+  "interest_score": 6,
+  "why_read": "A methodology paper tackling the real and underserved problem of estimating energy use for closed, proprietary AI models that can't be directly measured.",
+  "analysis": "CLEER-Text proposes a way to estimate the energy consumption of closed commercial AI models by benchmarking pruned open-weight proxy models with similar architecture and then mapping those measurements onto the closed model. This matters because energy and environmental impact of AI is a growing public and regulatory concern, yet companies rarely disclose per-query energy figures for their models. The four-stage process (pruning, proxy mapping, projection, weighted distribution) is a reasonable engineering approach to a hard measurement problem with no ground truth. It's useful for researchers, policymakers, or sustainability teams trying to make informed comparisons between AI providers without access to proprietary infrastructure data.",
+  "authors": [
+    "Nidhal Jegham",
+    "Chan Young Koh",
+    "Boris Gamazaychikov",
+    "Sasha Luccioni"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

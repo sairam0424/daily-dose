@@ -1,0 +1,17 @@
+{
+  "title": "After Oakland installed classroom air purifiers, kids missed less school",
+  "source": "hn",
+  "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+  "date": "2026-12-10",
+  "tags": [],
+  "interest_score": 4,
+  "why_read": "An interesting applied public-health data story but only tangentially technical for a software engineering audience.",
+  "analysis": "This story reports that installing air purifiers in Oakland classrooms correlated with reduced student absenteeism, likely tied to improved indoor air quality reducing illness spread. It's a real-world causal/data analysis topic that could interest engineers who enjoy policy-relevant statistics, but it has no direct software engineering content. The underlying question of causal inference from an observational natural experiment is scientifically interesting but under-described here. Primarily of interest to readers curious about public health and data-driven policy rather than core tech practitioners.",
+  "authors": [
+    "ceejayoz"
+  ],
+  "hn_id": 50828982,
+  "points": 585,
+  "image_url": "https://oaklandside.org/wp-content/uploads/2026/12/First-Day-of-School-2026-1.jpg",
+  "favicon_url": "https://oaklandside.org/wp-content/uploads/2020/06/cropped-oakland-icon-32x32.png"
+}

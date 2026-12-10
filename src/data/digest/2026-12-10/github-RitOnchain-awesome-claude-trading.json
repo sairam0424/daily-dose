@@ -1,0 +1,16 @@
+{
+  "title": "RitOnchain/awesome-claude-trading",
+  "source": "github",
+  "url": "https://github.com/RitOnchain/awesome-claude-trading",
+  "date": "2026-12-10",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 3,
+  "why_read": "A curated list repo around using Claude for trading, likely more speculative/hype-driven than a substantive technical resource.",
+  "analysis": "This is an 'awesome list' style repository aggregating resources about using Anthropic's Claude model for financial trading applications. Such lists can be useful as a starting point but typically provide low original technical content, consisting mainly of links and brief descriptions rather than original engineering work. Given the speculative nature of applying LLMs to trading and the genre of 'awesome-X' repos, the actual depth and rigor of included resources is unverified and often mixed. Useful mainly as a discovery tool for people exploring the LLM-plus-trading intersection rather than a technical resource in itself.",
+  "authors": [],
+  "stars": 4017,
+  "image_url": "https://opengraph.githubassets.com/30d80653d01300577da039a13b9e5b59ea50b38a6d78f44ed2fe19889b5e1f89/RitOnchain/awesome-claude-trading",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

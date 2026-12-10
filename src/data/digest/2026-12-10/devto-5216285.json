@@ -1,0 +1,19 @@
+{
+  "title": "Cozy Bytes 🍺 | Rust::How Long Can I Borrow Your Cat? 🐈🦀",
+  "source": "devto",
+  "url": "https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i",
+  "date": "2026-12-10",
+  "tags": [
+    "rust",
+    "learning",
+    "beginners",
+    "programming"
+  ],
+  "interest_score": 4,
+  "why_read": "A beginner-friendly, cartoonish explainer on Rust's lifetime and borrowing rules, useful mainly for newcomers rather than experienced engineers.",
+  "analysis": "This article explains Rust's borrow checker and lifetime rules using a whimsical cat metaphor, covering basic concepts like scope-based ownership and dangling references. The content is accurate as far as it goes but covers only the most introductory level of Rust's ownership system, which experienced Rust developers will already know well. The playful tone and informal style make it accessible for beginners but limit its value for a technical digest aimed at working engineers. It could be useful as an onboarding resource for teams introducing new developers to Rust.",
+  "authors": [],
+  "reactions": 89,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcdfd0rf7mzfz6xr8ayj1.gif"
+}

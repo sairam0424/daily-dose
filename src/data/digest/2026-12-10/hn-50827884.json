@@ -1,0 +1,17 @@
+{
+  "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+  "source": "hn",
+  "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+  "date": "2026-12-10",
+  "tags": [],
+  "interest_score": 5,
+  "why_read": "A trend piece on open-source software adoption driven by geopolitical concerns about US tech dependence, relevant to anyone tracking software market shifts.",
+  "analysis": "This reports rising LibreOffice downloads and donations as European institutions reportedly seek alternatives to US-based office software, reflecting broader digital sovereignty concerns. It's a useful signal for engineers tracking adoption trends in open-source productivity software and the political economy behind software choices. There's little deep technical content here, it's mostly a market/adoption trend story rather than an engineering deep-dive. Still relevant context for anyone working in enterprise software, procurement, or open-source maintenance.",
+  "authors": [
+    "gsky"
+  ],
+  "hn_id": 50827884,
+  "points": 558,
+  "image_url": "https://image.theregister.com/233237.jpg?imageId=233237&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+  "favicon_url": "https://www.theregister.com/view-resources/dachser2/public/theregister/favicons/favicon.ico"
+}

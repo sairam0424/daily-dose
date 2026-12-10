@@ -1,0 +1,16 @@
+{
+  "title": "The internet needs new locks. Don't let NSA pick them",
+  "source": "hn",
+  "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+  "date": "2026-12-10",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A widely discussed opinion piece on cryptographic standards policy and the risk of weakened encryption, relevant to anyone building secure systems.",
+  "analysis": "This piece argues against allowing intelligence agencies like the NSA to influence next-generation cryptographic standards, echoing past controversies like the Dual_EC_DRBG backdoor scandal. The topic matters because standards bodies like NIST set the cryptographic primitives used in virtually all internet security, so any weakening has broad downstream effects. The large comment count suggests genuine debate among security-literate readers rather than pure hype. Worth reading for engineers who care about the governance behind the crypto libraries they depend on.",
+  "authors": [
+    "charlieok"
+  ],
+  "hn_id": 50826306,
+  "points": 1051,
+  "favicon_url": "https://soghoian.net/assets/img/favicon.svg"
+}

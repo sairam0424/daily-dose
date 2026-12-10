@@ -1,0 +1,16 @@
+{
+  "title": "Theta – A foundation model trained on neural network weights directly",
+  "source": "hn",
+  "url": "https://weightspacelabs.ai/theta/",
+  "date": "2026-12-10",
+  "tags": [],
+  "interest_score": 8,
+  "why_read": "A genuinely novel research direction - a foundation model trained directly on neural network weights rather than conventional data - that could open new tools for model analysis and generation.",
+  "analysis": "Theta appears to be a foundation model whose training data is the weights of other neural networks themselves, rather than text, images, or other conventional modalities. This is an unusual and technically interesting idea because it treats model parameters as a data domain, potentially enabling tasks like weight-space interpolation, model merging, or generating new models directly. If it works well, it could inform techniques for model compression, transfer learning, or automated architecture search. The high engagement and novelty suggest it's worth a careful read for ML researchers interested in meta-learning and model space representations.",
+  "authors": [
+    "goatley"
+  ],
+  "hn_id": 50823377,
+  "points": 547,
+  "favicon_url": "https://www.google.com/s2/favicons?domain=weightspacelabs.ai&sz=32"
+}

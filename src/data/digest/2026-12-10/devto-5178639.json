@@ -1,0 +1,19 @@
+{
+  "title": "Write Human Feedback to an MLflow Trace from TypeScript and Read It Back",
+  "source": "devto",
+  "url": "https://dev.to/gde/write-human-feedback-to-an-mlflow-trace-from-typescript-and-read-it-back-4696",
+  "date": "2026-12-10",
+  "tags": [
+    "mlflow",
+    "typescript",
+    "ai",
+    "observability"
+  ],
+  "interest_score": 5,
+  "why_read": "A practical debugging writeup about an MLflow TypeScript SDK versioning issue affecting human feedback traceability, useful for teams using MLflow for LLM evaluation.",
+  "analysis": "The author found that a specific MLflow TypeScript SDK method for logging human feedback was silently missing in one package version and present in a newer one, which could cause confusing failures in evaluation pipelines. They demonstrate a concrete reproduction using a local MLflow tracking server and emphasize the subtle but important failure mode where feedback could be recorded but attached to the wrong run. This is a useful, narrowly-scoped debugging story for engineers building LLM observability or evaluation tooling with MLflow specifically. It's a niche but concrete technical contribution grounded in a real upstream contribution and reproducible steps.",
+  "authors": [],
+  "reactions": 18,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Foz58gkmzoulwbfp8q82v.jpg"
+}

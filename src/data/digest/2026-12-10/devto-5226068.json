@@ -1,0 +1,19 @@
+{
+  "title": "I'm officially a WordPress Plugin Developer 🎉🐞",
+  "source": "devto",
+  "url": "https://dev.to/necoz/im-officially-a-wordpress-plugin-developer-pk8",
+  "date": "2026-12-10",
+  "tags": [
+    "wordpress",
+    "opensource",
+    "webdev",
+    "devjournal"
+  ],
+  "interest_score": 2,
+  "why_read": "A personal milestone post about getting a WordPress plugin approved, light on technical substance beyond a brief feature description.",
+  "analysis": "This is a casual, celebratory post about the author's experience getting their first WordPress plugin, called BeeLadybug, approved on WordPress.org after some account issues. The plugin itself is described briefly as a front-end inspector that flags layout overflow and CSS conflicts, which is a modestly useful but not particularly novel idea. The bulk of the article is personal narrative about the approval process rather than technical detail about how the plugin works or was built. Low value for a professional digest beyond being a minor community milestone story.",
+  "authors": [],
+  "reactions": 51,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ld2xvzasy38f3hm1gmf.png"
+}

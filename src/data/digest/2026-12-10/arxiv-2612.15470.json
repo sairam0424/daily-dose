@@ -1,0 +1,41 @@
+{
+  "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.15470",
+  "date": "2026-12-10",
+  "tags": [
+    "cs.RO",
+    "cs.LG"
+  ],
+  "interest_score": 7,
+  "why_read": "An efficiency-focused robotics RL paper claiming a 10x reduction in compute to train a vision-language-action model that outperforms a strong baseline.",
+  "analysis": "Phycoder is a system that trains a vision-language model to directly control a robot through reinforcement learning, using binary simulation rewards instead of human demonstrations or external 3D perception tools. The key technical contribution is separating per-turn reasoning depth from across-turn memory length, which avoids the context-length explosion that made prior end-to-end RL pipelines extremely expensive (previously 33,000 GPU-hours). The claimed results, beating a prior method with over 10x less compute and better generalization to new task variants, would be a meaningful efficiency gain for robot learning if they hold up. This is relevant to researchers working on embodied AI and reducing the massive compute cost typically associated with robot RL training.",
+  "authors": [
+    "Xvyuan Liu",
+    "Honglin Zhang",
+    "Zhiheng Zheng",
+    "Zhaolu Wang",
+    "Zhuohang Li",
+    "Jingbo Xu",
+    "Yuwei Du",
+    "Jianjie Fang",
+    "Xin Zhang",
+    "Rongze Tang",
+    "Wentao Jiang",
+    "Zinuo Zhang",
+    "Changxi Wen",
+    "Xinchang Zhang",
+    "Zekai Chen",
+    "Lihong Wang",
+    "Liangwei Qin",
+    "Yiping Ma",
+    "Shuohang Zhang",
+    "Haisheng Su",
+    "Fengli Xu",
+    "Chen Gao",
+    "Wei Wu",
+    "Yong Li"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "What Actually Determines AI Agent Runtime",
+  "source": "devto",
+  "url": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
+  "date": "2026-12-10",
+  "tags": [
+    "ai",
+    "llm",
+    "productivity",
+    "programming"
+  ],
+  "interest_score": 7,
+  "why_read": "A concrete, data-backed observation about why LLM agents are bad at estimating their own task runtime, with a clear mechanistic explanation and supporting research citation.",
+  "analysis": "The author empirically measured how an AI coding agent spent its time during a task and found the model's own time estimate (\"weeks\") was wildly inaccurate compared to the actual runtime (minutes), with most of the real time spent on internal 'thinking' rather than tool calls. The explanation given, that LLMs have no innate sense of elapsed time or their own inference speed and instead pattern-match on how long similar human tasks took in their training data, is a useful and somewhat underappreciated insight for anyone building agent-based tooling. The piece also cites an external paper quantifying a 4-7x overestimation factor for LLM time predictions, adding some empirical grounding beyond anecdote. This is a practical, engineering-relevant observation useful for people designing agent orchestration, timeouts, or user-facing progress estimates.",
+  "authors": [],
+  "reactions": 51,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffzdafzqb2wg17ox7oj2s.jpg"
+}

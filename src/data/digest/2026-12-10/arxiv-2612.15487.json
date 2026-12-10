@@ -1,0 +1,21 @@
+{
+  "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.15487",
+  "date": "2026-12-10",
+  "tags": [
+    "cs.CV",
+    "cs.AI",
+    "cs.GR"
+  ],
+  "interest_score": 6,
+  "why_read": "A practical systems paper combining 3D vision techniques with agentic coding models to improve automatic scene reconstruction from photos or video.",
+  "analysis": "AHa-3D tackles the problem of using AI coding agents to reconstruct 3D scenes as editable programs (e.g., Blender scripts) from real-world footage, a task called Real2Sim. The authors identify that agents struggle to notice small visual errors and to fit precise numeric values like object poses, so they add specialized 3D tools like priority queues, visual overlays, and numerical solvers to assist the agent's judgment. Reported improvements include a 20% reduction in geometric error and halved photometric loss versus prior methods on a benchmark. This is a solid applied contribution for people working on simulation generation, robotics training environments, or agentic tool use in 3D domains.",
+  "authors": [
+    "Congrong Xu",
+    "Siyuan Bian",
+    "Jun Gao"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

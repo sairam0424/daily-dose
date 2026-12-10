@@ -1,0 +1,16 @@
+{
+  "title": "tiann/iDroid",
+  "source": "github",
+  "url": "https://github.com/tiann/iDroid",
+  "date": "2026-12-10",
+  "tags": [
+    "C++"
+  ],
+  "interest_score": 7,
+  "why_read": "A compatibility layer project claiming to run iOS apps on Android, which is a technically ambitious systems-level undertaking if genuine.",
+  "analysis": "iDroid appears to aim at allowing iOS applications to run within an Android environment, which would require translating or emulating Apple's runtime, frameworks, and ABI on a fundamentally different OS. This is a technically hard problem akin to Wine's challenge of running Windows binaries on Linux, requiring deep reverse engineering of Apple's private APIs and ObjC/Swift runtime behavior. The terse tagline gives no detail on scope, completeness, or what subset of apps actually work, so real technical depth needs verification by reading the repo. Still, the ambition and the significant star count make it worth a look for people interested in OS compatibility layers and reverse engineering.",
+  "authors": [],
+  "stars": 2906,
+  "image_url": "https://opengraph.githubassets.com/bc3177151ad812546ce49bd731fee9738c319674070a8c714e7565b14522b003/tiann/iDroid",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}
