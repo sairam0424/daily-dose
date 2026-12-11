@@ -1,0 +1,41 @@
+{
+  "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.17333",
+  "date": "2026-12-11",
+  "tags": [
+    "cs.AI"
+  ],
+  "interest_score": 8,
+  "why_read": "A rigorous new benchmark testing whether AI agents can autonomously carry out the full research and training pipeline for building language models, with results showing current models are still far from this capability.",
+  "analysis": "This paper introduces Mini-Frontier-Lab, a benchmark designed to measure how close AI agents are to autonomously replicating the end-to-end process of building frontier language models, a capability sometimes called recursive self-improvement. Unlike prior narrow benchmarks, it includes 29 open-ended tasks on real 8-GPU hardware covering the full pipeline from pretraining through reinforcement learning from human feedback, with tasks chained together so an agent's output from one stage feeds into the next. The key finding is that even the best of eight frontier AI models tested only passed the hardest full-pipeline tasks 3.4% of the time, suggesting meaningful limits on current AI's ability to automate AI research itself. This is a notable contribution to an important and contested debate about how close we are to AI systems that can improve themselves without human intervention.",
+  "authors": [
+    "Jiacheng Zhu",
+    "Yuxiang Wei",
+    "Fred Zhang",
+    "Kilian Lieret",
+    "John Yang",
+    "Yichuan Wang",
+    "Zhifei Li",
+    "Andy Su",
+    "Dinghuai Zhang",
+    "Pengcheng Yin",
+    "Yi Zhang",
+    "Yining Yang",
+    "Chao Zhou",
+    "Chen Liang",
+    "JX Lin",
+    "Joseph E. Gonzalez",
+    "Matei Zaharia",
+    "Tri Dao",
+    "Naila Murray",
+    "Luke Zettlemoyer",
+    "Tianhe Yu",
+    "Zhiqing Sun",
+    "Madian Khabsa",
+    "Siqi Zuo",
+    "Rui Hou"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

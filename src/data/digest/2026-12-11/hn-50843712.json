@@ -1,0 +1,16 @@
+{
+  "title": "GitLab pushes a prompt injection to every instance",
+  "source": "hn",
+  "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+  "date": "2026-12-11",
+  "tags": [],
+  "interest_score": 8,
+  "why_read": "A concrete real-world example of a prompt injection vulnerability being pushed into production tooling, relevant to anyone integrating LLMs into developer products.",
+  "analysis": "This describes an incident where GitLab apparently shipped some AI-related feature or content containing a prompt injection vulnerability to all instances. Prompt injection is one of the most pressing unsolved security problems in LLM-integrated products, so a real-world case from a major dev tools company is genuinely useful to study. Engineers building AI features into their own products can learn concretely what mistakes to avoid. The high comment count suggests detailed technical discussion of the vulnerability and GitLab's response.",
+  "authors": [
+    "gwehrli"
+  ],
+  "hn_id": 50843712,
+  "points": 643,
+  "image_url": "https://blog.dera.page/images/gitlab-ai-context-horns.png"
+}

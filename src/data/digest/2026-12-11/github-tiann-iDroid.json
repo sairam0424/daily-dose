@@ -1,0 +1,16 @@
+{
+  "title": "tiann/iDroid",
+  "source": "github",
+  "url": "https://github.com/tiann/iDroid",
+  "date": "2026-12-11",
+  "tags": [
+    "C++"
+  ],
+  "interest_score": 7,
+  "why_read": "A technically ambitious project that appears to run iOS inside an Android app, which would be a notable feat of emulation or compatibility engineering.",
+  "analysis": "Based on the tagline 'Open an app. You're in iOS,' this project seems to let Android users run iOS apps or an iOS-like environment directly, which is a technically hard problem spanning emulation, binary translation, or UI replication. Projects like this usually involve deep reverse-engineering of Apple's frameworks or clever sandboxing tricks to approximate iOS behavior. With nearly 6,500 stars, it has drawn real community interest, suggesting it does something non-trivial rather than just faking a UI skin. The lack of a detailed README excerpt limits how confidently its actual technical approach can be judged.",
+  "authors": [],
+  "stars": 6439,
+  "image_url": "https://opengraph.githubassets.com/c4fe1be592283e88fe47058f4f4ad14f4b9a1aac432b007aa9282493114677b8/tiann/iDroid",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

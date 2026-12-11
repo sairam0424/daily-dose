@@ -1,0 +1,16 @@
+{
+  "title": "RitOnchain/awesome-claude-trading",
+  "source": "github",
+  "url": "https://github.com/RitOnchain/awesome-claude-trading",
+  "date": "2026-12-11",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 2,
+  "why_read": "A curated list of resources combining Claude AI and trading, likely more speculative hype-adjacent content than substantive engineering.",
+  "analysis": "This is an 'awesome list' style repository aggregating resources related to using Claude, an AI model, for trading applications. Such lists are typically low-effort curation rather than original technical work, and the trading-plus-AI combination is a popular but often overhyped niche prone to unreliable claims about profitability. The high fork count relative to likely content quality suggests speculative interest from crypto/trading communities rather than serious engineering value. This is the kind of content that attracts engagement without necessarily offering substantive technical insight.",
+  "authors": [],
+  "stars": 4276,
+  "image_url": "https://opengraph.githubassets.com/93f0d1fb455ec021e242453dd7f72f79ad2b5d4c9cdad09e8a1017d669130ba1/RitOnchain/awesome-claude-trading",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

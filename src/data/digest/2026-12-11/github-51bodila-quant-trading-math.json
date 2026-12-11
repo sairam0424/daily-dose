@@ -1,0 +1,16 @@
+{
+  "title": "51bodila/quant-trading-math",
+  "source": "github",
+  "url": "https://github.com/51bodila/quant-trading-math",
+  "date": "2026-12-11",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 5,
+  "why_read": "A structured educational resource on the mathematics underlying quantitative trading, potentially useful as a reference for those studying financial engineering.",
+  "analysis": "This repository offers a structured curriculum covering 50 formulas and 148 tested Python functions relevant to building quantitative trading systems, framed with interview-style questions. Unlike pure hype-driven trading content, this seems to focus on concrete, implementable math and code, which has more durable educational value. It could be useful for engineers transitioning into quant finance roles or wanting to understand the mathematical foundations behind trading algorithms. The quality and correctness of the formulas and code would need independent verification, but the structured, testable approach is a reasonable signal of rigor.",
+  "authors": [],
+  "stars": 3118,
+  "image_url": "https://opengraph.githubassets.com/032f2d3b64abeb49c7125bd5275e70767eec2946c6090d00236c2ca254e917aa/51bodila/quant-trading-math",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

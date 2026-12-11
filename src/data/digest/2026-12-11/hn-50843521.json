@@ -1,0 +1,16 @@
+{
+  "title": "Attention really is all you need",
+  "source": "hn",
+  "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+  "date": "2026-12-11",
+  "tags": [],
+  "interest_score": 4,
+  "why_read": "Likely a commentary or rebuttal piece on transformer architecture claims, interesting for ML architecture debates but title alone suggests more opinion than new research.",
+  "analysis": "The title plays on the original 'Attention Is All You Need' transformer paper, suggesting this is either a retrospective, a rebuttal, or a reaffirmation of the importance of attention mechanisms amid newer architecture proposals like state-space models. Without an abstract, it's unclear whether this is a technical deep-dive or an opinion piece responding to recent claims that alternatives to attention are superior. The topic is relevant to ML practitioners tracking architecture trends, but the value depends heavily on the rigor of the argument presented inside.",
+  "authors": [
+    "nick007"
+  ],
+  "hn_id": 50843521,
+  "points": 620,
+  "image_url": "https://nickalexander.org/assets/images/og/attention.jpg"
+}

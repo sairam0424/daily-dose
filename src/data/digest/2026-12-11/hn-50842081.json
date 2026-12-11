@@ -1,0 +1,17 @@
+{
+  "title": "Evangelion UI",
+  "source": "hn",
+  "url": "https://www.ff.bio/ui/evangelion",
+  "date": "2026-12-11",
+  "tags": [],
+  "interest_score": 5,
+  "why_read": "A UI project themed on the anime Evangelion, likely a fun design/frontend showcase rather than a deep technical innovation.",
+  "analysis": "This appears to be a UI design project or toolkit inspired by the anime Evangelion's distinctive interface aesthetic, popular among frontend and design-minded engineers. Without further detail it's hard to know if it's a component library, a theme, or a demo, but such projects tend to focus on CSS/animation craftsmanship rather than novel engineering. It could be a fun visual reference for designers but likely offers limited transferable technical insight beyond styling techniques.",
+  "authors": [
+    "frownyface"
+  ],
+  "hn_id": 50842081,
+  "points": 758,
+  "image_url": "https://www.ff.bio/eva-ui/og/home.jpg",
+  "favicon_url": "https://www.ff.bio/favicon.ico?favicon.1-s-m3_j7s6ds.ico?dpl=dpl_DbGX7vtwyG1S8X9SrQX6V8pFvDxj"
+}

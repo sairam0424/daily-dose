@@ -1,0 +1,16 @@
+{
+  "title": "larpcity/larp",
+  "source": "github",
+  "url": "https://github.com/larpcity/larp",
+  "date": "2026-12-11",
+  "tags": [
+    "HLSL"
+  ],
+  "interest_score": 2,
+  "why_read": "A GitHub repository for a game called LarpCity written mostly in HLSL shader code, likely of niche interest to game developers rather than general software engineers.",
+  "analysis": "This is the main repository for a project called LarpCity, with HLSL as its primary language, indicating it's a game or graphics-heavy application using custom shaders. There's no description of gameplay, architecture, or technical innovation provided beyond it being a 'read-only mirror' pointing to another host. Without more context on what makes this project technically notable, it's hard to recommend beyond game-dev enthusiasts curious about shader techniques.",
+  "authors": [],
+  "stars": 15822,
+  "image_url": "https://opengraph.githubassets.com/8edd21100e48fdc4c72e9cc62d517708c8beda8f1303cedf2c898dde3d12d66f/larpcity/larp",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}
