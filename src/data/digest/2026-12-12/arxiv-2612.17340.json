@@ -1,0 +1,31 @@
+{
+  "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.17340",
+  "date": "2026-12-12",
+  "tags": [
+    "physics.chem-ph",
+    "cs.LG",
+    "q-bio.BM"
+  ],
+  "interest_score": 8,
+  "why_read": "A genuinely significant machine-learning advance that predicts quantum-level electron density for huge biological systems, with real experimental validation.",
+  "analysis": "This paper presents RhoVER, a machine-learning model that predicts electron density, the quantum property underlying all molecular behavior, directly from atomic coordinates, without needing slow quantum calculations. It claims chemical accuracy on over 99% of tested structures while scaling to systems with billions of atoms, which is a huge leap beyond typical small-molecule electron-density work. Notably, the authors validate it against real experimental data, including capturing a drug-binding interaction with HIV capsid protein and revealing a previously missed hydrogen bond in crystallography data. This combination of scale, accuracy, and experimental validation makes it a substantive scientific contribution rather than just an incremental model.",
+  "authors": [
+    "Alejandro J. Garza",
+    "Duccio Malinverni",
+    "Nidhin Thomas",
+    "Franco Pellegrini",
+    "Debojyoti Das",
+    "Ishan Nadkarni",
+    "Mario Geiger",
+    "Mohammad Ghazi-Vakili",
+    "Roman Zubatyuk",
+    "Darcie Miller",
+    "M. Madan Babu",
+    "Emine Kucukbenli",
+    "Christoph Gorgulla"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

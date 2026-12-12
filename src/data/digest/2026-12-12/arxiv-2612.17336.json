@@ -1,0 +1,25 @@
+{
+  "title": "Agentic Video Motion Editing with Point Tracks",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.17336",
+  "date": "2026-12-12",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "interest_score": 7,
+  "why_read": "A clever agentic approach to video editing that uses point-tracking and code generation to make precise motion edits rather than relying on vague text-to-video guesses.",
+  "analysis": "This paper addresses a real limitation in video editing tools: changing what happens in a video, such as the trajectory of a thrown ball, rather than just its visual style. The method has an AI agent extract point tracks of motion from the source video, write code to transform those tracks according to the edit instruction, and then feed the modified tracks into a video generation model. A second review step lets the agent check and revise its own edit, which is a practical way to catch errors automatically. This is a concrete, well-structured application of agentic coding combined with video generation, going beyond typical demo-level text-to-video work.",
+  "authors": [
+    "Cheng-De Fan",
+    "Mian-Heng Shan",
+    "Ming-Lun Lee",
+    "Kun-Ru Wu",
+    "Yu-Chee Tseng",
+    "Yao-Chih Lee",
+    "Jia-Bin Huang",
+    "Yu-Lun Liu"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

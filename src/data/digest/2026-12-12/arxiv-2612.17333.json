@@ -1,0 +1,41 @@
+{
+  "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.17333",
+  "date": "2026-12-12",
+  "tags": [
+    "cs.AI"
+  ],
+  "interest_score": 8,
+  "why_read": "A rigorous new benchmark testing whether AI agents can actually replicate the full research and training pipeline of frontier AI labs, with results showing current models are still far from this capability.",
+  "analysis": "This paper introduces Mini-Frontier-Lab, a benchmark of 29 long, open-ended AI research tasks meant to simulate the real workflow of building a large language model, including pretraining, fine-tuning, and reinforcement learning stages. Critically, it uses a 'chain-of-environments' setup where an agent's output from one task feeds into the next, mimicking the real multi-stage research and development cycle rather than isolated toy problems. The headline result, that the best of eight frontier models only reaches the expert-level bar 3.4% of the time, is a meaningful data point in debates about AI self-improvement and automation of AI research itself. This is a serious empirical contribution to understanding current limits of recursive self-improvement, not just hype.",
+  "authors": [
+    "Jiacheng Zhu",
+    "Yuxiang Wei",
+    "Fred Zhang",
+    "Kilian Lieret",
+    "John Yang",
+    "Yichuan Wang",
+    "Zhifei Li",
+    "Andy Su",
+    "Dinghuai Zhang",
+    "Pengcheng Yin",
+    "Yi Zhang",
+    "Yining Yang",
+    "Chao Zhou",
+    "Chen Liang",
+    "JX Lin",
+    "Joseph E. Gonzalez",
+    "Matei Zaharia",
+    "Tri Dao",
+    "Naila Murray",
+    "Luke Zettlemoyer",
+    "Tianhe Yu",
+    "Zhiqing Sun",
+    "Madian Khabsa",
+    "Siqi Zuo",
+    "Rui Hou"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

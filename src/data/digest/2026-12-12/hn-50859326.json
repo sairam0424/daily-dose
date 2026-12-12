@@ -1,0 +1,16 @@
+{
+  "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+  "source": "hn",
+  "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+  "date": "2026-12-12",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "A benchmark comparison between two frontier AI models on performance versus cost, useful for engineers evaluating model economics.",
+  "analysis": "This item compares a cost-performance tradeoff between two large language models, noting near-equal benchmark scores but a roughly 4x price difference per task. This kind of comparison matters for engineers building production systems because cost efficiency often determines real-world model choice more than marginal score differences. Without more detail on the benchmark methodology, the specific numbers should be taken cautiously, but the general topic of cost-per-task comparison is practically useful for infrastructure decisions.",
+  "authors": [
+    "waximabbax"
+  ],
+  "hn_id": 50859326,
+  "points": 417,
+  "favicon_url": "https://artificialanalysis.ai/favicon.ico?favicon.168k27omhwe4f.ico"
+}

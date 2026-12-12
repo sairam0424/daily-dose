@@ -1,0 +1,16 @@
+{
+  "title": "tiann/iDroid",
+  "source": "github",
+  "url": "https://github.com/tiann/iDroid",
+  "date": "2026-12-12",
+  "tags": [
+    "C++"
+  ],
+  "interest_score": 5,
+  "why_read": "A project claiming to run iOS apps inside Android, which if technically real would be a notable compatibility-layer engineering feat.",
+  "analysis": "The description suggests this is a compatibility layer or emulation project allowing iOS apps to run within an Android environment, written primarily in C++. Such cross-platform app compatibility work typically involves deep reverse engineering of system APIs, binary translation, or sandboxing techniques. Without more detail, it's hard to verify the actual scope or reliability of the claim, since full iOS app compatibility is an extremely hard engineering problem. If legitimate, this would be of real interest to systems engineers, but the terse description and high star count alone can't confirm technical depth.",
+  "authors": [],
+  "stars": 9020,
+  "image_url": "https://opengraph.githubassets.com/33bb8a710818200469220bcbc6baaf61a3058e6c1984ea90a0491fafafd82365/tiann/iDroid",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

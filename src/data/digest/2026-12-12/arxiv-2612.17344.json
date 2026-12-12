@@ -1,0 +1,22 @@
+{
+  "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.17344",
+  "date": "2026-12-12",
+  "tags": [
+    "cs.CV",
+    "cs.LG"
+  ],
+  "interest_score": 6,
+  "why_read": "A technically clever self-distillation method that improves physical realism in AI-generated video without needing outside physics models.",
+  "analysis": "This paper tackles the well-known problem that video generation models often produce visually convincing but physically implausible motion, like objects passing through each other or defying gravity. Instead of importing knowledge from a separate video-understanding model, the authors show that the same video model can teach itself better physics by using sparse keyframe interpolation as an internal guide. They align internal features between a keyframe-aware teacher and a standard student model, gradually improving the student's realism through exponential moving average updates. This self-distillation approach is interesting because it avoids the complexity and dependency of using an external physics-aware model.",
+  "authors": [
+    "Md Haider Zama",
+    "David Romero",
+    "Salman Khan",
+    "Ivan Laptev",
+    "Fabio Pizzati"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

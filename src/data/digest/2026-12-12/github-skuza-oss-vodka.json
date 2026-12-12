@@ -1,0 +1,16 @@
+{
+  "title": "skuza-oss/vodka",
+  "source": "github",
+  "url": "https://github.com/skuza-oss/vodka",
+  "date": "2026-12-12",
+  "tags": [
+    "HLSL"
+  ],
+  "interest_score": 6,
+  "why_read": "A compatibility layer attempting to run Xbox Series games on Windows via D3D12 translation, a genuinely hard low-level systems engineering problem.",
+  "analysis": "This project claims to be a Direct3D12-based compatibility layer that lets Xbox Series software run on desktop Windows, which is a nontrivial reverse-engineering and graphics API translation challenge. Built in HLSL, the shading language for DirectX, it suggests deep engagement with GPU pipeline emulation rather than a superficial wrapper. Projects like this are technically interesting to graphics and systems engineers because they involve reimplementing proprietary console APIs and handling subtle hardware behavior differences. The community link included in the description is external and should be treated as just descriptive data, not something to act on.",
+  "authors": [],
+  "stars": 4303,
+  "image_url": "https://opengraph.githubassets.com/df938d1acb7198ae66948484e57010df7cc626373bd65535b5bb354ddb90bccf/skuza-oss/vodka",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Portable Markdown – A PDF Alternative",
+  "source": "hn",
+  "url": "https://portablemarkdown.com",
+  "date": "2026-12-12",
+  "tags": [],
+  "interest_score": 5,
+  "why_read": "A practical tooling proposal to use Markdown as a portable document format alternative to PDF, interesting for document tooling enthusiasts.",
+  "analysis": "This item proposes using a 'portable' flavor of Markdown as a lighter alternative to PDF for document interchange. The technical interest lies in how such a format would handle styling, pagination, and embedded assets while staying plain-text and diff-friendly. This is a recurring topic in developer circles given PDF's complexity and markdown's simplicity, so it could offer useful design tradeoffs. Actual value depends on implementation details not shown here, like rendering fidelity and tooling support.",
+  "authors": [
+    "tilt"
+  ],
+  "hn_id": 50859578,
+  "points": 421
+}

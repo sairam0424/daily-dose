@@ -1,0 +1,15 @@
+{
+  "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+  "source": "hn",
+  "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+  "date": "2026-12-12",
+  "tags": [],
+  "interest_score": 5,
+  "why_read": "A notable but unverified report about the death of a well-known security researcher, relevant to the community but thin on technical content.",
+  "analysis": "This item reports the apparent death of a researcher known for disclosing numerous Windows zero-day vulnerabilities. It is primarily a news item about a person rather than a technical disclosure itself, so there is little engineering substance to assess. The high engagement reflects community interest and concern rather than new technical information. Readers interested in security culture and community events may find it relevant, but it offers no new vulnerability details or analysis.",
+  "authors": [
+    "g-b-r"
+  ],
+  "hn_id": 50856761,
+  "points": 586
+}
