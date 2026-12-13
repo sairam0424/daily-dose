@@ -1,0 +1,15 @@
+{
+  "title": "I found re-used images in Alzheimer's papers",
+  "source": "hn",
+  "url": "https://science.caseyhandmer.com/alzheimers/",
+  "date": "2026-12-13",
+  "tags": [],
+  "interest_score": 8,
+  "why_read": "A concrete investigative finding of image duplication in Alzheimer's research papers touches on scientific integrity issues that matter well beyond the original fraud cases already known.",
+  "analysis": "This is likely a firsthand account of someone using image-forensics techniques to detect duplicated or manipulated figures across published Alzheimer's disease papers. Such findings matter because they can indicate data fabrication or sloppy practices that have shaped years of drug development and funding decisions. The technical interest lies in the detection methodology itself, such as image comparison and forensic analysis techniques, as well as the broader implications for how science self-corrects. This builds on the well known Cassava Sciences and amyloid hypothesis scandals that already shook the field.",
+  "authors": [
+    "momentmaker"
+  ],
+  "hn_id": 50870018,
+  "points": 504
+}

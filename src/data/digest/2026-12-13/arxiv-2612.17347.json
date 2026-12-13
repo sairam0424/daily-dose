@@ -1,0 +1,26 @@
+{
+  "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.17347",
+  "date": "2026-12-13",
+  "tags": [
+    "cs.CV",
+    "cs.AI",
+    "cs.IR"
+  ],
+  "interest_score": 6,
+  "why_read": "A focused new benchmark exposing real weaknesses in multimodal AI agents when they must reason across multiple images rather than one, useful for researchers building visual search agents.",
+  "analysis": "MI-MMSearch tests multimodal language models on questions that require combining evidence from two or three images plus external search, rather than the single-image setups most benchmarks use. The paper reports that current state-of-the-art multimodal search agents degrade sharply as the number of images increases, revealing weak cross-image grounding and planning. This matters because real-world visual question answering, such as comparing product photos or combining multiple document scans, often needs exactly this kind of multi-image reasoning. It is a solid, narrowly scoped evaluation paper rather than a new method, so its interest is mainly to practitioners building or evaluating visual agents.",
+  "authors": [
+    "Kartik Narayan",
+    "Tian Cao",
+    "Zhen Yang",
+    "Peng Zhou",
+    "Vishal M. Patel",
+    "Lunbo Xu",
+    "Xiaohui Tao",
+    "Zhe Gan"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "I made Claude play chess against Claude and one of them trapped its own king",
+  "source": "devto",
+  "url": "https://dev.to/hanzla/i-made-claude-play-chess-against-claude-and-one-of-them-trapped-its-own-king-c5k",
+  "date": "2026-12-13",
+  "tags": [
+    "discuss",
+    "claude",
+    "agents",
+    "mcp"
+  ],
+  "interest_score": 5,
+  "why_read": "A fun, well-documented hobby project pitting two Claude instances against each other at chess via MCP tools, offering a clear practical example of agent tool-use architecture even though the underlying idea is not novel.",
+  "analysis": "The author built a small referee server that lets two separate Claude chat sessions play chess against each other, using a protocol called MCP to give the model tools like joining a game, checking the board, and making moves. A separate established chess library validates moves so illegal moves never reach the board, keeping game logic reliable even if the AI's output is flawed. The interesting technical detail is exposing a local server to the AI via a Cloudflare tunnel and prompting both players to explain their reasoning for each move. It's a lightweight demonstration of agent tool use and MCP integration rather than a research contribution, useful mainly as an approachable example project.",
+  "authors": [],
+  "reactions": 44,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuf0vimtod63czlurmav2.png"
+}

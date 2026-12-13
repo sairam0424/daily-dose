@@ -1,0 +1,16 @@
+{
+  "title": "RitOnchain/awesome-claude-trading",
+  "source": "github",
+  "url": "https://github.com/RitOnchain/awesome-claude-trading",
+  "date": "2026-12-13",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 2,
+  "why_read": "A curated links list combining LLM hype with trading, which is a common but generally low-substance genre of GitHub repo that rarely contains vetted or original technical content.",
+  "analysis": "This is an 'awesome list' style repository aggregating resources about using Claude, an AI assistant, for trading-related tasks. Such lists are typically low effort, consisting of links to other projects and tutorials rather than original research, code, or rigorous analysis. The combination of AI assistants and financial trading is a popular but often overhyped area, with limited evidence that LLMs are genuinely reliable trading tools. It's unlikely to provide real technical insight for serious quant or engineering readers.",
+  "authors": [],
+  "stars": 4475,
+  "image_url": "https://opengraph.githubassets.com/d395aec2cbc6c4bd58c82d2db244c7d6a80fcd46edabc6532e73784ac35aa3c7/RitOnchain/awesome-claude-trading",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

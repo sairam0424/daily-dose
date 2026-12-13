@@ -1,0 +1,31 @@
+{
+  "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.17340",
+  "date": "2026-12-13",
+  "tags": [
+    "physics.chem-ph",
+    "cs.LG",
+    "q-bio.BM"
+  ],
+  "interest_score": 8,
+  "why_read": "A substantial piece of computational chemistry work that uses machine learning to predict electron densities at a scale and accuracy relevant to real drug-binding and crystallography problems.",
+  "analysis": "Electron density determines essentially all ground-state molecular properties, but computing it with traditional quantum chemistry methods is extremely expensive and limited to small systems. RhoVER uses equivariant machine learning to predict electron densities directly from atomic coordinates, reaching near-quantum accuracy while scaling to systems with billions of atoms, including whole proteins. Notably, it correctly reproduces how the HIV antiviral drug lenacapavir binds to the viral capsid in ways that simpler atom-based density models miss, and it found a hydrogen bond in crystallography data that had been previously overlooked. This is a strong example of machine learning making expensive physics-based simulation practical at biologically relevant scales, which matters for structure-based drug design.",
+  "authors": [
+    "Alejandro J. Garza",
+    "Duccio Malinverni",
+    "Nidhin Thomas",
+    "Franco Pellegrini",
+    "Debojyoti Das",
+    "Ishan Nadkarni",
+    "Mario Geiger",
+    "Mohammad Ghazi-Vakili",
+    "Roman Zubatyuk",
+    "Darcie Miller",
+    "M. Madan Babu",
+    "Emine Kucukbenli",
+    "Christoph Gorgulla"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

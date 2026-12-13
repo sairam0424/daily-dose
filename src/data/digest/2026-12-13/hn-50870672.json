@@ -1,0 +1,16 @@
+{
+  "title": "The extended Riemann hypothesis",
+  "source": "hn",
+  "url": "https://math.mit.edu/~drew/erh/",
+  "date": "2026-12-13",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A discussion of the extended Riemann hypothesis appeals to readers with serious mathematical interest, particularly around its use in number-theoretic algorithms and complexity results.",
+  "analysis": "The extended Riemann hypothesis generalizes the classical Riemann hypothesis to Dirichlet L-functions, and it underlies many conditional results in computational number theory, including primality testing algorithms. This piece is likely an explainer or technical note on its statement, consequences, or current evidence. It is valuable for readers who care about the mathematical foundations behind cryptography and algorithm complexity bounds. The topic is niche but rigorous and intellectually substantial.",
+  "authors": [
+    "pelican0"
+  ],
+  "hn_id": 50870672,
+  "points": 354,
+  "favicon_url": "https://www.google.com/s2/favicons?domain=math.mit.edu&sz=32"
+}

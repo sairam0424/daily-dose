@@ -1,0 +1,17 @@
+{
+  "title": "The abc conjecture [pdf]",
+  "source": "hn",
+  "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+  "date": "2026-12-13",
+  "tags": [],
+  "interest_score": 8,
+  "why_read": "A primary-source PDF on the abc conjecture, one of the most consequential and contested problems in modern number theory, worth reading for anyone curious about the Mochizuki saga or deep math.",
+  "analysis": "The abc conjecture links the additive and multiplicative structure of integers and has implications across number theory, including simplified proofs of Fermat's Last Theorem if true. This PDF likely presents either an exposition, a proof attempt, or commentary tied to the long-running controversy over Mochizuki's proposed proof. The topic is intellectually deep and technically demanding, appealing to readers with strong math backgrounds rather than general software engineers. High comment volume suggests active debate over validity and interpretation.",
+  "authors": [
+    "asdfologist"
+  ],
+  "hn_id": 50867875,
+  "points": 551,
+  "image_url": "https://opengraph.githubassets.com/be3a33c97863a6f870ed85e12f58a7701ca3026a87c2a2e81e5a2a1754e03745/openai/math",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

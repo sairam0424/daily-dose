@@ -1,0 +1,19 @@
+{
+  "title": "The ADK Hello World on Gemma 4, From a 4 GB Laptop GPU",
+  "source": "devto",
+  "url": "https://dev.to/gde/the-adk-hello-world-on-gemma-4-from-a-4-gb-laptop-gpu-5a4o",
+  "date": "2026-12-13",
+  "tags": [
+    "gemma",
+    "adk",
+    "llamacpp",
+    "llm"
+  ],
+  "interest_score": 6,
+  "why_read": "A concrete, numbers-driven walkthrough of running a small local language model agent entirely offline on a modest 4GB laptop GPU, useful for engineers evaluating practical edge deployment of small LLMs.",
+  "analysis": "This piece documents running Google's small Gemma 4 model locally through llama.cpp on a budget GPU, serving it through an OpenAI-compatible API accessed by Google's Agent Development Kit via LiteLLM, with no cloud dependency. The author reports concrete accuracy and latency numbers across 200 test runs, such as 199 out of 200 correct responses for the smaller E2B variant at under a second per query. Two small engineering fixes, retrying empty model outputs and adding a tool for time-zone math, were enough to push accuracy very high. This is a useful, reproducible reference for anyone evaluating whether small open models can reliably power simple agentic workflows on constrained hardware.",
+  "authors": [],
+  "reactions": 9,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fadk-hello-world-gemma4-local%2Fmain%2Fdocs%2Fdevto-cover.0a028b5e.jpg"
+}

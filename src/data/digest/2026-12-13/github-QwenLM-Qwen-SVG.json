@@ -1,0 +1,14 @@
+{
+  "title": "QwenLM/Qwen-SVG",
+  "source": "github",
+  "url": "https://github.com/QwenLM/Qwen-SVG",
+  "date": "2026-12-13",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "A model or toolkit from the Qwen team focused on SVG generation is worth a look for anyone interested in vector graphics generation by large language or multimodal models.",
+  "analysis": "Qwen-SVG likely refers to a model fine-tuned or specialized to generate scalable vector graphics, a format that is structurally very different from pixel-based images since it requires precise coordinate and path generation rather than pixel prediction. Getting language models to reliably output valid, aesthetically reasonable SVG markup is a nontrivial problem because small coordinate errors can break rendering or visual coherence. Given it comes from the established Qwen team and already has notable star traction, it is likely a competent and possibly state-of-the-art contribution to this niche area. The lack of an abstract or description limits deeper assessment of exact capabilities or benchmarks.",
+  "authors": [],
+  "stars": 2999,
+  "image_url": "https://opengraph.githubassets.com/9524ca3da6e8431340181290307490565a6f00feea4f6481ac4c4112e763a3c2/QwenLM/Qwen-SVG",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

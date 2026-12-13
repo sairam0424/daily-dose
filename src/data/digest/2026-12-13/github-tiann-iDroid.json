@@ -1,0 +1,16 @@
+{
+  "title": "tiann/iDroid",
+  "source": "github",
+  "url": "https://github.com/tiann/iDroid",
+  "date": "2026-12-13",
+  "tags": [
+    "C++"
+  ],
+  "interest_score": 6,
+  "why_read": "A C++ project claiming to run Android apps within an iOS-like environment, interesting to mobile systems engineers curious about cross-platform compatibility layers, though the terse description leaves real scope unclear.",
+  "analysis": "The repository name and tagline suggest a compatibility or emulation layer letting Android apps run inside an iOS environment, or possibly the reverse framing of presenting iOS apps as if native to Android. Without more detail it's hard to assess whether this is a true app-level compatibility shim, a UI skin, or a jailbreak-adjacent tool, which matters for understanding its real technical depth. Projects like this attract strong interest because cross-OS app compatibility is a genuinely hard systems problem involving ABI differences, sandboxing, and API shims. The significant star count suggests real community traction worth a closer look.",
+  "authors": [],
+  "stars": 10660,
+  "image_url": "https://opengraph.githubassets.com/be3a33c97863a6f870ed85e12f58a7701ca3026a87c2a2e81e5a2a1754e03745/tiann/iDroid",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

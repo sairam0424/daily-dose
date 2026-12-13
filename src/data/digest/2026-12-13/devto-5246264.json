@@ -1,0 +1,19 @@
+{
+  "title": "I Built a Neuroplastic AI from Scratch in Pure Python (No PyTorch). Here’s How It Learns on the Fly.",
+  "source": "devto",
+  "url": "https://dev.to/necoz/i-built-a-neuroplastic-ai-from-scratch-in-pure-python-no-pytorch-heres-how-it-learns-on-the-fly-5h26",
+  "date": "2026-12-13",
+  "tags": [
+    "machinelearning",
+    "python",
+    "buildinpublic",
+    "hynaweb"
+  ],
+  "interest_score": 2,
+  "why_read": "A self-styled 'neuroplastic AI' built in pure Python makes grand claims about brain-like learning that are not backed by any benchmark, evaluation, or peer comparison in the excerpt.",
+  "analysis": "The post describes a from-scratch Python neural network implementation that grows new neurons when confidence is low and prunes low-contribution neurons periodically, framed dramatically as mimicking biological neuroplasticity. Dynamically adding and removing neurons during training is a real and previously studied idea in neural architecture research, often called constructive or cascade-correlation networks, but the marketing language here ('cryptographically secured neuroplastic SDK') overstates novelty and obscures substance. There is no evaluation data, benchmark comparison, or discussion of why this would outperform standard backpropagation-based networks or established dynamic-architecture methods. It reads more as enthusiastic hobbyist promotion than a rigorous technical contribution.",
+  "authors": [],
+  "reactions": 31,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frp7x5q1p4urzbx98orum.jpg"
+}
