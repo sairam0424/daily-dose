@@ -1,0 +1,19 @@
+{
+  "title": "One Angular Click, Two AI Requests? Count the Subscribers",
+  "source": "devto",
+  "url": "https://dev.to/gde/one-angular-click-two-ai-requests-count-the-subscribers-5eom",
+  "date": "2026-12-14",
+  "tags": [
+    "angular",
+    "rxjs",
+    "typescript",
+    "webdev"
+  ],
+  "interest_score": 5,
+  "why_read": "A concrete, reproducible experiment showing how Angular's cold observables can silently duplicate expensive POST requests is practically useful for any Angular developer using HTTP calls.",
+  "analysis": "The article sets up a controlled test with a real local HTTP server to count how many POST requests fire when multiple Angular subscribers consume the same observable. Cold observables in Angular's HttpClient mean each subscription triggers its own HTTP request, which is correct behavior for GET but costly or incorrect for POST. The author tests four different sharing patterns across eight total requests to show which approaches correctly share a single execution per click. The use of a real loopback endpoint rather than mocks makes the results more trustworthy and the fix more concrete.",
+  "authors": [],
+  "reactions": 12,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fks2fwqwr7as4bza0bces.jpg"
+}

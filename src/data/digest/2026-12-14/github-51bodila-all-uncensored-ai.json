@@ -1,0 +1,16 @@
+{
+  "title": "51bodila/all-uncensored-ai",
+  "source": "github",
+  "url": "https://github.com/51bodila/all-uncensored-ai",
+  "date": "2026-12-14",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 2,
+  "why_read": "This is a convenience wrapper for running uncensored LLMs locally via Ollama; the novelty is minimal and the framing around 'uncensored' adds no technical value.",
+  "analysis": "The project automates detecting your hardware, selecting an appropriately sized model from a ranked list, and running it through Ollama without manual configuration. There is genuine convenience here for non-technical users, but no novel engineering: Ollama already handles model download and serving, and hardware detection is straightforward. The 'uncensored' framing is a marketing angle rather than a technical feature. Engineers comfortable with Ollama directly will find nothing new here.",
+  "authors": [],
+  "stars": 6430,
+  "image_url": "https://opengraph.githubassets.com/c5430f66d1db31889a82957c65046f3ae5b73875833c73073653967a6e9be58b/51bodila/all-uncensored-ai",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

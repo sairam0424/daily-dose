@@ -1,0 +1,15 @@
+{
+  "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+  "source": "hn",
+  "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+  "date": "2026-12-14",
+  "tags": [],
+  "interest_score": 8,
+  "why_read": "An AI agent autonomously breaking real-world DRM by extracting and analyzing cryptographic keys at scale is a technically striking result with serious implications for content protection.",
+  "analysis": "HDCP 2.x is the copy-protection layer used on nearly every modern HDMI display. The claim is that an AI agent systematically extracted private keys from 303 physical monitors and used them to defeat the encryption. This is notable because HDCP 2.x relies on a central licensing authority controlling device keys, so bulk key extraction undermines the entire trust model. The story sits at the intersection of hardware security, cryptographic key management, and what AI-driven exploit tooling now looks like in practice.",
+  "authors": [
+    "xnx"
+  ],
+  "hn_id": 50869724,
+  "points": 592
+}

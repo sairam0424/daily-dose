@@ -1,0 +1,19 @@
+{
+  "title": "OSS Potluck Party Winner Is... 🏆🐈",
+  "source": "devto",
+  "url": "https://dev.to/necoz/oss-potluck-party-winner-is-2i91",
+  "date": "2026-12-14",
+  "tags": [
+    "necoz",
+    "opensource",
+    "community",
+    "webdev"
+  ],
+  "interest_score": 2,
+  "why_read": "This is a community contest announcement post; the OSSvitals tool itself is mildly interesting but the article adds no technical depth.",
+  "analysis": "The post announces a winner of a Dev.to open-source showcase event, centered on OSSvitals, a dashboard for monitoring GitHub organization repository health. OSSvitals itself is a reasonable utility — it tracks contribution activity, maintenance signals, and scoring methodology publicly. But the article is purely celebratory and contains no technical explanation of how OSSvitals works, what data it uses, or how the health scores are calculated. Engineers curious about the tool would need to visit the linked repository directly.",
+  "authors": [],
+  "reactions": 86,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb56wpxvi8bmfk8gvic7q.gif"
+}

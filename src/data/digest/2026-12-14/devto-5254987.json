@@ -1,0 +1,19 @@
+{
+  "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
+  "source": "devto",
+  "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
+  "date": "2026-12-14",
+  "tags": [
+    "blender",
+    "ai",
+    "devops",
+    "showdev"
+  ],
+  "interest_score": 3,
+  "why_read": "The behind-the-scenes story of building a Blender-rendered Product Hunt demo is mildly entertaining but light on transferable technical insight.",
+  "analysis": "The post describes how the team behind LiveReview created a fully 3D-rendered launch video using Blender, despite having no prior Blender experience, to demonstrate an AI code review tool. The engineering product itself — blast-radius aware code review for critical systems — sounds interesting but is not explained technically in this article. The article focuses on the video production process rather than how LiveReview works. There is some light practical value in the story of learning Blender under time pressure, but it is thin for a technical audience.",
+  "authors": [],
+  "reactions": 44,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Flovestaco%2Fblog-images%2Fmain%2Fph_demo_video%2Fcover-devto-1000x420.jpg"
+}

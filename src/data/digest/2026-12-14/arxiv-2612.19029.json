@@ -1,0 +1,21 @@
+{
+  "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.19029",
+  "date": "2026-12-14",
+  "tags": [
+    "cs.LG"
+  ],
+  "interest_score": 7,
+  "why_read": "Grounding a neural operator in paradifferential calculus to handle cross-scale nonlinear interactions is a principled theoretical advance backed by consistent benchmark improvements.",
+  "analysis": "Neural operators learn to map between function spaces and are used to simulate physical systems described by PDEs. Standard Fourier-based operators struggle with strong nonlinearities because nonlinear terms mix different frequency scales in ways the architecture does not explicitly model. ParaNO borrows Bony's paraproduct decomposition from classical PDE analysis to split the nonlinear interaction into structured frequency-band terms that the network can learn more efficiently. The 23% improvement on Navier-Stokes and 1.6–3.7× error reduction across the new NL6 benchmark suggest the theoretical motivation translates to real accuracy gains.",
+  "authors": [
+    "Daniel Sanchez",
+    "Tolga Birdal",
+    "Stefanos Zafeiriou",
+    "Simone Foti",
+    "Massimiliano Esposito"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

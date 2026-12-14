@@ -1,0 +1,16 @@
+{
+  "title": "51bodila/quant-trading-math",
+  "source": "github",
+  "url": "https://github.com/51bodila/quant-trading-math",
+  "date": "2026-12-14",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 4,
+  "why_read": "A structured library of 50 quantitative finance formulas with 148 tested Python implementations is a reasonable reference, though it covers well-trodden ground.",
+  "analysis": "The repository organizes quantitative trading mathematics across ten levels of complexity, from basic statistics up to more advanced signal and risk models. Each formula comes with a tested Python function, which makes it more useful than a textbook for practitioners who want runnable code. The interview question inclusion suggests it also targets job candidates rather than only working quants. The content is widely available elsewhere, but having it in one structured, tested codebase has real convenience value.",
+  "authors": [],
+  "stars": 3843,
+  "image_url": "https://opengraph.githubassets.com/e85e946ba03ff44933dd969bca9227ebceaf2655744b499e9049b2788767a7ba/51bodila/quant-trading-math",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

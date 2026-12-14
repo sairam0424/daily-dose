@@ -1,0 +1,17 @@
+{
+  "title": "First steps on a new server",
+  "source": "hn",
+  "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+  "date": "2026-12-14",
+  "tags": [],
+  "interest_score": 5,
+  "why_read": "A well-written server hardening checklist can be useful reference material, though the content is familiar to any experienced sysadmin.",
+  "analysis": "This is a practical guide covering the initial setup steps for a new Linux server: user creation, SSH key configuration, firewall rules, automatic security updates, and similar basics. The high engagement suggests the community found it a good reference, but the actual technical depth is introductory. It is the kind of post that is genuinely useful for less experienced engineers but offers little new to anyone who has provisioned servers before. Worth skimming for checklist completeness rather than deep learning.",
+  "authors": [
+    "dalvrosa"
+  ],
+  "hn_id": 50876802,
+  "points": 522,
+  "image_url": "https://david.alvarezrosa.com/images/home-illustration.png",
+  "favicon_url": "https://www.google.com/s2/favicons?domain=david.alvarezrosa.com&sz=32"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "tiann/iDroid",
+  "source": "github",
+  "url": "https://github.com/tiann/iDroid",
+  "date": "2026-12-14",
+  "tags": [
+    "C++"
+  ],
+  "interest_score": 6,
+  "why_read": "Running iOS apps natively on non-Apple hardware is a hard systems problem, and a 12k-star C++ project approaching it is worth watching even with limited public description.",
+  "analysis": "iDroid appears to be a project enabling iOS or iOS-like app execution outside Apple's hardware, which involves deep compatibility work at the kernel, runtime, and frameworks levels. The C++ implementation and very high star count suggest it is a serious technical effort rather than a toy. The description is too sparse to evaluate architecture or completeness, so the actual approach is unclear without reading the repository. The technical challenge alone — bridging Apple's closed OS and app model — makes this worth a look for systems programmers interested in OS compatibility layers.",
+  "authors": [],
+  "stars": 12185,
+  "image_url": "https://opengraph.githubassets.com/45d6767085b059789e4e00734aa5b4a6421743ac0a10971c39f59c1fdab115b2/tiann/iDroid",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

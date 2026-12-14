@@ -1,0 +1,23 @@
+{
+  "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.19034",
+  "date": "2026-12-14",
+  "tags": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+  ],
+  "interest_score": 6,
+  "why_read": "PLAMI's combination of a frozen VLA policy with an agentic monitor-and-intervene loop is a practical architectural idea that improves long-horizon robot task success while cutting inference cost.",
+  "analysis": "Most robot learning systems either use fast but rigid learned policies or slow but flexible language-model agents. PLAMI keeps a frozen vision-language-action policy for routine execution and only calls the heavier agent when the policy appears to have failed. On the RoboCasa365 benchmark, this hybrid approach raises task success by 16.7 percentage points while reducing inference compute by 3.6 times compared to a pure agent approach. The key engineering contribution is the structured execution report that lets the agent diagnose failures without needing access to privileged simulator state.",
+  "authors": [
+    "Sara Pieri",
+    "Paul Pacaud",
+    "Josef Sivic",
+    "Shizhe Chen",
+    "Cordelia Schmid"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

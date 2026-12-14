@@ -1,0 +1,16 @@
+{
+  "title": "RitOnchain/awesome-claude-trading",
+  "source": "github",
+  "url": "https://github.com/RitOnchain/awesome-claude-trading",
+  "date": "2026-12-14",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 2,
+  "why_read": "An 'awesome list' of trading resources built around a specific LLM brand is thin on original technical content.",
+  "analysis": "This is a curated link collection focused on using Claude for quantitative trading strategies. Awesome lists can be useful as curated starting points, but framing one around a specific commercial LLM product rather than a technical domain limits its durability and independence. The high star count relative to what is essentially a bookmark file raises questions about organic interest. There is no original code, benchmark, or methodology to evaluate.",
+  "authors": [],
+  "stars": 4541,
+  "image_url": "https://opengraph.githubassets.com/c24d23e44b2ddcd1b6f9950dd3b4e161b975d9ef4504ad7269092d09b59a5149/RitOnchain/awesome-claude-trading",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

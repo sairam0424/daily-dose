@@ -1,0 +1,20 @@
+{
+  "title": "Keeping health check noise out of a Caddy access log",
+  "source": "devto",
+  "url": "https://dev.to/alexgeorgiev17/keeping-health-check-noise-out-of-a-caddy-access-log-3hp0",
+  "date": "2026-12-14",
+  "tags": [
+    "caddy",
+    "devops",
+    "networking",
+    "docker"
+  ],
+  "interest_score": 4,
+  "why_read": "A short, empirically verified writeup on Caddy 2.11.8's new log_level directive is useful reference material for anyone managing Caddy in production.",
+  "analysis": "The article documents a specific new feature in Caddy 2.11.8 that lets you assign a different log level to matched requests, specifically to demote health check noise to DEBUG. The author verifies the feature by running both 2.11.7 and 2.11.8 Docker images side by side and confirming the directive is genuinely new. They also run 30 concurrent requests to check that suppressing health check logs does not interfere with normal request logging. The scope is narrow but the testing is methodical, which makes it reliable as a quick reference.",
+  "authors": [],
+  "reactions": 9,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5moh8pemnwolrvgc1gni.png",
+  "favicon_url": "https://media2.dev.to/dynamic/image/width=32,height=,fit=scale-down,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F8j7kvp660rqzt99zui8e.png"
+}

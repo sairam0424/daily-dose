@@ -1,0 +1,22 @@
+{
+  "title": "EigenMark : Robust and Undetectable Image Watermarking",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.19030",
+  "date": "2026-12-14",
+  "tags": [
+    "cs.CR",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "interest_score": 7,
+  "why_read": "EigenMark's approach of identifying a stable latent subspace for watermark embedding is a principled solution to a real practical problem, and the detection improvement from 67% to 96% is substantial.",
+  "analysis": "Image watermarking for diffusion models fails under common edits like cropping because the edits scramble the latent representation used to detect the watermark. EigenMark analyzes how different edits perturb different directions in latent space during diffusion inversion, then embeds the watermark only in directions that edits leave relatively stable. The theory, grounded in high-dimensional covariance estimation and the Fourier basis, shows that restricting to low-variance latent directions yields asymptotically perfect detection while the full-dimensional approach has no asymptotic power. The empirical results on MS-COCO and Stable Diffusion prompts confirm the theory, lifting mean detection accuracy from around 67% to around 96% across 16 edit types.",
+  "authors": [
+    "Syamantak Kumar",
+    "Brian Jiang",
+    "Noah Golowich",
+    "Purnamrita Sarkar"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.19037",
+  "date": "2026-12-14",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "interest_score": 6,
+  "why_read": "A rigorously constructed benchmark for end-to-end PCB schematic reconstruction exposes a concrete, measurable gap in current vision-language models on real engineering tasks.",
+  "analysis": "SCHetch tests whether VLMs can look at a photo of a circuit schematic and produce working KiCad design files. The task requires recognizing circuit symbols, understanding electrical connectivity, and generating structured code, all in one pipeline. Even the best model tested, GPT-6-Astra, achieves only 51.9% netlist Jaccard similarity, meaning roughly half of the electrical connections are wrong. This is a useful benchmark for anyone building AI-assisted hardware design tools, and the structured decomposition of failure modes (symbol recognition, rule compliance, layout, connectivity) makes it actionable.",
+  "authors": [
+    "Qinpei Luo",
+    "Ruichun Ma",
+    "Xinyu Zhang",
+    "Lili Qiu"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

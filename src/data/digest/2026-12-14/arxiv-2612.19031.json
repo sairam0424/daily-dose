@@ -1,0 +1,20 @@
+{
+  "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.19031",
+  "date": "2026-12-14",
+  "tags": [
+    "cs.MA",
+    "cs.AI"
+  ],
+  "interest_score": 5,
+  "why_read": "The self-sanction critic is a clever mechanism for getting reinforcement-learning agents to follow rules even after external penalties are removed, though the setting remains fairly narrow.",
+  "analysis": "The paper asks whether agents trained under punishment will keep obeying a social norm once punishment stops. It shows that no standard sanctioning regime (central, peer-based, or hybrid) achieves this on its own. The proposed fix is a learned internal critic that predicts the external penalty and applies it as a self-imposed cost during the enforcement-free phase. The result holds for individual, peer, and hybrid sanctions but not for group sanctions, which is a meaningful nuance about when self-regulation transfers.",
+  "authors": [
+    "Yining Yuan",
+    "Weiru Liu",
+    "Nirav Ajmeri"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

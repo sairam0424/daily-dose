@@ -1,0 +1,16 @@
+{
+  "title": "anshpay/simbox",
+  "source": "github",
+  "url": "https://github.com/anshpay/simbox",
+  "date": "2026-12-14",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 5,
+  "why_read": "Zero-VM iOS and iPadOS simulator support on Linux with a 316ms macOS KVM wake time is a bold claim that, if real, addresses a genuine developer pain point.",
+  "analysis": "Simbox claims to run Apple's simulator stack on Linux without a full virtual machine, enabling SwiftUI and XCTest development without owning a Mac. It also offers fast KVM-accelerated macOS if needed. The technical challenge is substantial: Apple's simulators depend on private frameworks and are tightly coupled to macOS. With only a brief description available, it is hard to verify how complete the iOS support actually is or what limitations exist. The promise is compelling for cross-platform CI pipelines, but skepticism is warranted until the implementation can be examined.",
+  "authors": [],
+  "stars": 3236,
+  "image_url": "https://opengraph.githubassets.com/473fb5a5d4d5b2f2d9b2a3edc45592bec4e283a3b0404756b24ee5031502e7f7/anshpay/simbox",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

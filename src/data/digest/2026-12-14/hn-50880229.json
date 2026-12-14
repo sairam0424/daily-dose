@@ -1,0 +1,16 @@
+{
+  "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+  "source": "hn",
+  "url": "https://gravitylinux.org/blog/m4-release/",
+  "date": "2026-12-14",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "Tracking Linux GPU driver and kernel progress on Apple Silicon is directly relevant to developers who want a fully open software stack on modern ARM hardware.",
+  "analysis": "This covers the Asahi Linux project bringing full Linux support to Apple M4 chips, including a Vulkan 1.4 conformant GPU driver. Vulkan 1.4 conformance on Apple Silicon is a meaningful milestone because it means the open-source driver meets the full spec rather than a subset. The item also mentions an impending M5 launch and a new distribution called Gravity Linux, so it bundles several related but distinct updates. Engineers running Linux on Apple hardware or working on GPU driver development will find this relevant.",
+  "authors": [
+    "ADevWithAnIdea"
+  ],
+  "hn_id": 50880229,
+  "points": 529,
+  "favicon_url": "https://www.google.com/s2/favicons?domain=gravitylinux.org&sz=32"
+}
