@@ -1,0 +1,19 @@
+{
+  "title": "I Got Tired of Mac Wallpapers, So I Turned My Desktop Into a Live Terminal",
+  "source": "devto",
+  "url": "https://dev.to/z1pi/i-got-tired-of-mac-wallpapers-so-i-turned-my-desktop-into-a-live-terminal-49do",
+  "date": "2026-12-15",
+  "tags": [
+    "showdev",
+    "macos",
+    "devtools",
+    "swift"
+  ],
+  "interest_score": 4,
+  "why_read": "A fun personal project turning a macOS desktop into a live system-monitoring display, more of a creative hack than deep technical innovation.",
+  "analysis": "The author built a tool called TerminalWall that renders live system stats like CPU, memory, and Docker container status directly as a desktop background instead of a static image. Technically this likely involves rendering terminal-style UI (perhaps via a tool like btop) continuously to the desktop layer on macOS, a modest but neat systems trick. It's a lightweight personal productivity and customization project rather than something with broad engineering significance, but could appeal to readers who enjoy desktop tinkering.",
+  "authors": [],
+  "reactions": 6,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4zdjg8n9nqltdeiash7f.png"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "walidboulanouar/freefall",
+  "source": "github",
+  "url": "https://github.com/walidboulanouar/freefall",
+  "date": "2026-12-15",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 5,
+  "why_read": "An open-source clone of a voice-and-screen AI agent for macOS, interesting mainly as a fast-follow reimplementation rather than a novel technical approach.",
+  "analysis": "This project positions itself as an open-source alternative to a commercial product (OpenAI's purported 'Skydive'), offering a voice-plus-screen interaction agent for macOS that can work with multiple underlying models. Its value is mostly in being open and model-agnostic rather than introducing new techniques, since voice assistants with screen context are an increasingly common pattern. It's a reasonable example of the open-source ecosystem rapidly replicating proprietary AI agent features, worth a look for engineers building similar assistants.",
+  "authors": [],
+  "stars": 3252,
+  "image_url": "https://opengraph.githubassets.com/a8f06bf6a908cf3ad612e89790686a0fd27304415884877de1a21bd8df5de6b6/walidboulanouar/freefall",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

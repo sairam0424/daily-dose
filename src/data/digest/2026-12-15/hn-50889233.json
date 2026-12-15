@@ -1,0 +1,16 @@
+{
+  "title": "HashiCorp HCP Terraform is still down after the weekend",
+  "source": "hn",
+  "url": "https://status.hashicorp.com",
+  "date": "2026-12-15",
+  "tags": [],
+  "interest_score": 5,
+  "why_read": "An operational outage story about HashiCorp's Terraform Cloud service, useful for engineers relying on it for infrastructure-as-code pipelines.",
+  "analysis": "This covers an extended outage of HashiCorp's HCP Terraform (formerly Terraform Cloud), a hosted service many teams depend on for infrastructure automation. Prolonged downtime in such a critical piece of CI/CD tooling is operationally significant and often sparks discussion of self-hosting versus SaaS dependency risk. The story is more about incident response and reliability than any new technical innovation, but it's practically relevant to many engineering teams.",
+  "authors": [
+    "Atreiden"
+  ],
+  "hn_id": 50889233,
+  "points": 683,
+  "image_url": "https://status.hashicorp.com/og-image.png"
+}

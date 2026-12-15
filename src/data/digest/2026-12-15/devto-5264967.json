@@ -1,0 +1,17 @@
+{
+  "title": "Top 7 Featured DEV Posts of the Week",
+  "source": "devto",
+  "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91",
+  "date": "2026-12-15",
+  "tags": [
+    "top7",
+    "discuss"
+  ],
+  "interest_score": 3,
+  "why_read": "A curated roundup of other Dev.to posts, useful mainly as a pointer to potentially interesting articles rather than content in itself.",
+  "analysis": "This is an editorial digest summarizing seven selected community posts covering topics like a Rust GUI framework benchmark, a sports prediction model that underperformed, and critique of TypeScript's type-safety guarantees. The value lies entirely in whether the linked articles are good, since this piece itself is just short teaser summaries. It may be a useful discovery mechanism but offers no standalone technical depth.",
+  "authors": [],
+  "reactions": 48,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw37imp3hsp5cxou17rum.jpg"
+}

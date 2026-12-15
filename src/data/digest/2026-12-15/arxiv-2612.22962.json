@@ -1,0 +1,23 @@
+{
+  "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.22962",
+  "date": "2026-12-15",
+  "tags": [
+    "cs.RO",
+    "cs.LG",
+    "eess.SY"
+  ],
+  "interest_score": 6,
+  "why_read": "A solid robotics paper on combining motion tracking and safety guarantees for humanoid robots using constrained reinforcement learning, relevant to anyone working on physical robot control.",
+  "analysis": "This paper tackles a real problem in humanoid robotics: how to let a robot imitate varied human motions while provably staying within safe operating bounds. It frames the task as a bilevel optimization, learning a policy that trades off tracking accuracy against a safety budget, then tuning that budget separately. The approach using a differentiable world model and forward-invariant safety sets is a reasonably sophisticated control-theory contribution tested on a physical robot, not just simulation. It's a fairly specialized topic but technically substantive for the robotics and control community.",
+  "authors": [
+    "Sangli Teng",
+    "Huixuan Cheng",
+    "Andy Yat Ho Liu",
+    "Qiayuan Liao",
+    "Koushil Sreenath"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

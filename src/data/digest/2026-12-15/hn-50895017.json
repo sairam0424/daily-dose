@@ -1,0 +1,16 @@
+{
+  "title": "Skydive",
+  "source": "hn",
+  "url": "https://openai.com/index/meet-skydive/",
+  "date": "2026-12-15",
+  "tags": [],
+  "interest_score": 4,
+  "why_read": "Likely a product launch (possibly OpenAI's 'Skydive') generating huge discussion, but the title alone gives no technical substance to judge.",
+  "analysis": "The title 'Skydive' with no further description gives almost no information about what this item actually covers technically. Given a related GitHub item references 'OpenAI Skydive' as a voice and screen macOS agent, this is likely about a new AI agent product launch. The extremely high comment count suggests strong community interest, possibly mixed with controversy, but without more text it's hard to assess genuine technical depth.",
+  "authors": [
+    "amima"
+  ],
+  "hn_id": 50895017,
+  "points": 1558,
+  "favicon_url": "https://openai.com/favicon.ico?favicon.1ui9v3a-0dgo4.ico"
+}

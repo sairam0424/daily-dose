@@ -1,0 +1,19 @@
+{
+  "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
+  "source": "devto",
+  "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
+  "date": "2026-12-15",
+  "tags": [
+    "aws",
+    "security",
+    "ai",
+    "devops"
+  ],
+  "interest_score": 7,
+  "why_read": "A concrete, hands-on account of testing and then fixing prompt-injection vulnerabilities in a real AWS-based AI incident-response agent.",
+  "analysis": "The author built a read-only AI agent that diagnoses AWS incidents by reading logs, alarms, and configuration, then ran 40 live prompt injection attacks against it, finding that 12 successfully steered its root-cause conclusions. This is a good concrete illustration that read-only permissions don't protect against manipulation via the content an LLM agent reads, like a misleading log line. The author describes measurable before-and-after results, reducing successful attacks from 12 out of 40 to zero, which gives real evidence rather than just a claim. This kind of applied AI-security case study, with IAM boundaries and specific mitigation results, is genuinely useful for anyone deploying LLM agents against production infrastructure.",
+  "authors": [],
+  "reactions": 14,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2Fhardening-wa-review%2Fdocs%2Ftrust-boundary.png"
+}

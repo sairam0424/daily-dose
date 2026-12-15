@@ -1,0 +1,21 @@
+{
+  "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.22960",
+  "date": "2026-12-15",
+  "tags": [
+    "cs.LG",
+    "eess.SY",
+    "math.OC"
+  ],
+  "interest_score": 4,
+  "why_read": "A niche structural engineering estimation paper comparing two nonlinear filtering techniques for identifying stiffness and damping parameters from vibration data.",
+  "analysis": "This work compares Jacobian-based and unscented variants of a recursive estimator used to infer structural properties like stiffness and damping from measured vibrations when the external forcing is unknown. It's tested on simulated shear-building benchmarks, including nonlinear hysteresis models common in earthquake engineering. The contribution is incremental, showing modest accuracy improvements in some scenarios and not others, rather than a new breakthrough. Relevant mainly to structural health monitoring and signal processing specialists rather than general software engineers.",
+  "authors": [
+    "Ibrahim Engin Taze",
+    "Martin Masanes Didyk",
+    "Yashar Eftekhar Azam"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

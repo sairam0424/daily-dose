@@ -1,0 +1,16 @@
+{
+  "title": "51bodila/all-uncensored-ai",
+  "source": "github",
+  "url": "https://github.com/51bodila/all-uncensored-ai",
+  "date": "2026-12-15",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 3,
+  "why_read": "A one-click installer for running 'uncensored' local LLMs is more a convenience wrapper around Ollama than a novel technical contribution.",
+  "analysis": "This project automates detecting a user's hardware and installing an appropriately sized open-weight language model into Ollama, marketed specifically around being 'uncensored.' Technically it's mostly glue code around existing tools rather than new model or infrastructure work, though the hardware-aware model selection logic has some practical value. The framing around uncensored content is a marketing choice that doesn't itself constitute harmful tooling, but it adds little engineering novelty for an experienced reader. It is included but rated low since it is primarily a convenience script, not frontier research or system design.",
+  "authors": [],
+  "stars": 6911,
+  "image_url": "https://opengraph.githubassets.com/d104cb07a9cfcfe47c3a8a2c6b4823881119be42205bab39b5c0c40ed2cc4434/51bodila/all-uncensored-ai",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

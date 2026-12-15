@@ -1,0 +1,20 @@
+{
+  "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.22953",
+  "date": "2026-12-15",
+  "tags": [
+    "cs.LG"
+  ],
+  "interest_score": 6,
+  "why_read": "An interesting and novel idea applying watermarking concepts to reinforcement learning agents to trace which simulated 'world model' trained them.",
+  "analysis": "This paper proposes a watermarking technique for world models, the learned simulators increasingly used to train AI agents instead of expensive real-world interaction. The method secretly biases training so that any agent trained in a watermarked world model develops a detectable, statistically unlikely preference for certain actions near certain hidden states. This lets an owner later verify, just by observing an agent's behavior, whether it was trained in their proprietary simulator. It's a creative extension of ideas from neural network watermarking into the newer domain of world-model-based agent training, with potential IP-protection implications.",
+  "authors": [
+    "Bihe Zhao",
+    "Xun Wang",
+    "Franziska Boenisch",
+    "Adam Dziedzic"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

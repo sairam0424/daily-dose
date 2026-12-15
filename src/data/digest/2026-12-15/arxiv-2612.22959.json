@@ -1,0 +1,24 @@
+{
+  "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.22959",
+  "date": "2026-12-15",
+  "tags": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "interest_score": 7,
+  "why_read": "A practical robotics systems paper showing how to cut costly LLM calls dramatically while improving task success by breaking robot tasks into checkable atomic actions.",
+  "analysis": "The paper addresses a real efficiency problem in so-called agentic robots, where calling a large language model at every control step is slow and expensive. The authors split tasks into small 'atomic' actions and route each to either a hand-written controller or a vision-language-action model based on which handles that type of motion better, only invoking the LLM for planning and failure recovery. Reported results show large gains in success rate alongside a roughly sevenfold reduction in LLM calls and about 80 times fewer tokens, which is a meaningful systems-efficiency result. This is a nice example of hybridizing classical robotics control with LLM-based planning rather than relying purely on end-to-end learning.",
+  "authors": [
+    "Wenrui Bao",
+    "Anh Dao",
+    "Chetan Choudhary",
+    "Huanrui Yang",
+    "Di Wu",
+    "Yuzhang Shang"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

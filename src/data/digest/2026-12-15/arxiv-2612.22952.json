@@ -1,0 +1,19 @@
+{
+  "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.22952",
+  "date": "2026-12-15",
+  "tags": [
+    "cs.CL",
+    "cs.AI"
+  ],
+  "interest_score": 6,
+  "why_read": "A careful study of how language models silently fill in unstated physics assumptions rather than flagging missing information, which matters for how we evaluate model reasoning honesty.",
+  "analysis": "The researchers test whether language models notice when a physics problem is missing a standard assumption, like a frictionless surface, versus when it contains an outright contradiction. They find models catch contradictions reliably but rarely flag silently missing premises, instead just assuming the typical convention and getting the 'right' answer anyway. This matters because standard benchmarks that only grade final answers can't distinguish a model that understood the physics from one that just guessed the common textbook setup. The finding about explicit comparison prompts restoring gap-flagging, without adding false alarms, is a useful practical takeaway for benchmark design.",
+  "authors": [
+    "Arkan Kautsar",
+    "Shibo Jin"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

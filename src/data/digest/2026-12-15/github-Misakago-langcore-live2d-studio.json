@@ -1,0 +1,16 @@
+{
+  "title": "Misakago/langcore-live2d-studio",
+  "source": "github",
+  "url": "https://github.com/Misakago/langcore-live2d-studio",
+  "date": "2026-12-15",
+  "tags": [
+    "TypeScript"
+  ],
+  "interest_score": 4,
+  "why_read": "An open-source WebGL2-based Live2D animation and facial capture tool, niche but technically concrete work in real-time graphics and motion capture integration.",
+  "analysis": "This project provides a browser-based workspace for animating Live2D models, including local facial motion capture, likely aimed at VTuber-style content creators. Implementing real-time WebGL2 rendering alongside webcam-based face tracking is a legitimate and moderately complex engineering task combining graphics and computer vision. It's a fairly narrow niche of interest primarily to content creators and graphics hobbyists rather than general backend or systems engineers.",
+  "authors": [],
+  "stars": 3410,
+  "image_url": "https://opengraph.githubassets.com/9d8e6658035ad086ab18d3a2e39a07184b8b4762451b2946f2bb7d7c34376ad3/Misakago/langcore-live2d-studio",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

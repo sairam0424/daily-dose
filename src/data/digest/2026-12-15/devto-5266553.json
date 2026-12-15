@@ -1,0 +1,19 @@
+{
+  "title": "A Strands Agents Hello World on Gemma 4, From a 4 GB Laptop GPU",
+  "source": "devto",
+  "url": "https://dev.to/gde/a-strands-agents-hello-world-on-gemma-4-from-a-4-gb-laptop-gpu-47a0",
+  "date": "2026-12-15",
+  "tags": [
+    "gemma",
+    "strands",
+    "llamacpp",
+    "llm"
+  ],
+  "interest_score": 6,
+  "why_read": "A concrete, well-measured walkthrough of running a small local LLM agent with tool use on a modest 4GB laptop GPU, with real accuracy numbers across 200 trial runs.",
+  "analysis": "This article documents running a 'hello world' agent built with the Strands Agents framework against Google's small Gemma 4 models served locally via llama.cpp, entirely without cloud dependency. It reports specific, reproducible accuracy numbers, 199 out of 200 correct for the smaller E2B model and 185 out of 200 for the larger E4B, at sub-second median latency. The setup demonstrates that lightweight local tool-using agents can run reliably on consumer hardware with only a 4GB GPU, which is practically useful for engineers evaluating local-first AI deployments. The inclusion of a defined evaluation methodology, scored by code rather than vibes, makes this more credible than typical anecdotal local-LLM posts.",
+  "authors": [],
+  "reactions": 16,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fstrands-hello-world-gemma4-local%2Fmain%2Fdocs%2Fdevto-cover.914948c1.jpg"
+}
