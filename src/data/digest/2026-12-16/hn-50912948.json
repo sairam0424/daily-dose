@@ -1,0 +1,17 @@
+{
+  "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+  "source": "hn",
+  "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+  "date": "2026-12-16",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "A concrete case of a hardware vendor allegedly gaming an independent review lab's benchmarks is a solid consumer-tech integrity story.",
+  "analysis": "Rtings, a well-regarded independent review site, reportedly found TV firmware that specifically detects and behaves differently under their test conditions, suggesting deliberate benchmark cheating. This is technically interesting because it involves reverse-engineering firmware strings and test-detection logic, similar to historical emissions-cheating scandals in other industries. It raises questions about how review methodologies can be gamed and what countermeasures labs might adopt. The story is grounded in a specific discovered artifact rather than speculation, giving it some technical substance.",
+  "authors": [
+    "zdw"
+  ],
+  "hn_id": 50912948,
+  "points": 639,
+  "image_url": "https://i.ytimg.com/vi/1Lka-hNXP74/maxresdefault.jpg",
+  "favicon_url": "https://www.youtube.com/s/desktop/70df5e9a/img/favicon.ico"
+}

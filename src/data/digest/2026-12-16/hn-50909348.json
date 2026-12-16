@@ -1,0 +1,17 @@
+{
+  "title": "OpenPilot 1.0",
+  "source": "hn",
+  "url": "https://blog.comma.ai/openpilot1.0/",
+  "date": "2026-12-16",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "OpenPilot reaching a 1.0 milestone is a notable update for an open-source driver-assistance project with a long engineering track record.",
+  "analysis": "OpenPilot is an open-source advanced driver-assistance system that runs on commodity hardware retrofitted into existing cars to add features like adaptive cruise control and lane keeping. A 1.0 release signals the project considers its core stack mature after years of iteration on perception, control, and safety validation. This matters technically because it's one of the few large-scale open-source efforts tackling real-world autonomous driving problems outside major auto manufacturers. The discussion likely covers what changed, remaining limitations, and real-world reliability.",
+  "authors": [
+    "aghuang"
+  ],
+  "hn_id": 50909348,
+  "points": 849,
+  "image_url": "https://blog.comma.ai/img/3e0ba8938c14de00/launch/cover.jpg",
+  "favicon_url": "https://www.google.com/s2/favicons?domain=blog.comma.ai&sz=32"
+}

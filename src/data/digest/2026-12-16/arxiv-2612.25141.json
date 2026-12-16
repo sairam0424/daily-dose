@@ -1,0 +1,21 @@
+{
+  "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.25141",
+  "date": "2026-12-16",
+  "tags": [
+    "cs.CV",
+    "cs.CL"
+  ],
+  "interest_score": 5,
+  "why_read": "An incremental safety-alignment technique for multimodal generation models, useful for practitioners building content moderation into image-generating AI but not broadly novel.",
+  "analysis": "This paper targets unified multimodal models that both understand and generate images, trying to make them safer without hurting output quality on normal requests. Their method has the model itself rewrite risky prompts into safer versions before generating images, trained with reinforcement learning rewards that balance safety against helpfulness and faithfulness. The interesting technical finding is that naive safety training on both tasks together doesn't transfer well between understanding and generation, motivating this split approach. It's a reasonable engineering contribution to AI safety tooling, though incremental relative to the broader alignment literature.",
+  "authors": [
+    "Viet Nguyen",
+    "Chi Tran",
+    "Anh Nguyen",
+    "Vishal M. Patel"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

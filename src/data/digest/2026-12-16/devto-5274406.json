@@ -1,0 +1,14 @@
+{
+  "title": "I ask this question 1 year ago and still no one is able to answer it: \"We Automated Writing Code. But WHO Is Going to Understand the System?\"",
+  "source": "devto",
+  "url": "https://dev.to/marcosomma/i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answer-it-we-automated-writing-code-4cgb",
+  "date": "2026-12-16",
+  "tags": [],
+  "interest_score": 4,
+  "why_read": "An opinion piece questioning who will understand AI-generated codebases raises a legitimate concern but offers commentary rather than new technical analysis or data.",
+  "analysis": "The author reflects on the trend of AI-assisted coding increasing code output while potentially reducing deep understanding of the resulting systems, admitting to writing only about 10% of their own delivered code recently. This is a thoughtful but informal opinion essay rather than a technical deep-dive, with no benchmarks, case studies, or concrete mitigation strategies shown in the excerpt. The concern itself, about maintainability and comprehension debt from AI-generated code, is a real and widely discussed issue in engineering circles. Readers looking for actionable guidance rather than reflection may find it light on substance.",
+  "authors": [],
+  "reactions": 16,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh68grwti9eksk28ibiez.png"
+}

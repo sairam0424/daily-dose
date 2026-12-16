@@ -1,0 +1,22 @@
+{
+  "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.25139",
+  "date": "2026-12-16",
+  "tags": [
+    "cs.CV",
+    "cs.LG"
+  ],
+  "interest_score": 6,
+  "why_read": "A method for making a single pretrained diffusion transformer flexibly prunable to any compute budget without retraining weights is a practical efficiency contribution for generative model deployment.",
+  "analysis": "Diffusion Transformers are expensive because they run a large network many times during image generation, and this paper proposes freezing the original weights while ranking network components by their effect on the final output. Removing low-ranked components lets the same frozen model serve many different speed-versus-quality tradeoffs, even varying per sampling step, with only a tiny trained adapter (0.9% of parameters) to recover lost quality. On a standard ImageNet benchmark, cutting 40% of compute still gives near-full quality, beating prior methods that need separate weight corrections for each target speed. This is a solid, measurable efficiency improvement relevant to anyone deploying diffusion models at scale.",
+  "authors": [
+    "Walter Simoncini",
+    "Dheeraj Varghese",
+    "Pedro M. P. Curvo",
+    "Gertjan J. Burghouts",
+    "Cees G. M. Snoek"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

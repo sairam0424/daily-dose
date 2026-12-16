@@ -1,0 +1,17 @@
+{
+  "title": "Researcher releases iOS zero-day after no response from Apple",
+  "source": "hn",
+  "url": "https://github.com/lostfnm/hotd0g",
+  "date": "2026-12-16",
+  "tags": [],
+  "interest_score": 8,
+  "why_read": "A real iOS zero-day disclosed after vendor silence is a significant security story with concrete technical and policy implications.",
+  "analysis": "This describes a security researcher publicly releasing details of an unpatched iOS vulnerability after Apple allegedly failed to respond within a reasonable disclosure window. Such stories matter because they reveal both the technical nature of the flaw and the ongoing tension between researchers and vendors over responsible disclosure timelines. The high engagement suggests broad community interest in both the exploit mechanics and the ethics of going public without a patch. Readers can learn about the specific vulnerability class and judge whether the disclosure decision was justified.",
+  "authors": [
+    "edent"
+  ],
+  "hn_id": 50906571,
+  "points": 2159,
+  "image_url": "https://opengraph.githubassets.com/99a856a216e460d012b2f1b0911165cb17aa8989c7127db40a7db927152e6e03/lostfnm/hotd0g",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

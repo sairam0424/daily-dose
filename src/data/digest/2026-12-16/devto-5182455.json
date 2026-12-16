@@ -1,0 +1,19 @@
+{
+  "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
+  "source": "devto",
+  "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
+  "date": "2026-12-16",
+  "tags": [
+    "aws",
+    "security",
+    "ai",
+    "devops"
+  ],
+  "interest_score": 7,
+  "why_read": "A hands-on red-team exercise against a real AI-powered AWS incident-response agent, with concrete before/after attack success numbers, offers genuinely useful security insight.",
+  "analysis": "The author built a read-only AI agent that diagnoses AWS incidents by reading logs and alarms, then specifically tested it against 40 prompt injection attacks disguised as things like fake log entries, finding 12 succeeded in steering its conclusions. They then applied a fix, reportedly dropping the success rate to zero without adding latency, which is a concrete and verifiable before/after security result rather than vague advice. This matters because it demonstrates a very real and underappreciated risk: even 'read-only' AI agents can be manipulated via the content they read, not just via direct commands. It's a practical, specific case study relevant to anyone building LLM-based operations or monitoring tooling.",
+  "authors": [],
+  "reactions": 32,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fsimplynadaf%2Fincident-investigator%2Fhardening-wa-review%2Fdocs%2Ftrust-boundary.png"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Go Contributions in the LLM Era",
+  "source": "hn",
+  "url": "https://go.dev/blog/llm-era",
+  "date": "2026-12-16",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A discussion of how LLM-assisted contributions are changing a major open-source project's review and maintenance practices is useful for engineers working with AI-assisted coding.",
+  "analysis": "This piece likely examines how the Go project's maintainers are handling an influx of LLM-generated pull requests, bug reports, or code reviews, and what quality and trust issues that raises. It's technically relevant because major open-source projects are a leading indicator of how AI tooling is reshaping contribution workflows at scale. Readers can expect specifics about tooling, triage policy changes, or maintainer burnout concerns tied to AI-generated submissions. This is a concrete, grounded case study rather than generic AI hype.",
+  "authors": [
+    "technics256"
+  ],
+  "hn_id": 50905666,
+  "points": 429,
+  "image_url": "https://go.dev/doc/gopher/runningsquare.jpg",
+  "favicon_url": "https://go.dev/images/favicon-gopher.png"
+}

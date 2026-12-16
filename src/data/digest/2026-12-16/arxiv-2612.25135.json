@@ -1,0 +1,30 @@
+{
+  "title": "The Case for Machine Cognition",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.25135",
+  "date": "2026-12-16",
+  "tags": [
+    "cs.AI",
+    "cs.CL"
+  ],
+  "interest_score": 6,
+  "why_read": "A position paper arguing for a new interdisciplinary field of 'machine cognition' is thought-provoking but more conceptual than technical, aimed at researchers rather than practitioners.",
+  "analysis": "The authors argue that the growing split between how machine learning, psychology, and philosophy each study AI system behavior creates confusion, and propose formally establishing 'machine cognition' as a branch of cognitive science. They suggest a framework based on Marr's levels of analysis extended with a learning level, plus concrete methodological and publishing reforms. This is a conceptual and organizational proposal rather than a new technique or empirical result, so it's most relevant to researchers thinking about how to study AI systems rigorously. Engineers looking for applicable techniques will find little actionable content here, but it's a reasonable read for those interested in the philosophy and methodology of AI evaluation.",
+  "authors": [
+    "Adrian de Wynter",
+    "Mervat Abassy",
+    "Dominika Agnieszka Długosz",
+    "Xiangjue Dong",
+    "Karolina Drożdż",
+    "Anubhav Jangra",
+    "Jiseon Kim",
+    "Wei Li",
+    "Afra Mashhadi",
+    "Trung V. Phan",
+    "Kunal Samanta",
+    "Sunayana Samavedam",
+    "Tangming Yuan"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

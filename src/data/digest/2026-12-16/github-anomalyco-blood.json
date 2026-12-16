@@ -1,0 +1,14 @@
+{
+  "title": "anomalyco/blood",
+  "source": "github",
+  "url": "https://github.com/anomalyco/blood",
+  "date": "2026-12-16",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "A new systems programming language promising memory and effect safety without unsafe code is an ambitious language-design project worth watching, though early and unproven.",
+  "analysis": "Blood aims to be a systems language with zero unsafe code blocks, a typed effects system for tracking side effects in the type system, value semantics by default, and a self-hosting compiler. These are each serious research-level language design features, and effect typing in particular is an active area in languages like Koka and Effekt, so combining them with systems-level performance goals is ambitious. The self-hosting compiler claim suggests the project has reached a nontrivial maturity milestone. Without usage benchmarks or real-world adoption evidence, it's hard to know yet how well these guarantees hold up in practice, but the design goals alone make it worth a look for language enthusiasts.",
+  "authors": [],
+  "stars": 2146,
+  "image_url": "https://opengraph.githubassets.com/3921ea622a832e7694084f2bf12402e8374cf05cb4645ecb64fbb8eabc0f0089/anomalyco/blood",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "51bodila/all-uncensored-ai",
+  "source": "github",
+  "url": "https://github.com/51bodila/all-uncensored-ai",
+  "date": "2026-12-16",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 3,
+  "why_read": "A one-command installer for running 'uncensored' local LLMs via Ollama is more of a convenience wrapper than a technical innovation, and its framing invites concern about intended use.",
+  "analysis": "This tool automatically detects a user's hardware, picks a suitable open-weight model, and installs/configures it through Ollama for offline local use, removing built-in content moderation. Technically it's a thin orchestration layer over existing tools like Ollama and open models rather than a novel method, so its contribution is mainly convenience and packaging. The 'uncensored' framing is a legitimate category for local-AI hobbyists wanting unrestricted models for legal creative or research purposes, but it also raises the risk of misuse that a careful reader should weigh. It's useful to know such tools exist but there isn't much engineering depth to dig into.",
+  "authors": [],
+  "stars": 7065,
+  "image_url": "https://opengraph.githubassets.com/b033f43a1efa4907428b9f1ae661c14be824c091871c015e9b11887b6f70b709/51bodila/all-uncensored-ai",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

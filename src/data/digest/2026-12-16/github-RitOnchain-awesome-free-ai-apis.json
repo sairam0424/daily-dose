@@ -1,0 +1,16 @@
+{
+  "title": "RitOnchain/awesome-free-ai-apis",
+  "source": "github",
+  "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+  "date": "2026-12-16",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 4,
+  "why_read": "A curated list of free AI API providers is a handy practical resource but is a link aggregation rather than original technical work.",
+  "analysis": "This is an 'awesome list' style repository cataloging dozens of AI API providers that offer free tiers, along with model counts and request limits. Such lists have real practical value for developers prototyping AI features cheaply, but they require no original engineering and can go stale quickly as providers change terms. The technical interest is low since it's curation rather than analysis, though the convenience factor explains its star count.",
+  "authors": [],
+  "stars": 3016,
+  "image_url": "https://opengraph.githubassets.com/91f40c62ad033a67a098ef3abd293ec8d64772878603133480e2df4a4cc2fd74/RitOnchain/awesome-free-ai-apis",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}
