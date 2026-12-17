@@ -115,7 +115,7 @@ jobs:
         # Pinned to a full commit SHA, not the mutable v5 tag - a tag can be
         # re-pointed to different code later; a SHA cannot. v5 currently
         # resolves to v5.2.0 (confirmed via `gh api .../git/refs/tags/v5`).
-        uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c # v7.2.1
+        uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7.3.1
         with:
           commit_message: "chore(digest): automated daily pipeline run"
           commit_user_name: "github-actions[bot]"
