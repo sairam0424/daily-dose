@@ -1,0 +1,19 @@
+{
+  "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+  "source": "devto",
+  "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+  "date": "2026-12-17",
+  "tags": [
+    "ai",
+    "mcp",
+    "agents",
+    "webdev"
+  ],
+  "interest_score": 6,
+  "why_read": "A hands-on look at MCP Apps, an extension letting AI chat interfaces embed live interactive web content, demoed with a working example server.",
+  "analysis": "MCP Apps extend the Model Context Protocol so that AI assistants can render full interactive HTML interfaces inside a conversation, not just text, with two-way communication between the embedded app and the host. The author built and shared a working demo server, a fictional hotel booking app, that others can actually connect to or run locally, which gives this more credibility than a pure opinion piece. This is a genuinely emerging and somewhat contested pattern in AI tooling, worth understanding for anyone building conversational AI products with rich interactivity. The framing as a clickbaity 'will it kill the web' question is a bit overblown, but the underlying technical content about MCP Apps is current and relevant.",
+  "authors": [],
+  "reactions": 95,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdhauxhz8j4sy9o6l66ub.png"
+}

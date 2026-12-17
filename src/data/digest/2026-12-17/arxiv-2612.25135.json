@@ -1,0 +1,30 @@
+{
+  "title": "The Case for Machine Cognition",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.25135",
+  "date": "2026-12-17",
+  "tags": [
+    "cs.AI",
+    "cs.CL"
+  ],
+  "interest_score": 7,
+  "why_read": "A thoughtful position paper arguing for a new interdisciplinary field to rigorously study whether and how learned models 'think', relevant to anyone following the AI interpretability and cognitive science debates.",
+  "analysis": "The authors argue that current AI systems show behaviors that invite comparison to cognition, like analogy and planning, alongside failure modes no biological creature would exhibit, and that research on this is scattered across machine learning, psychology, and philosophy with incompatible methods. They propose establishing 'machine cognition' as a distinct branch of cognitive science, borrowing Marr's levels of analysis extended with a new 'learning level' as a shared framework, plus methodological principles that neither assume nor rule out human-like processing. This is a conceptual and methodological proposal rather than new experimental results, aimed at making claims about AI minds more comparable and falsifiable. It's a genuinely substantive contribution to a messy debate, useful for readers who want more rigor in discussions about whether LLMs 'understand' anything.",
+  "authors": [
+    "Adrian de Wynter",
+    "Mervat Abassy",
+    "Dominika Agnieszka Długosz",
+    "Xiangjue Dong",
+    "Karolina Drożdż",
+    "Anubhav Jangra",
+    "Jiseon Kim",
+    "Wei Li",
+    "Afra Mashhadi",
+    "Trung V. Phan",
+    "Kunal Samanta",
+    "Sunayana Samavedam",
+    "Tangming Yuan"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

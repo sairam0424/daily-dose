@@ -1,0 +1,19 @@
+{
+  "title": "What Happens When 1,000 People Show Up?",
+  "source": "devto",
+  "url": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m",
+  "date": "2026-12-17",
+  "tags": [
+    "codenewbie",
+    "webperf",
+    "podcast",
+    "beginners"
+  ],
+  "interest_score": 3,
+  "why_read": "A podcast episode promo about handling sudden traffic spikes, likely containing some genuinely useful scaling anecdotes but presented as marketing rather than a technical writeup.",
+  "analysis": "This is a promotional post for a CodeNewbie podcast episode featuring Ben Halpern, co-founder of Dev.to, discussing what happens when a side project suddenly gets popular and the resulting performance and cost challenges. Topics like server geography affecting latency, for example feeling fast near US-East servers but slow in India, are real and relevant scaling concerns for any growing web app. However, the post itself is just an advertisement for the audio content rather than a technical article with concrete detail, so readers get no actual engineering specifics from the text alone.",
+  "authors": [],
+  "reactions": 24,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkpkrb4td1zuiafiypjoh.png"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Own Your Phone Initiative",
+  "source": "hn",
+  "url": "https://www.ownyourphone.org/",
+  "date": "2026-12-17",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "A right-to-repair/ownership style initiative around phones could be technically substantive depending on what it actually proposes, though the title alone gives little detail.",
+  "analysis": "Without more context, this looks like an advocacy or initiative page pushing for greater user control over phone hardware and software, likely covering bootloader unlocking, repairability, or de-googled firmware. These topics intersect with real technical work on custom ROMs, hardware teardown, and security implications of locked-down devices. The title's framing suggests a campaign-style page rather than a deep technical writeup, but the subject matter is relevant to engineers interested in device freedom and embedded systems.",
+  "authors": [
+    "todsacerdoti"
+  ],
+  "hn_id": 50925154,
+  "points": 672,
+  "image_url": "https://www.ownyourphone.org/hero-phone.png",
+  "favicon_url": "https://www.ownyourphone.org/favicon-32x32.png"
+}

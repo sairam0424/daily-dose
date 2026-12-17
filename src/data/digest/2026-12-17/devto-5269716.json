@@ -1,0 +1,19 @@
+{
+  "title": "The Third Cup Has a New Door: Now on GitHub ☕",
+  "source": "devto",
+  "url": "https://dev.to/thethirdcup/the-third-cup-has-a-new-door-now-on-github-30he",
+  "date": "2026-12-17",
+  "tags": [
+    "discuss",
+    "programming",
+    "community",
+    "opensource"
+  ],
+  "interest_score": 2,
+  "why_read": "A casual personal blog post announcing a community project moving to GitHub, with very little technical substance in the excerpt itself.",
+  "analysis": "This piece is a soft announcement that a Dev.to community/blog called 'The Third Cup' has started a GitHub organization and website, with its first project being a browser-based local translation tool. The writing is almost entirely community-building narrative rather than technical explanation of how the translator works or what makes it noteworthy. There's a kernel of a real project here, a local translator, but the excerpt gives no architecture, model, or implementation details to assess its merit.",
+  "authors": [],
+  "reactions": 114,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fszx86noxfeb1iimcotau.png"
+}

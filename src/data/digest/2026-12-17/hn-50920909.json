@@ -1,0 +1,17 @@
+{
+  "title": "Opensky – Open-source alternative to OpenAI Skydive",
+  "source": "hn",
+  "url": "https://github.com/saadkamal/opensky",
+  "date": "2026-12-17",
+  "tags": [],
+  "interest_score": 5,
+  "why_read": "An open-source clone of an OpenAI desktop automation tool, interesting mainly for engineers curious about voice/screen agent architectures.",
+  "analysis": "This is apparently a submission pointing to open-source alternatives to a hypothetical or real OpenAI product called 'Skydive', which seems to be a voice-and-screen control agent for desktops. The GitHub items below show at least two competing clones (freefall and opensky) with meaningful star counts, suggesting real community interest in building local, model-agnostic alternatives to closed AI desktop agents. The technical interest lies in how these agents orchestrate screen capture, voice recognition, and LLM-driven action execution without being locked into one vendor. It's a fast-moving, somewhat derivative space, so the ceiling for genuinely novel engineering is moderate.",
+  "authors": [
+    "alfanick"
+  ],
+  "hn_id": 50920909,
+  "points": 429,
+  "image_url": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

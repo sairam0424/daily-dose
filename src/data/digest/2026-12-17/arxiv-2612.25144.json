@@ -1,0 +1,23 @@
+{
+  "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.25144",
+  "date": "2026-12-17",
+  "tags": [
+    "cs.RO",
+    "cs.AI"
+  ],
+  "interest_score": 7,
+  "why_read": "A clever, low-cost robotics pipeline that builds physically accurate simulation assets using just a phone and a cheap force probe, with real sim2real robot results.",
+  "analysis": "PokeBot addresses a real gap in robotics simulation: scanning an object's shape doesn't tell you its mass distribution or friction, which matter for predicting how it moves when pushed or manipulated. The authors combine a $20 force sensor, a phone with LiDAR depth, and human intuition about which pushes are informative to estimate these physical properties cheaply, without motion capture rigs or expensive multi-axis sensors. They report large accuracy improvements over guessing physics from vision alone, and demonstrate the resulting simulated objects transferring to 129 real robot trials. This is a practical, well-validated contribution to making simulation-based robot training cheaper and more accessible.",
+  "authors": [
+    "Yuze Cai",
+    "Zehao Wen",
+    "Justin Ely",
+    "Tuhin Basu",
+    "Yash Jangir",
+    "Homanga Bharadhwaj"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

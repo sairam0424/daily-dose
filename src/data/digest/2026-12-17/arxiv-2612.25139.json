@@ -1,0 +1,22 @@
+{
+  "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.25139",
+  "date": "2026-12-17",
+  "tags": [
+    "cs.CV",
+    "cs.LG"
+  ],
+  "interest_score": 6,
+  "why_read": "A technically interesting efficiency trick for diffusion transformers that lets one set of frozen weights serve many different compute budgets without retraining.",
+  "analysis": "Diffusion Transformers are expensive because they run a large network repeatedly at every denoising step, and existing pruning methods require retraining or re-correcting weights for each desired speed/quality tradeoff. BanDiT instead ranks network components by their actual effect on the final generated image and can drop the lowest-ranked ones on the fly to hit any target sparsity, using the same frozen weights throughout, even varying sparsity between steps. A small adapter, just 0.9% of the parameters, is trained to recover quality lost from pruning at a given sparsity level. The reported result of removing 40% of compute while staying near full quality is a meaningfully useful systems-level efficiency gain for anyone deploying diffusion models at scale.",
+  "authors": [
+    "Walter Simoncini",
+    "Dheeraj Varghese",
+    "Pedro M. P. Curvo",
+    "Gertjan J. Burghouts",
+    "Cees G. M. Snoek"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

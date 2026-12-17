@@ -1,0 +1,16 @@
+{
+  "title": "saadkamal/opensky",
+  "source": "github",
+  "url": "https://github.com/saadkamal/opensky",
+  "date": "2026-12-17",
+  "tags": [
+    "JavaScript"
+  ],
+  "interest_score": 5,
+  "why_read": "A cross-platform competitor in the same open desktop-agent space, offering both cloud model and fully offline options via Ollama and Whisper.",
+  "analysis": "This is another open-source take on voice/text-driven desktop control, distinguishing itself by supporting Windows and Linux in addition to macOS, and by offering a fully offline mode using local Whisper transcription and Ollama models. That offline capability is a genuinely useful technical differentiator for privacy-conscious users who don't want to send screen content to cloud APIs. Like its sibling project, the description doesn't detail how screen parsing or action grounding actually works, so the engineering depth is unclear from this listing alone.",
+  "authors": [],
+  "stars": 2987,
+  "image_url": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

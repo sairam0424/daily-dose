@@ -1,0 +1,16 @@
+{
+  "title": "petergpt/cpp-3d-styles",
+  "source": "github",
+  "url": "https://github.com/petergpt/cpp-3d-styles",
+  "date": "2026-12-17",
+  "tags": [
+    "C++"
+  ],
+  "interest_score": 4,
+  "why_read": "A collection of C++ animation style demos and short films, more of a creative showcase than a deep technical resource.",
+  "analysis": "This repository presents 630 animation styles and 15 longer films with accompanying C++ code, apparently intended as a reference for studying and adapting rendering techniques to new scenes. It could be useful to graphics programmers looking for stylistic rendering recipes, but the description doesn't clarify what rendering technique or engine underlies these styles, like whether it's a custom renderer, shader-based, or using an existing 3D engine. Without details on the underlying graphics techniques, it reads more as a gallery of outputs than a technical deep dive into how they're achieved.",
+  "authors": [],
+  "stars": 2109,
+  "image_url": "https://opengraph.githubassets.com/a0ee9666570ac39b4c820c01521ba49326792d3b783c5b85858ab2d2f87a3fab/petergpt/cpp-3d-styles",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

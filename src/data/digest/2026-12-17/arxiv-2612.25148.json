@@ -1,0 +1,22 @@
+{
+  "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.25148",
+  "date": "2026-12-17",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "interest_score": 7,
+  "why_read": "A solid systems-style paper on using tool-augmented multimodal LLM agents for video object tracking, with real benchmark gains from letting the model revisit its own decisions.",
+  "analysis": "This paper tackles referring video object segmentation, where a system must track an object described by a sentence as it moves, gets occluded, or interacts with similar-looking objects. Instead of a single pass through the video, the authors build an agent around a multimodal LLM that can re-inspect frames, edit its own tracking masks, and keep written notes about uncertainty as new evidence arrives. This training-free, memory-based approach yields a measurable 7.5 point accuracy gain over simply propagating an initial guess, which is a meaningful result for agentic perception systems. It is a reasonably specialized computer vision paper, but the idea of giving perception models editable memory and the ability to reconsider past decisions is broadly relevant to agent design.",
+  "authors": [
+    "Ardalan Aryashad",
+    "Parsa Razmara",
+    "Tina Khezresmaeilzadeh",
+    "Sajjad Ghiasvand",
+    "Seyedarmin Azizi"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

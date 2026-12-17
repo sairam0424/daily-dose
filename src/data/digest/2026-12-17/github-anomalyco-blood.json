@@ -1,0 +1,14 @@
+{
+  "title": "anomalyco/blood",
+  "source": "github",
+  "url": "https://github.com/anomalyco/blood",
+  "date": "2026-12-17",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "A new systems programming language promising memory safety without unsafe escape hatches, typed effects, and value semantics, interesting to language design enthusiasts.",
+  "analysis": "Blood positions itself against Rust and C++ by eliminating any unsafe code path entirely while still targeting systems programming, and by adding typed effects, a feature that lets a function's type signature describe what side effects it can perform. Value semantics, where data is copied rather than aliased by default, combined with a self-hosting compiler, suggests real engineering maturity rather than a toy prototype. Claims of 'zero unsafe' in a systems language are strong and worth scrutinizing since systems code often needs low-level memory tricks that are hard to make fully safe. Without seeing performance benchmarks or real-world usage, it's an intriguing but unproven design.",
+  "authors": [],
+  "stars": 2270,
+  "image_url": "https://opengraph.githubassets.com/948ee68d08c1164d82705c2e3527aceb67549354fe97a6717e7ec0c2acbbe312/anomalyco/blood",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}
