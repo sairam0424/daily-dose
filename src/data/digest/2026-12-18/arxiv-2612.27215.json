@@ -1,0 +1,29 @@
+{
+  "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.27215",
+  "date": "2026-12-18",
+  "tags": [
+    "cs.CV",
+    "cs.LG"
+  ],
+  "interest_score": 6,
+  "why_read": "A technical advance in making real-time streaming video generation more stable over long sequences, relevant to anyone building live generative video systems.",
+  "analysis": "Autoregressive video generation models create video frame-by-frame in a streaming fashion, which is fast but tends to drift and lose visual consistency over long sequences. This paper introduces a distillation method that matches both frame-by-frame and whole-window output distributions in a single training stage, aiming to fix drift without the usual tradeoffs in diversity or extra training stages. It also adds a compression mechanism to keep memory of past frames affordable even over long videos. This is a solid engineering contribution for real-time generative video, mostly of interest to specialists in video diffusion models.",
+  "authors": [
+    "Chao Liu",
+    "Ying Shen",
+    "Shaowei Liu",
+    "Julius Berner",
+    "Amirmojtaba Sabour",
+    "Liyuan Zhu",
+    "Alex Trevithick",
+    "Rafał Karp",
+    "Enting Liu",
+    "Shalini De Mello",
+    "Ismini Lourentzou",
+    "Arash Vahdat"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

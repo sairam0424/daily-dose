@@ -1,0 +1,20 @@
+{
+  "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+  "source": "devto",
+  "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+  "date": "2026-12-18",
+  "tags": [
+    "ai",
+    "gemini",
+    "machinelearning",
+    "python"
+  ],
+  "interest_score": 7,
+  "why_read": "A clear, substantive explainer on how SynthID's text watermarking works and why it fundamentally struggles with code, a genuinely interesting technical nuance.",
+  "analysis": "SynthID is Google DeepMind's system for embedding hidden statistical patterns into AI-generated content so it can later be detected as machine-generated. The piece explains that watermarking images or audio is easy because tiny imperceptible changes can carry a signal, but text has very few 'slots' (tokens) to hide information in, making watermarking much harder for prose. It further explains why code is especially resistant to this technique, since code's syntax and correctness constraints leave even less room to alter token choices without breaking functionality. This is a genuinely useful technical explainer for engineers curious about AI content provenance and detection limits.",
+  "authors": [],
+  "reactions": 8,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffpvwf44bnlmlspw0846o.png",
+  "favicon_url": "https://media2.dev.to/dynamic/image/width=32,height=,fit=scale-down,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F8j7kvp660rqzt99zui8e.png"
+}

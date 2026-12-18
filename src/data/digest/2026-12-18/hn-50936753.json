@@ -1,0 +1,17 @@
+{
+  "title": "Goodbye Electron: Native desktop and web on Rune",
+  "source": "hn",
+  "url": "https://opencode.ai/changelog/v2.6.0",
+  "date": "2026-12-18",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "A pitch for a native desktop/web framework alternative to Electron, relevant to developers tired of Electron's resource overhead.",
+  "analysis": "Electron lets developers build desktop apps using web technology but is often criticized for high memory and CPU usage. This item presents 'Rune' as an alternative framework promising native performance alongside web compatibility. Such tools are perennially interesting to engineers because the tradeoffs between native performance and developer convenience are a recurring pain point. Without more detail on Rune's actual architecture it's hard to assess novelty versus previous alternatives like Tauri or Sciter, but the topic itself is technically substantive.",
+  "authors": [
+    "wondersky"
+  ],
+  "hn_id": 50936753,
+  "points": 780,
+  "image_url": "https://opencode.ai/og/changelog-release-f93d336273.png",
+  "favicon_url": "https://opencode.ai/favicon-96x96-v3.png"
+}

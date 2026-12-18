@@ -1,0 +1,28 @@
+{
+  "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.27231",
+  "date": "2026-12-18",
+  "tags": [
+    "cs.CV",
+    "cs.AI",
+    "cs.MM"
+  ],
+  "interest_score": 7,
+  "why_read": "A solid, technically detailed paper on improving the internal representations used by VAEs in diffusion-based image and video generation.",
+  "analysis": "Variational autoencoders compress images into smaller 'latent' representations that diffusion models then learn to generate, but there's a known tension between making those representations easy to reconstruct accurately and easy for diffusion models to use. This paper proposes aligning noisy (partially corrupted) latent representations with pretrained feature representations, not just clean ones, to ease that tension. The authors identify specific technical obstacles like information leakage and bias toward high-noise states, and show measurable gains over existing open VAEs for both images and video. This is a meaningful architectural contribution for anyone building or fine-tuning diffusion-based generative models.",
+  "authors": [
+    "Shilong Zhang",
+    "Shoufa Chen",
+    "Yatai Ji",
+    "Hui Ding",
+    "Wei Peng",
+    "Fanny Yang",
+    "Lu Guo",
+    "Mindi Yuan",
+    "Wei Liu",
+    "Ping Luo"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

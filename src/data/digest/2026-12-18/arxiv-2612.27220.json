@@ -1,0 +1,19 @@
+{
+  "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.27220",
+  "date": "2026-12-18",
+  "tags": [
+    "cs.SD",
+    "cs.LG"
+  ],
+  "interest_score": 6,
+  "why_read": "Extends music source separation from the usual 4 stems to 12, a meaningful practical step for music production tools.",
+  "analysis": "Most music source separation systems split a song into just four parts: drums, bass, vocals, and an undifferentiated 'other' category. This paper's model, DeFormer, instead separates mixtures into 12 distinct instrument groups, which requires much finer discrimination between overlapping sounds. The authors report a measurable quality improvement over retrained baselines and back it up with a human expert listening study, not just automated metrics. This is a solid, practically useful advance for anyone working in music production tooling or audio ML, though the audience is fairly niche.",
+  "authors": [
+    "Or Tal",
+    "Yossi Adi"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

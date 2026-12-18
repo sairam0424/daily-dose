@@ -1,0 +1,19 @@
+{
+  "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
+  "source": "devto",
+  "url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e",
+  "date": "2026-12-18",
+  "tags": [
+    "ai",
+    "gemini",
+    "testing",
+    "typescript"
+  ],
+  "interest_score": 6,
+  "why_read": "A concrete, well-measured experiment testing whether adding a second LLM review pass actually improves decision quality over rule-based logic, with real numbers.",
+  "analysis": "The author built a small synthetic test of travel-disruption alerting rules, comparing a deterministic rule-based function, a single LLM (Gemini) decision pass, and a second LLM pass reviewing the first. All three approaches produced the same correct outcomes across eight test events, and the second review pass changed zero decisions while adding over 13 seconds of latency. The piece makes a sensible, data-driven argument that adding redundant LLM review layers can be wasted cost and latency when the underlying logic is already simple and well-specified by rules. This is a useful real-world caution against over-applying multi-agent LLM patterns, grounded in actual timing and outcome data rather than speculation.",
+  "authors": [],
+  "reactions": 21,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F28inyymyo8ghr35xcggo.jpg"
+}

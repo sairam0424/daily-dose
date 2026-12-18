@@ -1,0 +1,17 @@
+{
+  "title": "Internet Friends",
+  "source": "hn",
+  "url": "https://xkcd.com/3338/",
+  "date": "2026-12-18",
+  "tags": [],
+  "interest_score": 4,
+  "why_read": "High engagement suggests a resonant personal or social essay, but the title alone gives no indication of technical content.",
+  "analysis": "The title 'Internet Friends' hints at a reflective piece about online relationships or community, likely more essay than technical writeup. Without an abstract, it's impossible to determine if there's any engineering substance here. Given the format and phrasing, this reads like a personal blog post rather than a technical article. It may be worth including for its cultural resonance but its direct relevance to software engineering practice appears limited.",
+  "authors": [
+    "bergie"
+  ],
+  "hn_id": 50924121,
+  "points": 1681,
+  "image_url": "https://imgs.xkcd.com/internet_friends_crop.png",
+  "favicon_url": "https://xkcd.com/s/919f27.ico"
+}

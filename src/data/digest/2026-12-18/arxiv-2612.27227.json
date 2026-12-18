@@ -1,0 +1,24 @@
+{
+  "title": "Sampling a Language Model by Perturbing Its Weights",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.27227",
+  "date": "2026-12-18",
+  "tags": [
+    "cs.AI",
+    "cs.CL"
+  ],
+  "interest_score": 8,
+  "why_read": "A genuinely novel and clearly explained idea: instead of randomly picking output tokens, randomly perturb the model's weights and always take its top choice, and this behaves similarly to normal sampling.",
+  "analysis": "Normally, getting varied outputs from a language model means randomly choosing among its predicted next tokens according to their probabilities. This paper instead keeps the token choice deterministic but adds small random noise to the model's weights each time, producing a different 'nearby' model whose top pick becomes the output. The authors show this produces similarly varied and similarly accurate results as standard sampling, including on code and math reasoning benchmarks, and that perturbing just the tiny normalization layers captures most of the effect. This reframes what 'randomness' in language model generation actually means and could open new ways to control model behavior at inference time.",
+  "authors": [
+    "Akshat Gupta",
+    "Alexander Lu",
+    "Janice May Lin",
+    "Marquita Ellis",
+    "Leshem Choshen",
+    "Gopala Anumanchipalli",
+    "Chun-Liang Li"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

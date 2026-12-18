@@ -1,0 +1,30 @@
+{
+  "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.27226",
+  "date": "2026-12-18",
+  "tags": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+  ],
+  "interest_score": 6,
+  "why_read": "Addresses a real and underexplored problem in robot memory: deciding what past experience actually matters once a task is finally specified.",
+  "analysis": "The paper studies robots that gather sensory experience before being told what task to do, meaning they can't know in advance which past details will matter. It introduces a benchmark, MOSAIC, which tests whether systems can selectively recall the relevant slice of history rather than process everything, since naive full-history approaches waste memory and slow things down. Their proposed method, ReWAM, retrieves only relevant chunks of stored visual history instead of compressing everything upfront. This is a useful contribution for robotics researchers working on long-horizon tasks and memory-augmented policies, though its appeal is fairly specialized.",
+  "authors": [
+    "Tingyi Yang",
+    "Yinghua Zhou",
+    "Hao Gu",
+    "Hao Dong",
+    "Maulik Bhatt",
+    "Thang Vu",
+    "Charles Ochoa",
+    "Rowan McAllister",
+    "Igor Vasiljevic",
+    "Vitor Guizilini",
+    "Junjie Ye",
+    "Yue Wang"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}
