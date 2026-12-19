@@ -1,0 +1,22 @@
+{
+  "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.29447",
+  "date": "2026-12-19",
+  "tags": [
+    "cs.CV",
+    "cs.LG"
+  ],
+  "interest_score": 6,
+  "why_read": "A technical advance in making sparse self-supervised visual representations trainable without hand-tuned sparsity schedules, useful for researchers working on efficient representation learning.",
+  "analysis": "This paper addresses a specific optimization problem in joint-embedding predictive architectures (JEPA), where pushing representations to be very sparse normally hurts accuracy because of shrinking gradients during training. The proposed S2-JEPA method adapts the sparsification pace automatically using loss curvature, removing the need for fixed sparsity schedules or reference runs. Reported gains are substantial, including matching dense model accuracy while using far less storage and enabling much faster nearest-neighbor search. This is a solid, reasonably deep contribution for researchers working on efficient self-supervised representation learning and retrieval systems.",
+  "authors": [
+    "Shravan Venkatraman",
+    "Abdelrahman Shaker",
+    "Rao Muhammad Anwer",
+    "Salman Khan",
+    "Fahad Khan"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Can you prove why your AI declined a customer?",
+  "source": "devto",
+  "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+  "date": "2026-12-19",
+  "tags": [
+    "discuss",
+    "ai",
+    "programming",
+    "startup"
+  ],
+  "interest_score": 5,
+  "why_read": "A practical case for logging structured audit trails for AI-driven decisions, relevant given growing regulatory scrutiny of automated decision systems.",
+  "analysis": "This post argues for capturing a structured audit record at the moment an AI system makes a consequential decision, including input data, model/prompt version, output, and the stated reasoning. This addresses a real and growing operational problem, since re-running a changed model or prompt later cannot reconstruct what actually happened at decision time. The suggested four-field logging scheme is simple but practically sound advice for teams deploying LLM-based decision systems in regulated contexts like lending, hiring, or tenant screening. It's not a deep technical innovation, but it's solid, actionable engineering practice relevant to compliance and debugging.",
+  "authors": [],
+  "reactions": 21,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnxzmhdp0mtr1rfbc3gxs.png"
+}

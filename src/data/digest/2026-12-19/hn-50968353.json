@@ -1,0 +1,15 @@
+{
+  "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50968353",
+  "date": "2026-12-19",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "A specific anecdote about Claude Opus refusing to help with biology-related coding tasks, relevant to ongoing debates about AI safety filters interfering with legitimate research.",
+  "analysis": "This HN post describes a concrete case where an AI coding assistant apparently blocks any code remotely related to biology, which ties into broader concerns about overly broad safety filters hampering legitimate scientific or bioinformatics work. It's a useful real-world data point for engineers building on top of LLM APIs who need to understand content policy edge cases. The discussion volume suggests many people have hit similar false-positive restrictions, which is practically relevant for anyone integrating Claude into scientific software pipelines.",
+  "authors": [
+    "f6v"
+  ],
+  "hn_id": 50968353,
+  "points": 934
+}

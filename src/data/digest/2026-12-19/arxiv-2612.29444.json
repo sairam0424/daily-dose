@@ -1,0 +1,23 @@
+{
+  "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.29444",
+  "date": "2026-12-19",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "interest_score": 6,
+  "why_read": "A training-free caching technique to speed up video generation models on edge hardware, relevant to anyone deploying generative video models under compute constraints.",
+  "analysis": "This paper tackles the real cost problem of video diffusion-style world models, which require many expensive network evaluations per generated sample. The proposed DARC method reuses each fresh model evaluation both as a prediction anchor and as a calibration signal to decide when cached predictions become unreliable, without changing the underlying model or schedule. It reports meaningful speedups (2.4-3.8x) and energy savings on edge hardware like Jetson boards while staying close to full-quality output. This is a practically oriented systems contribution likely to matter for deploying generative video models in constrained environments like robotics or on-device applications.",
+  "authors": [
+    "Umair Nawaz",
+    "Ufaq Khan",
+    "Abdelrahman M. Shaker",
+    "Muhammad Haris Khan",
+    "Salman Khan",
+    "Fahad Shahbaz Khan"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Joint Discrete Diffusion",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.29437",
+  "date": "2026-12-19",
+  "tags": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "interest_score": 7,
+  "why_read": "A clever, lightweight fix to a known weakness of parallel-token diffusion language models, improving quality-speed tradeoffs with a tiny added module.",
+  "analysis": "Discrete diffusion language models can generate many tokens per step but usually sample tokens independently, which causes quality to degrade badly at low step counts due to ignored dependencies between tokens. This paper adds a small conditional random field head on top of a frozen diffusion backbone to explicitly model joint dependencies between missing tokens, using a low-rank parameterization to keep the overhead tiny. The reported results show nearly 2x throughput improvement at matched quality across several existing backbones, plus gains extending to code and math tasks. This is a technically interesting, well-validated idea that could influence future diffusion-based language model designs.",
+  "authors": [
+    "Andreas Bjerregaard",
+    "Ole Winther"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

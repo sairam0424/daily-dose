@@ -1,0 +1,15 @@
+{
+  "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50968901",
+  "date": "2026-12-19",
+  "tags": [],
+  "interest_score": 4,
+  "why_read": "A complaint thread alleging LinkedIn uses deceptive tactics to push premium subscriptions, interesting as a UX/dark-patterns case study but thin on technical depth.",
+  "analysis": "This submission alleges fraudulent or deceptive practices by LinkedIn to upsell premium subscriptions, which falls into the growing genre of 'dark patterns' call-outs on HN. It has moderate engagement but is more of a consumer complaint than an engineering discussion, though it could spark interesting conversation about dark pattern detection and regulation. There's no technical mechanism described in the title itself, so the value depends heavily on substantiating evidence in the actual post.",
+  "authors": [
+    "neya"
+  ],
+  "hn_id": 50968901,
+  "points": 321
+}

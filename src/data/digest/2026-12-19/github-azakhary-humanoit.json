@@ -1,0 +1,16 @@
+{
+  "title": "azakhary/humanoit",
+  "source": "github",
+  "url": "https://github.com/azakhary/humanoit",
+  "date": "2026-12-19",
+  "tags": [
+    "JavaScript"
+  ],
+  "interest_score": 5,
+  "why_read": "An open-source 3D character creation tool covering sculpting, hair grooming, and garment design, useful for game and animation developers looking for free alternatives to commercial tools.",
+  "analysis": "This is a 3D character editor supporting body and face sculpting, strand-based hair, garment design, and animation, aimed at competing with commercial character creation suites. It's a substantial feature set for an open-source tool, but without more detail on underlying technical approach (e.g., rigging, physics simulation, rendering pipeline) it's hard to assess technical novelty versus feature completeness. This would mainly interest graphics and game developers looking for open alternatives to tools like Character Creator or MetaHuman. The value is more practical/utility-based than research-novel.",
+  "authors": [],
+  "stars": 4110,
+  "image_url": "https://opengraph.githubassets.com/72ae21423c9394be5bdd66d44b806653d3aaea375aa6f8b39156d709da531ea7/azakhary/humanoit",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "CPM - A Cargo Like Build Tool For C",
+  "source": "devto",
+  "url": "https://dev.to/csm18/cpm-a-cargo-like-build-tool-for-c-7ml",
+  "date": "2026-12-19",
+  "tags": [
+    "showdev",
+    "rust",
+    "c",
+    "opensource"
+  ],
+  "interest_score": 4,
+  "why_read": "A simple Cargo-inspired build tool wrapper for C projects, useful to beginners frustrated with Makefiles but not technically novel.",
+  "analysis": "CPM is a build tool for C projects modeled after Rust's Cargo, aiming to simplify project setup, dependency management, and builds compared to raw Makefiles. It supports standard features like incremental/parallel builds, dependency caching via a lock file, and basic project scaffolding commands. This fills a real pain point for C developers unfamiliar with Make, though similar tools (like CMake, Meson, xmake) already exist with more maturity. It's a reasonable beginner-friendly project but not groundbreaking from a tooling innovation standpoint.",
+  "authors": [],
+  "reactions": 39,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8rfbgnxvw0f1t762l88p.png",
+  "favicon_url": "https://media2.dev.to/dynamic/image/width=32,height=,fit=scale-down,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F8j7kvp660rqzt99zui8e.png"
+}

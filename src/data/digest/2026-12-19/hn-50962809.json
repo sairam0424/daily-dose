@@ -1,0 +1,15 @@
+{
+  "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50962809",
+  "date": "2026-12-19",
+  "tags": [],
+  "interest_score": 5,
+  "why_read": "A cautionary customer-support horror story about Wix mishandling a domain transfer, useful as a real-world warning but not deeply technical.",
+  "analysis": "This is a personal account of a domain transfer dispute with Wix, involving account locking and ownership claims, which is a consumer protection and platform-trust story rather than an engineering deep dive. It resonates with engineers who manage their own domains and worry about vendor lock-in or platform risk. The lack of technical detail limits its value for a technical digest, though it may prompt useful discussion about domain registrar practices and legal recourse.",
+  "authors": [
+    "0-day"
+  ],
+  "hn_id": 50962809,
+  "points": 1048
+}

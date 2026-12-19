@@ -1,0 +1,16 @@
+{
+  "title": "anthropics/rattle",
+  "source": "github",
+  "url": "https://github.com/anthropics/rattle",
+  "date": "2026-12-19",
+  "tags": [
+    "Rust"
+  ],
+  "interest_score": 4,
+  "why_read": "An Anthropic-authored Rust project with no description provided, making it impossible to assess technical substance beyond its origin and popularity.",
+  "analysis": "No description is given for this repository beyond its name, star count, and that it's written in Rust, which severely limits what can be said about its actual purpose or technical content. Given it's published under the Anthropic GitHub organization, it is likely some kind of internal tool, library, or research artifact released publicly. Without more context, its genuine value to engineers is unclear despite reasonably high star counts, which could simply reflect curiosity about anything Anthropic releases. This entry would benefit from more descriptive data before it can be meaningfully scored.",
+  "authors": [],
+  "stars": 20778,
+  "image_url": "https://opengraph.githubassets.com/95c8db1912efed4743c1570f9493efba1b8df58126f1910b600da50b6364922c/anthropics/rattle",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

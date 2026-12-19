@@ -1,0 +1,19 @@
+{
+  "title": "QLoRA on an 8 GB GPU: Gemma 4 E2B Beats the 12B It Learned From as an ADK Agent",
+  "source": "devto",
+  "url": "https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1",
+  "date": "2026-12-19",
+  "tags": [
+    "gemma",
+    "llm",
+    "finetuning",
+    "agents"
+  ],
+  "interest_score": 7,
+  "why_read": "A concrete, numbers-heavy report on fine-tuning a small Gemma model with QLoRA to outperform a larger model on agent tasks using consumer GPUs, directly useful for practitioners doing local LLM fine-tuning.",
+  "analysis": "This post reports a QLoRA fine-tuning experiment where an 8GB consumer GPU trains a small 2B-parameter Gemma model to outperform the larger 12B model it learned from, on 500 agent tasks run through Google's Agent Development Kit. It includes concrete numbers: accuracy improvement from 177 to 480 out of 500, a tiny 54MiB adapter size, and much faster inference (3.39s versus 10.07s per task). It also shows an interesting finding that training on quantization-aware-trained (QAT) weights outperforms training on the original bf16 weights for the quantized deployment case. This is a well-documented, reproducible practical result relevant to anyone doing local or budget LLM fine-tuning for agentic tasks.",
+  "authors": [],
+  "reactions": 11,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fgemma4-dev%2Fmain%2Fdocs%2Fgemma4-qlora-agent-3050%2Fdevto-cover.36742216.jpg"
+}

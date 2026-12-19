@@ -1,0 +1,17 @@
+{
+  "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+  "source": "hn",
+  "url": "https://github.com/the-shop/mitnc",
+  "date": "2026-12-19",
+  "tags": [],
+  "interest_score": 4,
+  "why_read": "A satirical/activist software license aimed at blocking Claude's use of code, interesting as a cultural artifact but not a technical advance.",
+  "analysis": "This item concerns a new software license variant that explicitly tries to forbid use by Anthropic's Claude model, likely created in response to grievances about AI companies and code licensing. It reflects an ongoing trend of developers experimenting with license terms to control or protest AI training and usage of open source code. There's some genuine legal and licensing interest here, since enforceability of such restrictions is unclear and relevant to open source policy debates. But it's more a statement project than a technical contribution.",
+  "authors": [
+    "grej"
+  ],
+  "hn_id": 50966598,
+  "points": 1569,
+  "image_url": "https://opengraph.githubassets.com/3b5cd1263107039d3ce1fb2308d59417a1e2db323dcff89d869efe126c969b84/the-shop/mitnc",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.29435",
+  "date": "2026-12-19",
+  "tags": [
+    "cs.CV",
+    "cs.LG"
+  ],
+  "interest_score": 5,
+  "why_read": "A niche but technically detailed method for modeling bit-level dependencies in visual tokenization, likely most relevant to specialists in discrete visual generative modeling.",
+  "analysis": "This paper proposes WalshDeg2, a method using squared Walsh-Hadamard transform coefficients to better model statistical dependencies between bits that make up a discrete visual token, improving on simple independent-bit assumptions. It shows meaningful likelihood gains over naive bit-independent or simple mixture baselines and achieves notably faster image generation than a reference diffusion baseline at a small quality cost. The approach is mathematically specific and likely of interest mainly to people working directly on discrete tokenization schemes for image generation. The reported speedups (around 4x versus 20-step diffusion) are compelling but the scope is narrow.",
+  "authors": [
+    "Zehao Chen",
+    "Guojun Liu"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

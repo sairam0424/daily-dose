@@ -1,0 +1,23 @@
+{
+  "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.29450",
+  "date": "2026-12-19",
+  "tags": [
+    "cs.CL",
+    "cs.IR"
+  ],
+  "interest_score": 7,
+  "why_read": "A practical, well-scoped empirical study on shrinking text embeddings for retrieval systems, directly useful for anyone running vector search at scale.",
+  "analysis": "This paper systematically benchmarks post-hoc dimensionality reduction methods for text embeddings across multiple backbones and tasks, which is directly relevant to anyone running retrieval or search infrastructure at scale. The authors also introduce GeoPres, a new linear-map method trained explicitly to preserve pairwise distances, and show it beats both simpler and more complex alternatives on average. Because embedding storage costs are a real operational pain point in production NLP systems, this kind of practical comparison work has direct applicability. The claims are empirical and benchmarked against existing methods, giving it reasonable credibility.",
+  "authors": [
+    "Konstantinos Kalyfommatos",
+    "Andrianos Michail",
+    "Marius Huber",
+    "Bill Psomas",
+    "Simon Clematide",
+    "Juri Opitz"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}
