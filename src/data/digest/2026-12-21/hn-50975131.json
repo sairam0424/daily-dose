@@ -1,0 +1,15 @@
+{
+  "title": "Show HN: A web browser for going down rabbit holes",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50975131",
+  "date": "2026-12-21",
+  "tags": [],
+  "interest_score": 5,
+  "why_read": "A niche browser project built around encouraging exploratory browsing, interesting as a UX experiment but not deeply technical on its own.",
+  "analysis": "This is a 'Show HN' for a browser designed to facilitate open-ended, exploratory web browsing ('rabbit holes'), likely with features like visual history trees, tab branching, or link-following UI. The idea is more about UX innovation and information organization than a technical breakthrough, though building a custom browser or browser extension at all involves real engineering effort. It may appeal to people interested in alternative browsing paradigms or personal knowledge management tools. Interest here is moderate since it's a niche, exploratory side project rather than something with broad engineering impact.",
+  "authors": [
+    "johndamaia"
+  ],
+  "hn_id": 50975131,
+  "points": 400
+}

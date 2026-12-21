@@ -1,0 +1,16 @@
+{
+  "title": "jonathanmuller/NoModem",
+  "source": "github",
+  "url": "https://github.com/jonathanmuller/NoModem",
+  "date": "2026-12-21",
+  "tags": [
+    "C"
+  ],
+  "interest_score": 9,
+  "why_read": "A genuinely impressive piece of hardware/software hacking that implements LTE cellular connectivity entirely in software on a cheap microcontroller.",
+  "analysis": "This project claims to implement LTE connectivity using only the Wi-Fi radio hardware on a $5 ESP32-S3 chip, without any dedicated cellular modem chip or SIM card, using a software-defined SIM and giving the device a real IP address with working UDP and TCP sockets. It also includes a receive-only cell network scanner. If accurate, this represents serious, deep work in software-defined radio and cellular protocol implementation squeezed onto extremely cheap, resource-constrained hardware. This is the kind of hands-on systems and RF hacking that experienced embedded engineers and SDR enthusiasts would find genuinely exciting and technically substantial.",
+  "authors": [],
+  "stars": 7596,
+  "image_url": "https://opengraph.githubassets.com/59ced4fbeb7b5e7b1d7cd854c7df07b4eb1cb2b0867496ec0a4328853e83de18/jonathanmuller/NoModem",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

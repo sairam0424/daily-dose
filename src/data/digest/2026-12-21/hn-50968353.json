@@ -1,0 +1,15 @@
+{
+  "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50968353",
+  "date": "2026-12-21",
+  "tags": [],
+  "interest_score": 4,
+  "why_read": "An anecdotal complaint about an AI model's overly cautious content filtering, likely more meme/outrage fodder than substantive technical content.",
+  "analysis": "This is a Hacker News 'Tell HN' post claiming that an Anthropic model (referred to with a presumably fictional or future version number) refuses to help with code that merely touches biology topics. Without more detail it's unclear if this is a genuine systemic issue, a one-off false positive, or an exaggerated framing for engagement. The high comment count suggests it sparked debate about AI safety filters and false-positive refusals, which is a real and recurring pain point for developers using LLM coding assistants. It's worth a skim for the discussion but has little lasting technical substance.",
+  "authors": [
+    "f6v"
+  ],
+  "hn_id": 50968353,
+  "points": 1819
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Joint Discrete Diffusion",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.29437",
+  "date": "2026-12-21",
+  "tags": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "interest_score": 7,
+  "why_read": "Addresses a known weakness of fast parallel text generation (discrete diffusion models) by modeling dependencies between tokens generated in the same step.",
+  "analysis": "Discrete diffusion language models can generate multiple tokens per step for speed, but usually sample each token independently, causing quality to collapse when using very few steps because token dependencies are ignored. This paper adds a small extra model component (a linear-chain conditional random field) on top of a frozen diffusion model to explicitly capture dependencies between tokens generated together, using a clever low-rank parameterization to keep overhead small. The method roughly doubles throughput at matched quality and human evaluators preferred its outputs over slower alternatives, with gains also shown on math and code tasks. This is a meaningful, measured contribution to an active research area in making non-autoregressive text generation actually competitive with standard token-by-token generation.",
+  "authors": [
+    "Andreas Bjerregaard",
+    "Ole Winther"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

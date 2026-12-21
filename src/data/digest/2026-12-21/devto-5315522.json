@@ -1,0 +1,19 @@
+{
+  "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+  "source": "devto",
+  "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+  "date": "2026-12-21",
+  "tags": [
+    "ai",
+    "programming",
+    "productivity",
+    "softwareengineering"
+  ],
+  "interest_score": 4,
+  "why_read": "An opinionated take on structuring AI coding assistant configuration files (like CLAUDE.md) as a living, generated workflow rather than a static copied template.",
+  "analysis": "This post argues against copying someone else's static AI assistant rules file verbatim, since project-specific conventions and 'landmines' don't transfer between codebases, and instead proposes a generative starter kit that builds a customized, declarative Makefile-based workflow with an onboarding interview. The core idea, that AI agent configuration should be dynamically tailored per-project rather than templated, is a reasonable and increasingly relevant point as more teams adopt AI coding assistants with persistent instruction files. The writing is heavy on branding and metaphor (sourdough starter, 'scars') which may obscure the practical mechanics for a skimming reader. It's a niche but topical piece for teams actively tuning their AI-assisted development workflows.",
+  "authors": [],
+  "reactions": 18,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ibrvbdwd4sy75u987sx.jpg"
+}

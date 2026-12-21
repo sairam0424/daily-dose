@@ -1,0 +1,23 @@
+{
+  "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.29444",
+  "date": "2026-12-21",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "interest_score": 6,
+  "why_read": "A training-free caching technique to speed up expensive video generation models on edge hardware, with real efficiency numbers on actual devices.",
+  "analysis": "Video world models (used for simulation or generation) require many expensive neural network evaluations per output, and caching some of those evaluations introduces errors that compound over time. This paper proposes a controller that predicts outputs from recent 'anchor' evaluations and only recomputes fully when it detects its predictions have become unreliable, without needing retraining. Tested across several model families and hardware including a Jetson edge device, it reports speedups of 2.4-3.8x with lower energy use and quality close to the uncached baseline. This is a meaningful practical contribution for anyone trying to deploy generative video models on constrained hardware.",
+  "authors": [
+    "Umair Nawaz",
+    "Ufaq Khan",
+    "Abdelrahman M. Shaker",
+    "Muhammad Haris Khan",
+    "Salman Khan",
+    "Fahad Shahbaz Khan"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

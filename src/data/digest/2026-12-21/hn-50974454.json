@@ -1,0 +1,17 @@
+{
+  "title": "TypeScript's new Content Mapper API is a big deal",
+  "source": "hn",
+  "url": "https://colinhacks.com/essays/typescript-content-mappers",
+  "date": "2026-12-21",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A concrete new TypeScript API that could meaningfully change how developers map and transform types in large codebases.",
+  "analysis": "This refers to a new 'Content Mapper API' being added to TypeScript, which likely allows more ergonomic or type-safe way to transform types/structures programmatically. Without the full article it's hard to assess exact mechanics, but changes to TypeScript's type system tooling are often technically substantial and affect many developers' daily workflows. The framing as 'a big deal' suggests real community interest in understanding a meaningful language feature change. Worth reading for TypeScript users who care about advanced typing features.",
+  "authors": [
+    "colinmcd"
+  ],
+  "hn_id": 50974454,
+  "points": 532,
+  "image_url": "https://colinhacks.com/content-mappers/prism.png",
+  "favicon_url": "https://colinhacks.com/android-icon-192x192.png"
+}

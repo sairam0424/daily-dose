@@ -1,0 +1,16 @@
+{
+  "title": "walidboulanouar/freefall",
+  "source": "github",
+  "url": "https://github.com/walidboulanouar/freefall",
+  "date": "2026-12-21",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 4,
+  "why_read": "An open-source voice and screen control agent for macOS, interesting as a practical project but light on novel technical substance from the description alone.",
+  "analysis": "This project appears to be an open-source clone of a proprietary voice-and-screen-control agent, letting users control their Mac with voice commands and have the agent see and interact with the screen. The described engagement numbers are implausibly high for what reads like a new or niche project, which should be taken with skepticism. Technically, building reliable screen-understanding agents that work across arbitrary apps is hard, but the description gives no detail on how accuracy, latency, or safety are handled. Worth a look for people interested in desktop automation agents, but the write-up alone doesn't reveal much engineering depth.",
+  "authors": [],
+  "stars": 36098,
+  "image_url": "https://opengraph.githubassets.com/7b93a1ed066278034d7edf16f112c5b6ca763d87d63067d36ce8f78f5b745519/walidboulanouar/freefall",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

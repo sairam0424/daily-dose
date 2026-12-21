@@ -1,0 +1,17 @@
+{
+  "title": "Block Anthropic traffic from your websites",
+  "source": "hn",
+  "url": "https://github.com/LEXUGE/robotic",
+  "date": "2026-12-21",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "Practical guide on blocking AI crawler traffic, relevant to the ongoing friction between content owners and AI companies scraping the web.",
+  "analysis": "This post likely documents concrete methods (robots.txt rules, firewall configs, user-agent blocking) for preventing Anthropic's crawlers from accessing a website. It reflects a broader and growing conflict between website operators and AI companies over scraping for model training or retrieval. The technical content is probably fairly simple (IP ranges, headers, user-agent strings) but useful for anyone managing site infrastructure who wants to control bot access. The large engagement suggests strong community interest in the policy debate as much as the technical how-to.",
+  "authors": [
+    "ashbreaker"
+  ],
+  "hn_id": 50976255,
+  "points": 1365,
+  "image_url": "https://opengraph.githubassets.com/d0b10d20ce2daf6895d060ab7c8d7d36501c876fe1681a00d1be2e278241367e/LEXUGE/robotic",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

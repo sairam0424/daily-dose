@@ -1,0 +1,19 @@
+{
+  "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.29435",
+  "date": "2026-12-21",
+  "tags": [
+    "cs.CV",
+    "cs.LG"
+  ],
+  "interest_score": 5,
+  "why_read": "A technical but narrow contribution to modeling bit-level dependencies in discretized visual tokens, useful mainly for specialists in neural image tokenization.",
+  "analysis": "Visual tokenizers often represent image patches as sequences of bits, and this paper addresses the problem that treating those bits as independent probabilities underestimates how likely common combinations actually are. The proposed method, WalshDeg2, reweights an independent-bit model using a mathematical tool (Walsh transforms) to better capture pairwise bit correlations while remaining cheap to compute and sample from. Results show it recovers a meaningful fraction of the quality gap versus full bit-by-bit modeling, and enables faster image generation than diffusion baselines at a small quality cost. This is a fairly niche but technically interesting idea for people working on efficient discrete visual token models.",
+  "authors": [
+    "Zehao Chen",
+    "Guojun Liu"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

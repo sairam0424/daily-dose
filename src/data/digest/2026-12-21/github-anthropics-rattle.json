@@ -1,0 +1,16 @@
+{
+  "title": "anthropics/rattle",
+  "source": "github",
+  "url": "https://github.com/anthropics/rattle",
+  "date": "2026-12-21",
+  "tags": [
+    "Rust"
+  ],
+  "interest_score": 3,
+  "why_read": "Minimal information is given about this repository beyond name, stars, forks and language, making it hard to assess genuine technical merit.",
+  "analysis": "No description is provided for this repository, so its actual purpose, architecture, or technical contribution cannot be evaluated from the given data. The high star and fork counts suggest some popularity or visibility, possibly due to being associated with Anthropic, but that alone isn't evidence of technical substance. Without a description, title, or abstract, this entry offers essentially no basis for a reader to decide whether it's worth their time.",
+  "authors": [],
+  "stars": 25665,
+  "image_url": "https://opengraph.githubassets.com/0bbe807d3457b16ba4496c3d3221097f65e552f7d03a3f8ac41a95f59356fc55/anthropics/rattle",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

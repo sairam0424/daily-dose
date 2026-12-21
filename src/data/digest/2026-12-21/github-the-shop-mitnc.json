@@ -1,0 +1,14 @@
+{
+  "title": "the-shop/mitnc",
+  "source": "github",
+  "url": "https://github.com/the-shop/mitnc",
+  "date": "2026-12-21",
+  "tags": [],
+  "interest_score": 3,
+  "why_read": "A novelty software license that singles out one company by name, more of a cultural/political statement than a technical contribution.",
+  "analysis": "This is a modified MIT license that carves out an exception specifically excluding Anthropic, PBC from using the software, reflecting friction in the developer community over AI companies and data/training practices. From a technical standpoint it has essentially no engineering content, it's a legal/social artifact rather than code or a tool. Its popularity (high stars/forks for a license file) says more about community sentiment and meme virality than about any real technical interest. It may be worth noting as a cultural signal in the AI/open-source debate but doesn't belong in a technical digest for its substance.",
+  "authors": [],
+  "stars": 12135,
+  "image_url": "https://opengraph.githubassets.com/151659afef35cbba9984de8f859dd40fb9fb6a9b0c124c688cc230b5028d3591/the-shop/mitnc",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

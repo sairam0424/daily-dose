@@ -1,0 +1,19 @@
+{
+  "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
+  "source": "devto",
+  "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+  "date": "2026-12-21",
+  "tags": [
+    "ai",
+    "productivity",
+    "programming",
+    "opensource"
+  ],
+  "interest_score": 4,
+  "why_read": "A simple VS Code extension that manually bridges chatbot output to file edits via clipboard, interesting as a low-tech workaround but not a major technical advance.",
+  "analysis": "ReptClip is described as a clipboard-based bridge letting any chatbot interface read and modify project files without needing API keys or a dedicated agent framework, by having the user manually copy and paste context and code blocks. The described update adds configurable 'laziness' modes that change how much context the chatbot gathers before writing, trading more back-and-forth rounds for more careful editing versus fewer rounds with riskier guesses. It's a pragmatic, no-frills alternative to AI coding agent frameworks for people who don't want API costs or more complex tooling. The technical contribution is modest, since it's essentially a manual integration workflow rather than a novel automation or reasoning technique.",
+  "authors": [],
+  "reactions": 74,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy43m55rwnqq91zjvtrft.jpg"
+}

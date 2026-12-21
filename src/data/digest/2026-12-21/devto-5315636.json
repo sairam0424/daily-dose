@@ -1,0 +1,19 @@
+{
+  "title": "To Ship or Not to Ship... Not Quite",
+  "source": "devto",
+  "url": "https://dev.to/earlgreyhot1701d/to-ship-or-not-to-ship-not-quite-g34",
+  "date": "2026-12-21",
+  "tags": [
+    "ai",
+    "showdev",
+    "buildinpublic",
+    "antigravity"
+  ],
+  "interest_score": 3,
+  "why_read": "A personal hackathon build log about a receipt-tracking app, light on deep technical detail but offers a candid look at rapid prototyping tradeoffs.",
+  "analysis": "This post describes building a receipt and return-deadline tracker during a one-week hackathon, using an AI service to extract receipt data and a web search API to find store return policies. The bulk of the writeup focuses on the personal experience of deciding when to stop adding features rather than on specific engineering challenges or architecture. It may be mildly interesting to readers curious about rapid AI-assisted prototyping workflows, but it doesn't offer much generalizable technical insight. The technical stack described is fairly standard (receipt OCR plus LLM web search) without notable novelty.",
+  "authors": [],
+  "reactions": 41,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhk7q33b92bujnt4csvyt.gif"
+}
