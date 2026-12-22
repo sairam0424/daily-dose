@@ -1,0 +1,16 @@
+{
+  "title": "Opus 5.6 can't write a tokenizer",
+  "source": "hn",
+  "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+  "date": "2026-12-22",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "A concrete failure case study of a flagship LLM on a nontrivial coding task is useful for calibrating expectations of current model capability.",
+  "analysis": "The post describes a specific attempt to have Opus 5.6 write a tokenizer, apparently exposing limitations in reasoning about low-level parsing logic. This kind of qualitative capability probe is useful for engineers deciding how much to trust LLM-generated code for infrastructure-level tasks. The value depends on the rigor of the example, but tokenizer-writing is a good stress test since it requires precise edge-case handling. The high comment count suggests active debate about the model's real capabilities versus marketing claims.",
+  "authors": [
+    "ubutler"
+  ],
+  "hn_id": 50999227,
+  "points": 868,
+  "favicon_url": "https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/cd02a42d9-Vq_H3mgS.svg"
+}

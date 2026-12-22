@@ -1,0 +1,16 @@
+{
+  "title": "anthropics/rattle",
+  "source": "github",
+  "url": "https://github.com/anthropics/rattle",
+  "date": "2026-12-22",
+  "tags": [
+    "Rust"
+  ],
+  "interest_score": 8,
+  "why_read": "A new systems programming language from Anthropic that embeds formal verification of function contracts directly into the build process is a genuinely novel and technically rich idea worth engineers' attention.",
+  "analysis": "Rattle appears to be a Rust-like language where functions declare preconditions and postconditions that are mechanically checked by an accompanying proof assistant called AnTT, eliminating the need for manual runtime bounds checks in many cases. The verification covers the path from compiler intermediate representation down to the machine code, which is a meaningful but partial guarantee since it does not cover translation from source code to that intermediate form. This connects to a real and growing concern about verifying AI-generated code at scale, since formal proofs can be checked mechanically faster than humans can review code. The high star count and heavy engagement (including a controversial code-deletion PR referenced elsewhere) suggest this launch has sparked real debate in the community about how it was released.",
+  "authors": [],
+  "stars": 29903,
+  "image_url": "https://opengraph.githubassets.com/54cdfea816690ef54ebd5364cbc1ae25cd3caf40be0374f74e560757c14d36f4/anthropics/rattle",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

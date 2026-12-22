@@ -1,0 +1,17 @@
+{
+  "title": "OpenAI Voyager",
+  "source": "hn",
+  "url": "https://openai.com/index/voyager/",
+  "date": "2026-12-22",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "A named release from OpenAI tends to carry real technical content worth checking, assuming it is not merely a marketing teaser.",
+  "analysis": "Voyager appears to be a new OpenAI project or model, judging by the naming convention and high comment count. Without further detail it's unclear whether this is a research paper, product launch, or agent framework, but OpenAI releases usually include technical reports worth skimming. The large number of comments relative to points suggests a contentious or debate-heavy discussion thread.",
+  "authors": [
+    "thm"
+  ],
+  "hn_id": 50990681,
+  "points": 552,
+  "image_url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+  "favicon_url": "https://openai.com/favicon.ico?favicon.1ui9v3a-0dgo4.ico"
+}

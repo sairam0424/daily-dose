@@ -1,0 +1,17 @@
+{
+  "title": "Pi Roam",
+  "source": "hn",
+  "url": "https://pi.dev/roam",
+  "date": "2026-12-22",
+  "tags": [],
+  "interest_score": 4,
+  "why_read": "Likely a product announcement or device post, interesting if it is a novel hardware project but without more detail the title alone gives little technical substance.",
+  "analysis": "The title and limited context don't specify what 'Pi Roam' actually is, though it could relate to Raspberry Pi based roaming/mobile hardware given naming conventions in similar projects. Without an abstract or description, it's hard to assess real technical depth. The high engagement suggests it struck a chord with the HN audience, but engagement alone doesn't indicate substance.",
+  "authors": [
+    "warthog"
+  ],
+  "hn_id": 50993391,
+  "points": 714,
+  "image_url": "https://pi.dev/social.png",
+  "favicon_url": "https://pi.dev/favicon.svg?v=6ab1640c-8303-46c2-bdd3-fcd4af57c06f"
+}

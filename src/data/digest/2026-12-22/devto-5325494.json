@@ -1,0 +1,19 @@
+{
+  "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
+  "source": "devto",
+  "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+  "date": "2026-12-22",
+  "tags": [
+    "ai",
+    "webdev",
+    "programming",
+    "opensource"
+  ],
+  "interest_score": 5,
+  "why_read": "A commentary piece on the viral backlash to Anthropic's Rattle language launch, offering context on the community reaction rather than new technical insight itself.",
+  "analysis": "The article summarizes the controversy around Rattle, a new Anthropic language that embeds compiler-checked preconditions and postconditions ('requires'/'ensures') to eliminate certain runtime bugs like out-of-bounds access. It highlights that the proofs only cover the path from the compiler's intermediate representation to machine code, not the translation from the original source to that intermediate form, which is a real and important caveat about the scope of the guarantees. The focus of the piece seems to be more about the controversial release process, exemplified by a record-breaking GitHub pull request that deleted the entire codebase, than deep technical analysis. Useful as context for the other Rattle-related items in this digest, but secondary to reading the actual repository.",
+  "authors": [],
+  "reactions": 29,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0o0bk1iaxyowwo9umkln.png"
+}

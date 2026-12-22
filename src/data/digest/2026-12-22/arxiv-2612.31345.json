@@ -1,0 +1,22 @@
+{
+  "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.31345",
+  "date": "2026-12-22",
+  "tags": [
+    "cs.RO",
+    "cs.AI"
+  ],
+  "interest_score": 6,
+  "why_read": "A practical robotics paper on training open-source vision-language-based robot agents that learn from their own mistakes, relevant to roboticists working on manipulation and imitation learning.",
+  "analysis": "AuroRUA is an open-source system for training robots to perform manipulation tasks using vision-language models, aiming to match the performance of proprietary systems. Its key idea, reflective fine-tuning, has the robot learn from its own failed attempts by resuming exploration specifically from the point of failure rather than restarting from scratch, guided by feedback from a separate 'audit' model. It shows strong results transferring from simulation to real robot arms on unseen objects and tasks, and claims large speed improvements over prior methods. This is a meaningful applied contribution for the embodied AI and robot learning community, less relevant to software engineers outside robotics.",
+  "authors": [
+    "Rui Li",
+    "Zexin He",
+    "Chengkai Jin",
+    "Zhi Hou",
+    "Xingang Pan"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

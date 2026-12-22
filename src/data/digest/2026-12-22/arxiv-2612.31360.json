@@ -1,0 +1,21 @@
+{
+  "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.31360",
+  "date": "2026-12-22",
+  "tags": [
+    "cs.CV",
+    "cs.LG"
+  ],
+  "interest_score": 5,
+  "why_read": "A solid incremental computer vision paper on filling in missing image regions using multiple reference photos, relevant mainly to specialists in 3D reconstruction and image synthesis.",
+  "analysis": "WEAVE is a feed-forward neural network method for reconstructing missing parts of an image using other photos of the same scene taken from different angles, without needing to retrain per scene. It uses predicted camera positions and depth maps to warp reference images into the target viewpoint, keeping both a merged estimate and individual view details for the network to reconcile. The method reportedly beats prior approaches that require expensive per-scene optimization. This is a meaningful but fairly narrow advance mostly of interest to researchers in 3D vision and image completion.",
+  "authors": [
+    "Kiet A. Nguyen",
+    "Aneesh Vartakavi",
+    "Serdar Cellat",
+    "Ismini Lourentzou"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

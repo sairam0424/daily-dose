@@ -1,0 +1,16 @@
+{
+  "title": "Bndrwe/bob",
+  "source": "github",
+  "url": "https://github.com/Bndrwe/bob",
+  "date": "2026-12-22",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 6,
+  "why_read": "A tiny, dependency-free 3D rendering engine claiming large speed gains over Blender is interesting for anyone building lightweight graphics or simulation tooling for AI agents.",
+  "analysis": "Bob is described as a compact 3D modeling, lighting, and path-tracing library packaged into a single 1.11 MB file with no external dependencies, explicitly aimed at being used by AI agents rather than humans. The claimed 194x average speedup over Blender across 31 benchmark parts is a bold performance claim that would need independent verification to trust fully. If accurate, it suggests a useful, minimal rendering backend for pipelines that need fast procedural 3D generation without a heavy Blender installation. The project is interesting mainly to graphics engineers and those building agentic tool-use systems that need 3D rendering capability.",
+  "authors": [],
+  "stars": 2843,
+  "image_url": "https://opengraph.githubassets.com/3ba3c7a193f5bbcd5f6888b86da50f483762acf728843a970e56847c496d8c7d/Bndrwe/bob",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

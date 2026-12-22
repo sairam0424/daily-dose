@@ -1,0 +1,17 @@
+{
+  "title": "Optimal Sequential Calibration",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.31356",
+  "date": "2026-12-22",
+  "tags": [
+    "cs.LG"
+  ],
+  "interest_score": 6,
+  "why_read": "A rigorous theoretical result pinning down tight bounds on how well any algorithm can achieve calibrated probability forecasts against an adversary, of interest to theory-minded ML researchers.",
+  "analysis": "The paper nails down the best possible rate at which an online forecaster can stay well-calibrated when predicting binary outcomes, even against an adversary that adapts to its predictions. It shows a specific algorithm achieving this optimal rate using very little memory and computation, and proves that even a non-adaptive adversary can force almost the same error, meaning adaptivity doesn't help attackers much. The authors pin the exponent governing this error down to a narrow numeric range between 0.58 and 0.61. This is dense theoretical computer science, valuable mainly to specialists in online learning and calibration theory rather than general practitioners.",
+  "authors": [
+    "Georgy Noarov"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

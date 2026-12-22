@@ -1,0 +1,27 @@
+{
+  "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.31348",
+  "date": "2026-12-22",
+  "tags": [
+    "cs.LG",
+    "math.DG",
+    "q-bio.GN"
+  ],
+  "interest_score": 5,
+  "why_read": "A methods paper proposing a new mathematical technique for making dimensionality-reduction models generalize better to unseen biological conditions, relevant to computational biology researchers.",
+  "analysis": "The paper addresses a known weakness of nonlinear dimensionality reduction techniques, which often distort data in ways that make them unreliable for predicting outcomes under new, unseen conditions. Their method, called Structural Curvature Decomposition, tries to mathematically separate out these distortions so they can be controlled and used to extrapolate more accurately. They test this on gene expression datasets for cell development, differentiation, and cancer, showing improved prediction and more interpretable results than existing methods. This is a solid computational biology contribution, useful mainly to practitioners in genomics and single-cell analysis rather than general ML audiences.",
+  "authors": [
+    "Jason Z. Kim",
+    "Nicolas Perrin-Gilbert",
+    "Erkan Narmanli",
+    "Alexandre Lanau",
+    "Philippe Martin",
+    "Christopher R. Myers",
+    "Itai Cohen",
+    "Joshua J. Waterfall",
+    "James P. Sethna"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

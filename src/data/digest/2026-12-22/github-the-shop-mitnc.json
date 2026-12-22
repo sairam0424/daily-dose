@@ -1,0 +1,14 @@
+{
+  "title": "the-shop/mitnc",
+  "source": "github",
+  "url": "https://github.com/the-shop/mitnc",
+  "date": "2026-12-22",
+  "tags": [],
+  "interest_score": 3,
+  "why_read": "A joke/protest software license that singles out one company by name is more a cultural statement than a technical contribution.",
+  "analysis": "This repository defines a modified MIT license that excludes a single named company, Anthropic, from being permitted to use the licensed code. It reflects developer frustration, likely connected to the Rattle language controversy referenced elsewhere in this digest. There's no real technical substance here, just a satirical legal document, though it may be interesting as a snapshot of community sentiment.",
+  "authors": [],
+  "stars": 19789,
+  "image_url": "https://opengraph.githubassets.com/5c545c4164b02d5972f60050b44f543030714009adb79fff77f8d602425f0a9c/the-shop/mitnc",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Don't cancel your subscriptions, open-source your traces",
+  "source": "hn",
+  "url": "https://www.jonat.li/writing/share-your-traces",
+  "date": "2026-12-22",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "Touches on a real and growing tension around who owns and can learn from interaction traces generated using paid AI subscriptions, a topic with practical and ethical implications for developers.",
+  "analysis": "The title suggests an argument for publishing or sharing interaction logs ('traces') from AI tool usage rather than simply cancelling subscriptions in protest. This likely connects to debates about data ownership, transparency, and leverage against AI vendors. It's a thought-provoking angle on consumer power versus proprietary AI services, though the depth depends on whether the piece offers concrete technical guidance or is mostly opinion.",
+  "authors": [
+    "davidyli"
+  ],
+  "hn_id": 50997088,
+  "points": 671,
+  "image_url": "https://www.jonat.li/og?title=don%27t%20cancel%20your%20subscriptions%2C%20open-source%20your%20traces",
+  "favicon_url": "https://www.jonat.li/favicon-16x16.png"
+}
