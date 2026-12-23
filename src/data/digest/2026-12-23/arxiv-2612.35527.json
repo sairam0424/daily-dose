@@ -1,0 +1,23 @@
+{
+  "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.35527",
+  "date": "2026-12-23",
+  "tags": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "interest_score": 7,
+  "why_read": "A solid systems-level optimization for long-context LLM inference that delivers large measured speedups with minimal accuracy loss.",
+  "analysis": "StrideKV addresses a real bottleneck in serving large batches of long-context LLM requests: retrieving the relevant cached key-value data for each query can eat up most of the decoding time, especially as batch size grows. The authors show that nearby decoding steps tend to want nearly the same cached entries, so retrieving only every few steps on a shared schedule across the batch avoids redundant work. This yields 34-66% higher throughput on A100 GPUs at long context lengths while staying within about half a percentage point of baseline accuracy. It's a practical, well-measured optimization likely useful to anyone running production LLM inference at scale.",
+  "authors": [
+    "Bin Xiao",
+    "Yuanhao Guo",
+    "Li Yuan",
+    "Yonghong Tian",
+    "Weihao Yu"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

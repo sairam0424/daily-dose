@@ -1,0 +1,17 @@
+{
+  "title": "Bosch launches official heat pump APIs for local and remote access",
+  "source": "hn",
+  "url": "https://developer.bosch-homecomfortgroup.com/",
+  "date": "2026-12-23",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A hardware vendor opening up local and remote APIs is practically useful for home automation and smart-home interoperability work.",
+  "analysis": "Bosch is releasing official APIs letting users control heat pumps both locally and remotely instead of relying only on cloud apps or reverse-engineered protocols. This matters for engineers building home automation systems since local APIs avoid cloud dependency, latency, and privacy concerns. It's a concrete, practical move by a major hardware vendor that could set a precedent for API openness in appliances.",
+  "authors": [
+    "n03dic0de3"
+  ],
+  "hn_id": 51005157,
+  "points": 465,
+  "image_url": "https://developer.bosch-homecomfortgroup.com/og-image.png",
+  "favicon_url": "https://developer.bosch-homecomfortgroup.com/favicon.ico"
+}

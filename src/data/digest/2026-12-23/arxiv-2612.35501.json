@@ -1,0 +1,19 @@
+{
+  "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.35501",
+  "date": "2026-12-23",
+  "tags": [
+    "cs.LG"
+  ],
+  "interest_score": 6,
+  "why_read": "A mechanistic interpretability method that turns internal transformer activity into readable logical rules, interesting for researchers studying model internals.",
+  "analysis": "The paper represents a transformer's internal computation, meaning which attention heads and neurons fire and how they interact, as a graph for a given input, then trains a graph neural network to classify behavior from this graph alone without seeing the original text. It further extracts recurring subgraph patterns and converts them into human-readable logical rules describing what drives certain model behaviors. This is a step toward more transparent interpretability tools, though the techniques are tested on a limited set of datasets and backbones, so generality is unproven. It will mainly interest people working directly on interpretability rather than general practitioners.",
+  "authors": [
+    "Homaira Huda Shomee",
+    "Dong Cao",
+    "Sourav Medya"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

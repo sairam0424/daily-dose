@@ -1,0 +1,17 @@
+{
+  "title": "Linux on Apple Silicon M1-M6",
+  "source": "hn",
+  "url": "https://aurorasilicon.org/",
+  "date": "2026-12-23",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "Running Linux on Apple's custom chips is a genuinely hard reverse-engineering effort with real low-level systems content.",
+  "analysis": "This tracks the Asahi Linux-adjacent effort to support Apple Silicon across generations, which requires reverse engineering undocumented GPU drivers, power management, and boot chains. Each new chip generation changes details like memory controllers or peripheral interfaces, so this is an ongoing cat-and-mouse engineering project. The high comment count suggests detailed technical discussion of driver status and hardware quirks, useful for anyone interested in OS internals or hardware bring-up.",
+  "authors": [
+    "jgoyvaerts"
+  ],
+  "hn_id": 51006486,
+  "points": 737,
+  "image_url": "https://aurorasilicon.org/og-image.png",
+  "favicon_url": "https://aurorasilicon.org/favicon.svg"
+}

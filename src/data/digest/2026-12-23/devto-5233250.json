@@ -1,0 +1,17 @@
+{
+  "title": "Why Are We Rewriting Everything in Rust?",
+  "source": "devto",
+  "url": "https://dev.to/necoz/why-are-we-rewriting-everything-in-rust-2g72",
+  "date": "2026-12-23",
+  "tags": [
+    "rust",
+    "development"
+  ],
+  "interest_score": 5,
+  "why_read": "A surface-level trend piece listing companies rewriting software in Rust, interesting as a pulse-check but lacking deep technical analysis.",
+  "analysis": "The article lists numerous companies, including Discord, GitHub, Anthropic, OpenAI, Microsoft, Google, and Amazon, that have moved or are moving components to Rust, and asks whether this is purely about performance. It references Discord's well-known 2020 Go-to-Rust migration blog post as a case study but the excerpt doesn't yet go deep into technical tradeoffs. This reads more as a trend-spotting listicle than rigorous analysis, useful for awareness but not for deep technical learning.",
+  "authors": [],
+  "reactions": 57,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F63krapasjkz51b2hdsx2.png"
+}

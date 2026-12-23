@@ -1,0 +1,25 @@
+{
+  "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.35528",
+  "date": "2026-12-23",
+  "tags": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "interest_score": 7,
+  "why_read": "A clever approach to giving generative world models persistent spatial memory, relevant to anyone working on video generation or simulated environments.",
+  "analysis": "Atlas tackles a real limitation of current video-generating 'world models': they forget what a location looked like once the camera moves away and comes back. The fix is to have the model generate its own top-down map alongside the first-person view, and tie memory storage to map locations rather than to time, so revisiting a spot retrieves the right memory instead of a stale or newly hallucinated one. Tested on Minecraft villages, it dramatically improves consistency, correctly recalling a previously seen character 77% of the time versus 21% or less for baselines. This is a meaningful technical contribution for building more coherent interactive generated environments like game worlds or simulators.",
+  "authors": [
+    "Alexander Pondaven",
+    "Jenny Seidenschwarz",
+    "Sirish Srinivasan",
+    "Philip Torr",
+    "Jeffrey Hawke",
+    "Fabio Pizzati",
+    "Jesse Allardice"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

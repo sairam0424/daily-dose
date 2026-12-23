@@ -1,0 +1,18 @@
+{
+  "title": "The worst advice juniors get is \"just build something\"",
+  "source": "devto",
+  "url": "https://dev.to/maame-codes/the-worst-advice-juniors-get-is-just-build-something-465m",
+  "date": "2026-12-23",
+  "tags": [
+    "discuss",
+    "beginners",
+    "career"
+  ],
+  "interest_score": 5,
+  "why_read": "A reasonable, if familiar, career-advice piece about the limits of portfolio-building advice for junior developers.",
+  "analysis": "The article argues that telling juniors to 'just build something' is vague and leads to piles of abandoned tutorial projects that no longer impress employers. Its actual advice is to maintain one real, live project long-term because ongoing maintenance teaches skills like deployment, DNS, and debugging that disposable tutorials don't. This is solid, if not particularly original, career guidance rather than a technical deep dive, useful mainly for newer engineers.",
+  "authors": [],
+  "reactions": 89,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgk60w4qhspnv8tm289o1.jpeg"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "the-shop/mitnc",
+  "source": "github",
+  "url": "https://github.com/the-shop/mitnc",
+  "date": "2026-12-23",
+  "tags": [],
+  "interest_score": 2,
+  "why_read": "This is a satirical license variant rather than a technical tool, more of a community statement than something engineers need to read.",
+  "analysis": "MITNC is a joke/protest license that modifies the standard MIT license to explicitly exclude Anthropic from using the code, reflecting developer frustration with AI companies training on open-source code. It has no real legal teeth beyond typical open-source licensing mechanics and is unlikely to be enforceable or widely adopted in serious projects. It's culturally interesting as a signal of community sentiment but has little real technical content.",
+  "authors": [],
+  "stars": 22039,
+  "image_url": "https://opengraph.githubassets.com/c225b99b46a6d34bce277189cfff15d5300595a8f5586b704be14c9a1b6f73ea/the-shop/mitnc",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

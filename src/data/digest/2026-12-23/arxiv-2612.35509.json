@@ -1,0 +1,18 @@
+{
+  "title": "Signals and Limits of Black-Box Text Watermark Detection",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.35509",
+  "date": "2026-12-23",
+  "tags": [
+    "cs.CL",
+    "cs.CR"
+  ],
+  "interest_score": 8,
+  "why_read": "A rigorous and important debunking of a popular method for detecting AI text watermarks, directly relevant to anyone relying on watermark claims.",
+  "analysis": "Text watermarking schemes bias which words a language model picks so that generated text can later be identified, and this paper tests a widely used black-box detection method called SRI that infers a watermark by asking models to fill in a fruit after specific digit sequences. The authors show SRI's statistical threshold can completely miss real watermarks, demonstrating this on Google's SynthID and also finding false positives on unwatermarked models due to unrelated quirks in how models prefer certain words. They further ran the test against commercial systems like Gemini and Claude and got results that contradicted the companies' own announcements about when watermarking was turned on. This is a careful, concrete caution against trusting current black-box watermark detection claims, which matters for content provenance and AI safety efforts.",
+  "authors": [
+    "Haonan Huang"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

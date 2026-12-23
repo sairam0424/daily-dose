@@ -1,0 +1,25 @@
+{
+  "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.35519",
+  "date": "2026-12-23",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ],
+  "interest_score": 6,
+  "why_read": "An interesting but fairly niche architectural proposal for making looped transformers scale better, useful mainly to LLM architecture researchers.",
+  "analysis": "Looped transformers reuse the same layers multiple times to effectively increase depth without adding parameters, but previous attempts hit diminishing returns and growing latency. OmegaLoop proposes training tricks, including residual connections across loops and randomizing how many loops are used during training, so that extra loops reliably help accuracy without costing too much speed. It also reuses intermediate states to speed up decoding through a form of speculative decoding across loop depths. The results are demonstrated on a modest-size mixture-of-experts model, so it's a promising but not yet proven-at-scale research direction.",
+  "authors": [
+    "Jingbo Zhou",
+    "Huan Ma",
+    "Xinjiang Lu",
+    "Yihao Lv",
+    "Zhenghai Chen",
+    "Peixu Wang",
+    "Hua Wu",
+    "Haifeng Wang"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}
