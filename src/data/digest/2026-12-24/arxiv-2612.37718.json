@@ -1,0 +1,22 @@
+{
+  "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.37718",
+  "date": "2026-12-24",
+  "tags": [
+    "stat.ML",
+    "cs.LG",
+    "stat.AP",
+    "stat.ME",
+    "stat.OT"
+  ],
+  "interest_score": 3,
+  "why_read": "A technically dense biostatistics method for aligning disease timelines in longitudinal studies, of narrow interest outside clinical/statistical research.",
+  "analysis": "DReg proposes a statistical method to correct for the fact that longitudinal medical studies often don't know a patient's true 'origin time' for disease progression, such as exact infection or onset date, leading to systematic errors in risk prediction. It introduces a way to calibrate an estimated biological age using biomarker history patterns matched against population templates, with theoretical guarantees and simulation results showing improvement over existing landmarking methods. This is solid applied statistics work validated on a real AIDS cohort study, but it's a specialized biostatistics contribution far outside typical software engineering concerns. Readers would need a background in survival analysis or longitudinal biostatistics to get value from it.",
+  "authors": [
+    "Mehrdad Mohammadi",
+    "Douglas G. Simpson"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

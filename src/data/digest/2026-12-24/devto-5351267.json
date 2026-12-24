@@ -1,0 +1,18 @@
+{
+  "title": "I Built an Agentic Video Editor Without Reading the Code",
+  "source": "devto",
+  "url": "https://dev.to/nickytonline/i-built-an-agentic-video-editor-without-reading-the-code-47l6",
+  "date": "2026-12-24",
+  "tags": [
+    "openclawchallenge",
+    "openclaw",
+    "openshell"
+  ],
+  "interest_score": 4,
+  "why_read": "A demo of a local-first video editor with an embedded AI agent that can be driven via terminal commands, interesting mainly as an example of agent-tool integration rather than deep technical innovation.",
+  "analysis": "Clawcut is a desktop video editor with built-in AI agent support that lets users assemble clips, music, and captions through natural-language instruction via a terminal-driven MCP (model context protocol) interface. The interesting technical angle is its permission system, showing live logs of the agent being denied network/file access until explicitly scoped, demonstrating sandboxing for agent tool use. It's largely a hackathon-style submission showcasing agent integration patterns rather than a rigorously engineered product. Useful as a case study in building guardrails around agentic tools that touch real user data and files.",
+  "authors": [],
+  "reactions": 6,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff9z4xab6fncoye1z397u.png"
+}

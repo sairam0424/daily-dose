@@ -1,0 +1,16 @@
+{
+  "title": "Bndrwe/bob",
+  "source": "github",
+  "url": "https://github.com/Bndrwe/bob",
+  "date": "2026-12-24",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 6,
+  "why_read": "A compact, dependency-free 3D rendering engine aimed specifically at AI agent use cases, interesting for its minimalism and novel target audience.",
+  "analysis": "Bob is a lightweight 3D modeling, lighting, and rendering engine packed into a single 1.16 MB file with zero external dependencies, explicitly designed to be usable by AI agents rather than human artists. The appeal is architectural: a small, self-contained engine is easier for an LLM-driven agent to call, reason about, and generate scenes with programmatically, compared to heavyweight tools like Blender. This fits a growing trend of building simplified, agent-friendly versions of traditionally complex creative software. It's a niche but technically interesting engineering exercise in minimalism and tool design for automated use.",
+  "authors": [],
+  "stars": 3501,
+  "image_url": "https://opengraph.githubassets.com/9758a55afdb2a61b7de7156d0574e27f4868054080af268b6eb5db8f49e589b6/Bndrwe/bob",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

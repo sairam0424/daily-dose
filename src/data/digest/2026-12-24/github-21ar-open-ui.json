@@ -1,0 +1,16 @@
+{
+  "title": "21ar/open-ui",
+  "source": "github",
+  "url": "https://github.com/21ar/open-ui",
+  "date": "2026-12-24",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 4,
+  "why_read": "A curated reference collection of UI interaction patterns, useful as a design resource but not a technical tool or research contribution.",
+  "analysis": "This is a curated library of real-world UI interaction examples, motion patterns, and design guides intended as a reference for designers and developers building interfaces. Being Python-tagged is odd for what sounds like a mostly documentation and design-asset repository, suggesting the 'primary language' metric may reflect tooling scripts rather than core content. Its value lies in inspiration and pattern cataloging rather than any novel engineering technique. It's a handy bookmark-type resource more than something that teaches a new technical concept.",
+  "authors": [],
+  "stars": 3623,
+  "image_url": "https://opengraph.githubassets.com/87a3fccae45c37455a877be4095cc2a232accc9cf74d4a8accdbf0372490984e/21ar/open-ui",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

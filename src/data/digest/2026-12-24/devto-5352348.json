@@ -1,0 +1,19 @@
+{
+  "title": "CloudWatch now speaks OpenTelemetry. You might not need that Collector",
+  "source": "devto",
+  "url": "https://dev.to/ndcodes/cloudwatch-now-speaks-opentelemetry-you-might-not-need-that-collector-d6i",
+  "date": "2026-12-24",
+  "tags": [
+    "aws",
+    "devops",
+    "discuss",
+    "monitoring"
+  ],
+  "interest_score": 6,
+  "why_read": "A concise, practical explainer on AWS CloudWatch's new native OpenTelemetry export, useful for engineers maintaining observability pipelines on AWS.",
+  "analysis": "AWS now lets CloudWatch Logs subscription filters send logs and traces directly to OpenTelemetry-compatible endpoints over HTTP, converting non-OTLP formatted logs automatically and tagging them with their source log group. This potentially removes the need to run and maintain a separate OpenTelemetry Collector instance purely for forwarding CloudWatch data, which is a real operational cost for teams. The article appropriately flags an important caveat: the announcement doesn't address sampling or stripping sensitive fields, both of which a self-managed Collector often handles today. This is a practical, actionable piece of infrastructure news for anyone running observability pipelines on AWS.",
+  "authors": [],
+  "reactions": 23,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3w5xa65lb95ouqkjbej0.png"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.37735",
+  "date": "2026-12-24",
+  "tags": [
+    "cs.CV",
+    "cs.AI",
+    "cs.CY"
+  ],
+  "interest_score": 5,
+  "why_read": "A thorough empirical bias audit of text-to-image models relevant to anyone deploying generative image tools in sensitive contexts like advertising or education.",
+  "analysis": "This paper systematically measures gender, age, and racial bias across four text-to-image models using 84,000 generated images tied to 420 occupation prompts, then tests mitigation strategies. It finds strong baseline male overrepresentation and shows that simple prompt-based interventions can substantially shift gender balance, though contextual framing like religion-based prompts still skews results. The work is a careful empirical audit rather than a new modeling technique, useful mainly to practitioners and policy-focused researchers concerned with fairness in generative AI deployment. It's solid applied fairness research but not something most engineers need for day-to-day technical work.",
+  "authors": [
+    "Adnan Faisal",
+    "Shiti Chowdhury",
+    "Ajwad Abrar"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.37744",
+  "date": "2026-12-24",
+  "tags": [
+    "cs.LG",
+    "cs.CV"
+  ],
+  "interest_score": 7,
+  "why_read": "A solid systems/ML paper addressing a real deployment problem — serving one large mixture-of-experts model across multiple memory budgets without retraining from scratch.",
+  "analysis": "Nested-MoE tackles a practical deployment challenge: mixture-of-experts models only use a few experts per input but must still keep every expert loaded in memory, so a single checkpoint can't flexibly fit different hardware memory limits. The authors propose a two-stage method that reorders and prunes whole experts carefully, then uses a verification-gated distillation process so smaller models learn from a teacher without corrupting correct behavior at smaller sizes. They report strong empirical results, such as retaining over 97% of teacher accuracy while using roughly half the memory on large models like Qwen and DeepSeek variants. This matters for anyone trying to deploy huge MoE models across diverse hardware without maintaining many separate checkpoints.",
+  "authors": [
+    "Chongjun Tu",
+    "Wei Cheng",
+    "Peng Ye",
+    "Yicheng Rong",
+    "Gang Yu",
+    "Difan Zou",
+    "Tao Chen"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.37731",
+  "date": "2026-12-24",
+  "tags": [
+    "cs.PL",
+    "cs.AI",
+    "cs.CR",
+    "cs.SE"
+  ],
+  "interest_score": 8,
+  "why_read": "A genuinely interesting systems paper on using LLM agents efficiently to find real compiler bugs, with concrete cost numbers and actual bugs fixed in GCC, LLVM, and other compilers.",
+  "analysis": "FARM addresses a real engineering tradeoff in using LLM agents for compiler fuzzing: simply adding more cheap CPU compute increases candidate bug reports but actually lowers the rate of valid distinct bugs found. The authors build a scheduling framework that balances expensive LLM reasoning against cheap but noisy CPU-based validation, using techniques like Thompson sampling and deduplication to use resources efficiently. The practical payoff is impressive: hundreds of real compiler bugs reported and confirmed across GCC, LLVM, Solidity compilers, and even the formally verified CompCert compiler, at roughly a fifth of the cost of a naive agent approach. This is a rare case of an LLM-agent paper with hard, verifiable, real-world impact rather than just benchmark numbers.",
+  "authors": [
+    "Zhiyang Chen",
+    "Fan Long",
+    "Zhendong Su"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

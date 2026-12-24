@@ -1,0 +1,22 @@
+{
+  "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.37726",
+  "date": "2026-12-24",
+  "tags": [
+    "cs.AI",
+    "cs.CL"
+  ],
+  "interest_score": 7,
+  "why_read": "A clever and slightly unsettling meta-study showing LLMs may already be steering what statistical techniques researchers choose to use in their papers.",
+  "analysis": "This paper mines 100,000 ICLR paper submissions over a decade to track which statistical and methodological tools researchers use and when those tools suddenly spike in popularity. The surprising finding is that in 2027 a chunk of newly popular tools, including an old statistical correction technique, can't be traced back to any recent paper that popularized them, suggesting LLMs are recommending them directly to researchers. This implies large language models are already shaping not just writing style but substantive methodological choices in published science. It's a thought-provoking piece of science-of-science research relevant to anyone concerned about how AI assistance might be quietly altering research norms.",
+  "authors": [
+    "Mona Schirmer",
+    "Edward Eichhorn",
+    "Metod Jazbec",
+    "Eric Nalisnick",
+    "Michael Muthukrishna"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "khanhduytran0/3uFPSync",
+  "source": "github",
+  "url": "https://github.com/khanhduytran0/3uFPSync",
+  "date": "2026-12-24",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 3,
+  "why_read": "A script for bypassing Apple's app signing/licensing restrictions via leaked or reused FairPlay credentials, which sits in a legal and ethical gray zone.",
+  "analysis": "This tool automates installing FairPlay DRM credentials from the jailbreak-community tool 3uTools onto iOS devices to enable 'permasigning' of apps that have been delisted from the App Store. Technically it's interesting as a demonstration of how Apple's app signing and DRM credential systems can be manipulated, but it mainly serves app piracy and circumvention use cases. The high star/fork count reflects interest from the jailbreaking and sideloading community rather than mainstream software engineering practice. It's borderline from a legality and terms-of-service standpoint, though not something warranting outright exclusion as it's a known documented technique in the jailbreak community rather than malware.",
+  "authors": [],
+  "stars": 2089,
+  "image_url": "https://opengraph.githubassets.com/72fdbb74e4bfa8acdb705558085359c60fc06911db5caee2b76149c6fafeb876/khanhduytran0/3uFPSync",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

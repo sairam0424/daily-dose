@@ -1,0 +1,19 @@
+{
+  "title": "How to Stop Proving the Wrong Bug Theory",
+  "source": "devto",
+  "url": "https://dev.to/kate_astrid/how-to-stop-proving-the-wrong-bug-theory-5ai0",
+  "date": "2026-12-24",
+  "tags": [
+    "discuss",
+    "programming",
+    "productivity",
+    "career"
+  ],
+  "interest_score": 7,
+  "why_read": "A practical, well-grounded piece on confirmation bias in debugging, using the classic Wason 2-4-6 experiment to explain why teams chase wrong bug theories.",
+  "analysis": "This article explains confirmation bias in incident response and debugging by referencing Peter Wason's famous 1960 '2, 4, 6' experiment, where people fixated on testing cases that confirmed their first guess rather than ones that could disprove it. It draws a direct parallel to how engineering teams often gather 'evidence' that fits an existing theory about a bug rather than actively trying to falsify it, leading to incomplete fixes. The piece is light on technical depth but solid on cognitive-science grounding, offering a useful mental model for improving incident investigation practices. It's a good reminder piece rather than a deep technical tutorial, but genuinely useful for engineering culture and process improvement.",
+  "authors": [],
+  "reactions": 9,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx2o1ccj8fwtn6xa9ap5e.png"
+}

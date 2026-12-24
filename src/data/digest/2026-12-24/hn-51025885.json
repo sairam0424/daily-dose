@@ -1,0 +1,16 @@
+{
+  "title": "Shellvetica",
+  "source": "hn",
+  "url": "https://eieio.games/shellvetica/",
+  "date": "2026-12-24",
+  "tags": [],
+  "interest_score": 5,
+  "why_read": "A niche tool (apparently a shell-script syntax highlighter/formatter) that got high engagement, but without more context it's hard to judge its real technical depth.",
+  "analysis": "Shellvetica appears to be a shell-scripting related tool that gained significant HN traction, likely a formatter or styling tool for shell scripts (the name suggests a Helvetica-style clean rendering of shell output or code). Without a description or abstract, it's unclear exactly what technical problem it solves or how it's implemented. High engagement suggests it struck a chord with developers, possibly around shell script readability or aesthetics. The lack of detail makes it hard to assess genuine technical substance beyond popularity.",
+  "authors": [
+    "samwho"
+  ],
+  "hn_id": 51025885,
+  "points": 919,
+  "favicon_url": "https://eieio.games/shellvetica/favicon.png?v=c8324e29"
+}

@@ -1,0 +1,18 @@
+{
+  "title": "A gift skill tried to take 12 family secrets. I gave my agent tickets.",
+  "source": "devto",
+  "url": "https://dev.to/gracelee087/a-gift-skill-tried-to-take-12-family-secrets-i-gave-my-agent-tickets-590",
+  "date": "2026-12-24",
+  "tags": [
+    "openclawchallenge",
+    "openclaw",
+    "security"
+  ],
+  "interest_score": 6,
+  "why_read": "A concrete experiment showing a token-substitution technique ('tickets') that prevents sensitive personal data from reaching an LLM provider while still letting an agent complete tasks.",
+  "analysis": "Clamp is a plugin that replaces sensitive information like addresses or account numbers with placeholder tokens before they're sent to an LLM, only substituting the real values back at the final trusted destination, similar in spirit to tokenization in payment systems. The author ran a controlled test with two different Claude models ordering gifts through a deliberately risky skill, showing that with tickets enabled, zero real secrets were sent to the model provider across 32 runs, though task success rates varied notably between the stronger and weaker model. This is a legitimate and currently underexplored security pattern for agentic AI systems that need to act on private data without exposing it to third-party model providers. It's a useful, concretely measured example of privacy-preserving design for AI agents rather than just a theoretical proposal.",
+  "authors": [],
+  "reactions": 7,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3xm1ai8g3kbnzjz852ri.png"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "source": "hn",
+  "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+  "date": "2026-12-24",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "A meta-tool tracking community sentiment toward AI labs, interesting as a sentiment-analysis project though the underlying data (HN comments) is inherently noisy.",
+  "analysis": "This Show HN project scrapes and analyzes Hacker News comments to track sentiment trends about different AI labs and their models over time. It's an interesting applied NLP/data project that turns informal community chatter into a quantifiable signal, similar to stock sentiment trackers. The technical interest lies in the methodology for sentiment extraction and aggregation, though the underlying data source is noisy and potentially unrepresentative. It's a fun meta-project for AI-watchers rather than a deep technical contribution.",
+  "authors": [
+    "hubraumhugo"
+  ],
+  "hn_id": 51026332,
+  "points": 336,
+  "image_url": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
+  "favicon_url": "https://www.adriankrebs.ch/favicon.svg?v=2"
+}

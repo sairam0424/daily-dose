@@ -1,0 +1,17 @@
+{
+  "title": "Moonshot Kimi 3.2 Flash",
+  "source": "hn",
+  "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+  "date": "2026-12-24",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "A new LLM release from Moonshot AI worth tracking if you follow the fast-moving open/competitive model landscape.",
+  "analysis": "This refers to a new model release, Kimi 3.2 Flash, from Moonshot AI, a Chinese AI lab producing competitive large language models. The 'Flash' naming suggests a smaller, faster variant optimized for lower latency and cost versus their flagship models. High comment volume suggests active community benchmarking and comparison against competitors like GPT and Gemini. Interest here is mostly for people tracking the rapidly shifting frontier of open and semi-open LLMs.",
+  "authors": [
+    "ma2kx"
+  ],
+  "hn_id": 51019176,
+  "points": 479,
+  "image_url": "https://platform.kimi.ai/og.png?v=1",
+  "favicon_url": "https://platform.kimi.ai/docs/mintlify-assets/_mintlify/favicons/moonshotai/6rzjGwhLi_bSodW_/_generated/favicon/android-chrome-192x192.png"
+}

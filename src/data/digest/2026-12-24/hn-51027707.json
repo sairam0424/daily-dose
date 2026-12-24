@@ -1,0 +1,15 @@
+{
+  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=51027707",
+  "date": "2026-12-24",
+  "tags": [],
+  "interest_score": 5,
+  "why_read": "An anecdotal complaint thread about perceived quality degradation in OpenAI's models, useful as a community sentiment signal but not hard technical evidence.",
+  "analysis": "This is a user-submitted complaint post alleging that OpenAI is silently degrading the quality of its models over time, a recurring claim in AI communities often called 'model nerfing.' Such claims are usually based on subjective experience rather than rigorous benchmarks, making verification difficult. The large comment count indicates this touches a nerve among many users who rely on consistent model behavior for workflows. It's worth noting as a signal of community distrust but should be read skeptically given the lack of controlled evidence.",
+  "authors": [
+    "stackghost"
+  ],
+  "hn_id": 51027707,
+  "points": 394
+}
