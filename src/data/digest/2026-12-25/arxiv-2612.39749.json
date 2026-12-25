@@ -1,0 +1,22 @@
+{
+  "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.39749",
+  "date": "2026-12-25",
+  "tags": [
+    "physics.chem-ph",
+    "cs.AI"
+  ],
+  "interest_score": 7,
+  "why_read": "A genuine computational chemistry advance using AI-assisted method discovery to tighten the best-known energy bound for a scientifically important and notoriously hard molecular system.",
+  "analysis": "This paper reports a new, tighter upper bound on the ground-state energy of FeMoCo, the iron-molybdenum cofactor central to biological nitrogen fixation, a famously hard quantum chemistry benchmark. The improvement came from an AI-discovered technique called response compression, which uses coupled-cluster calculations to choose better orbitals for DMRG, a method for approximating many-electron wavefunctions. The new orbital basis achieves equivalent or better accuracy at roughly half to a quarter of the computational cost of previous best results. It's a notable example of AI agents contributing an actual new scientific method, not just applying existing ones, to a problem of real chemical significance.",
+  "authors": [
+    "Shang Li",
+    "Muheng Li",
+    "Mohan Jiang",
+    "Dequan Wang",
+    "Wenlong Mou"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

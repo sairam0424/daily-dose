@@ -1,0 +1,14 @@
+{
+  "title": "the-shop/mitnc",
+  "source": "github",
+  "url": "https://github.com/the-shop/mitnc",
+  "date": "2026-12-25",
+  "tags": [],
+  "interest_score": 3,
+  "why_read": "A satirical software license forbidding use by one specific AI company, more a cultural/political statement than a technical tool.",
+  "analysis": "This is a modified MIT license that carves out an exception specifically barring Anthropic from using the licensed code, reflecting developer frustration with AI companies scraping or using open code. It has no real enforceability in most jurisdictions and functions mainly as a symbolic protest, though its large star count suggests it struck a nerve. There's no underlying technical innovation here, just a license text.",
+  "authors": [],
+  "stars": 24109,
+  "image_url": "https://opengraph.githubassets.com/7e0619187fda5c18f023abf1eed2419ff7fd65cdc8f822722893fd01118bd261/the-shop/mitnc",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

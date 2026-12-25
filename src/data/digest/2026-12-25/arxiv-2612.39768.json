@@ -1,0 +1,24 @@
+{
+  "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.39768",
+  "date": "2026-12-25",
+  "tags": [
+    "cs.RO",
+    "cs.AI",
+    "eess.SY"
+  ],
+  "interest_score": 7,
+  "why_read": "A concrete robotics/simulation advance showing a 78x reduction in GPU-hours needed to train a humanoid motion tracker with zero failures across a huge motion library.",
+  "analysis": "MimicNow is a humanoid motion-tracking system that trains in just 15 minutes on a single consumer GPU while achieving zero failures across nearly 130,000 motion clips in simulation. It achieves this by using a learned world model to quickly screen which motions are likely to fail, rather than running costly full physics simulation on everything, and by adding safeguards so the world model's predictions stay accurate near body self-contact. The result is a roughly 78-fold reduction in GPU-hours compared to the prior best method, and the learned policy transfers directly to a real Unitree G1 humanoid robot. This is a solid, measurable efficiency gain relevant to anyone working on robot learning or sim-to-real transfer.",
+  "authors": [
+    "Yen-Jen Wang",
+    "Shuying Deng",
+    "Haozhe Jiang",
+    "S. Shankar Sastry",
+    "Haozhi Qi",
+    "Pieter Abbeel"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

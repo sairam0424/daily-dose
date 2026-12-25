@@ -1,0 +1,19 @@
+{
+  "title": "My account got suspended, because of my own tool 😢",
+  "source": "devto",
+  "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
+  "date": "2026-12-25",
+  "tags": [
+    "productivity",
+    "tools",
+    "ai",
+    "discuss"
+  ],
+  "interest_score": 4,
+  "why_read": "A cautionary first-person account of getting banned from DeepSeek and Qwen chat services for automating browser interactions, illustrating real anti-automation enforcement in the wild.",
+  "analysis": "The author built a VS Code extension plus browser automation helper to speed up manual copy-paste workflows with chatbots like DeepSeek and Qwen, and got banned for triggering anti-automation detection. It's a useful real-world data point about how aggressively chat platforms police automated usage patterns, relevant to anyone building similar browser-automation tooling around LLM chat UIs instead of using official APIs. The technical depth is limited, but the anecdote has practical value as a warning.",
+  "authors": [],
+  "reactions": 61,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F96xf8ta8t16fuj3dlpgf.png"
+}

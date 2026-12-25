@@ -1,0 +1,18 @@
+{
+  "title": "How I made a Python file locker that fights back",
+  "source": "devto",
+  "url": "https://dev.to/startupcafe/how-i-made-a-python-file-locker-that-fights-back-3gd8",
+  "date": "2026-12-25",
+  "tags": [
+    "python",
+    "security",
+    "programming"
+  ],
+  "interest_score": 6,
+  "why_read": "A detailed, concrete write-up of practical security engineering tricks used in a self-built Windows file-locking app, including handling clock tampering and TPM-backed protections.",
+  "analysis": "The author describes building ATLOCK, a single-file Python encryption app using AES-256-GCM and Argon2id, and focuses on hardening it against tampering like clock rollback and file truncation. One clever detail is tracking which Windows boot a monotonic timestamp belongs to, using the registry's BootId, to prevent lockout timers from being reset by a reboot. This is genuinely useful low-level systems security content with real code and reasoning, though it's a personal project rather than a formally audited security tool.",
+  "authors": [],
+  "reactions": 37,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvaoza9cvq01jiqvf82z4.png"
+}

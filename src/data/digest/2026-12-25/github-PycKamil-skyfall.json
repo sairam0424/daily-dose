@@ -1,0 +1,16 @@
+{
+  "title": "PycKamil/skyfall",
+  "source": "github",
+  "url": "https://github.com/PycKamil/skyfall",
+  "date": "2026-12-25",
+  "tags": [
+    "Swift"
+  ],
+  "interest_score": 7,
+  "why_read": "A local-first computer-use agent for macOS that uses on-device models instead of sending screen data to the cloud, interesting for privacy-conscious automation.",
+  "analysis": "Skyfall is a macOS agent that can observe the screen and perform actions, similar to cloud-based 'computer use' agents from major AI labs, but running entirely locally using Gemma and Apple's on-device AI stack. This local-first design avoids sending screenshots or user data to external servers, which is significant given growing concerns about computer-use agents' privacy and security implications. It's a timely example of the broader trend toward smaller on-device models handling tasks previously requiring cloud APIs.",
+  "authors": [],
+  "stars": 2656,
+  "image_url": "https://repository-images.githubusercontent.com/1503764845/a712b901-aeb3-4b77-9ecb-9a604231f325",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "21ar/open-ui",
+  "source": "github",
+  "url": "https://github.com/21ar/open-ui",
+  "date": "2026-12-25",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 5,
+  "why_read": "A curated reference collection of UI interaction patterns, useful as a practical resource for frontend and design engineers.",
+  "analysis": "This repository is a curated library of real-world UI interaction patterns, animations, and design references intended to help developers and designers build better interfaces. It's a practical resource rather than a novel technical contribution, useful for inspiration during actual frontend implementation work.",
+  "authors": [],
+  "stars": 4245,
+  "image_url": "https://opengraph.githubassets.com/04d71e8a0d6fe0ecc70875ab5479690c6e852bcc6b46a7fe2e25190a133225b8/21ar/open-ui",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

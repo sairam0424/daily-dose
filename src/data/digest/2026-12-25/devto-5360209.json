@@ -1,0 +1,19 @@
+{
+  "title": "AI Dev: Specs Don't Work",
+  "source": "devto",
+  "url": "https://dev.to/maximsaplin/ai-dev-specs-dont-work-4n5d",
+  "date": "2026-12-25",
+  "tags": [
+    "ai",
+    "productivity",
+    "programming",
+    "agents"
+  ],
+  "interest_score": 5,
+  "why_read": "A practitioner's reflective take arguing that rigid upfront spec-driven AI development doesn't match how requirements are actually discovered in practice.",
+  "analysis": "The author reflects on experience with spec-driven AI coding tools like Kiro and GitHub Spec Kit, arguing that waterfall-style upfront specification doesn't match how software requirements are actually discovered through iterative use. They describe relying instead on chat for backlog visibility, running software to find real requirements, and lightweight docs mainly to give agents continuity across sessions. It's a useful, grounded opinion piece for engineers evaluating AI-assisted development workflows, though it's anecdotal rather than rigorously evaluated.",
+  "authors": [],
+  "reactions": 17,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2zd3unab66t93f0lurgf.png"
+}

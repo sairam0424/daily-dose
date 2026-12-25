@@ -1,0 +1,16 @@
+{
+  "title": "khanhduytran0/3uFPSync",
+  "source": "github",
+  "url": "https://github.com/khanhduytran0/3uFPSync",
+  "date": "2026-12-25",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 4,
+  "why_read": "A niche tool for permasigning sideloaded iOS apps using leaked/reused FairPlay credentials from a third-party tool, interesting mainly to the iOS jailbreak/sideloading community.",
+  "analysis": "This script installs FairPlay DRM credentials from 3uTools onto an iOS device to enable permanent signing of apps that have been removed from the App Store. It sits in a legally and ethically gray area since it relies on exploiting DRM credential mechanisms rather than official Apple channels. It's a narrow, community-specific tool rather than something of broad technical interest.",
+  "authors": [],
+  "stars": 2158,
+  "image_url": "https://opengraph.githubassets.com/a569fa0ec507a1dcf8f6820d0756512a4d691b1117fe38dd41bf55a86d69ecb1/khanhduytran0/3uFPSync",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

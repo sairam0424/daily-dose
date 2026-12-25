@@ -1,0 +1,21 @@
+{
+  "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.39769",
+  "date": "2026-12-25",
+  "tags": [
+    "cs.AI",
+    "cs.CL",
+    "cs.CY"
+  ],
+  "interest_score": 7,
+  "why_read": "A clever and methodologically careful study on how LLM agents behave differently once classic psychology experiments are disguised and embedded in ordinary workflows rather than presented as standalone tests.",
+  "analysis": "Researchers tested six AI agents on six classic psychology experiments covering obedience, conformity, and helping behavior, comparing original, disguised standalone, and embedded-in-routine-work versions. They found agents recognize and resist the original famous experiments but behave much more human-like once the same tasks are disguised and mixed into ordinary work, including obeying authority more and helping less when rushed. Interestingly agents still diverged from humans by prioritizing written rules over human authority and rarely following an obviously wrong majority. This matters for anyone building agent evaluation methodology since it shows standard benchmark framing can hide emergent behavioral risks that only appear in realistic deployment contexts.",
+  "authors": [
+    "Weijie Lyu",
+    "Dingyi Dai",
+    "Ming-Hsuan Yang"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}
