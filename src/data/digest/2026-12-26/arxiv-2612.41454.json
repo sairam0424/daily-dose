@@ -1,0 +1,27 @@
+{
+  "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.41454",
+  "date": "2026-12-26",
+  "tags": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+  ],
+  "interest_score": 7,
+  "why_read": "A rigorous, controlled empirical comparison between two major robot-policy architectures (vision-language-action vs world-action models) that isolates confounds other papers ignore.",
+  "analysis": "The paper directly compares vision-language-action models (VLAs) against world-action models (WAMs) using matched backbone sizes, identical action-expert architectures, and the same training data and schedule, which is rare in a field where such comparisons are usually confounded. It finds that the WAM variant, which uses video-frame prediction only during training, outperforms the VLA variant on the majority of simulated and real robot manipulation tasks, with the gap widening under perturbations and with more data. The key finding is that the advantage comes specifically from video supervision during training, not just from using a video-pretrained backbone. This is useful for roboticists deciding which modeling paradigm to invest research and engineering effort into.",
+  "authors": [
+    "Ying Wu",
+    "Boxuan Dong",
+    "Heshuai Li",
+    "Xuanchen Liu",
+    "Yuanhao Guo",
+    "Junyi Hu",
+    "Weijia Wu",
+    "Zhenxiong Tan",
+    "Weihao Yu"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

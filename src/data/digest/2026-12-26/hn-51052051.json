@@ -1,0 +1,17 @@
+{
+  "title": "Freenet 1.0",
+  "source": "hn",
+  "url": "https://freenet.org/about/news/freenet-1-0/",
+  "date": "2026-12-26",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A major, long-anticipated 1.0 release of a decentralized/censorship-resistant network project is a notable milestone for distributed systems watchers.",
+  "analysis": "Freenet is a peer-to-peer platform for building censorship-resistant, decentralized applications, originally focused on anonymous publishing and now repositioned as general infrastructure for decentralized software. Reaching a 1.0 release after many years of development signals the project considers its core protocol and APIs stable enough for real use. The discussion likely covers its architecture, how it differs from other P2P/decentralized web efforts like IPFS or Nostr, and real-world viability. Worth a look for anyone interested in distributed systems, networking, or alternatives to centralized internet infrastructure.",
+  "authors": [
+    "theanonymousone"
+  ],
+  "hn_id": 51052051,
+  "points": 682,
+  "image_url": "https://freenet.org/images/og-card.png",
+  "favicon_url": "https://www.google.com/s2/favicons?domain=freenet.org&sz=32"
+}

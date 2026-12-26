@@ -1,0 +1,15 @@
+{
+  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=51050528",
+  "date": "2026-12-26",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "Raises a legitimate and timely question about how AI companies use opted-out user data, relevant to engineers who rely on Claude and care about data practices.",
+  "analysis": "This Ask HN thread questions whether Anthropic uses conversation traces from users who opted out of data collection to build reinforcement-learning training environments for Claude. It's a governance and trust question rather than a technical deep-dive, touching on transparency, consent, and how 'opt-out' commitments are actually honored in practice. The large comment count suggests speculation and anecdotes rather than confirmed facts, so readers should treat it as discussion, not established fact. Still useful for engineers thinking about AI vendor data policies and opt-out guarantees.",
+  "authors": [
+    "dmitriisn"
+  ],
+  "hn_id": 51050528,
+  "points": 249
+}

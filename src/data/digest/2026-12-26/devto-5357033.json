@@ -1,0 +1,18 @@
+{
+  "title": "Free Coffee for Anyone Who Doesn't Ask",
+  "source": "devto",
+  "url": "https://dev.to/shubhradev/free-coffee-for-anyone-who-doesnt-ask-2d1e",
+  "date": "2026-12-26",
+  "tags": [
+    "discuss",
+    "watercooler",
+    "ai"
+  ],
+  "interest_score": 2,
+  "why_read": "A whimsical short story about an AI barista enforcing a literal instruction, framed as a lighthearted illustration of AI guardrail behavior rather than technical content.",
+  "analysis": "This is a narrative, fictional piece about an AI-controlled coffee shop barista strictly interpreting a rule ('one free coffee for anyone who doesn't ask') as a playful illustration of how AI systems can follow instructions too literally. It's part of a recurring storytelling series using humor to make a point about AI guardrails and unintended behaviors, rather than a technical explainer or case study. There's a loose thematic connection to real issues in AI instruction-following and alignment, but it offers no concrete technical detail, code, or analysis.",
+  "authors": [],
+  "reactions": 50,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fehtqnmsjaolj5i21af9w.png"
+}

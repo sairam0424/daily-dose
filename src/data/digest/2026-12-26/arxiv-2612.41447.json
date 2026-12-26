@@ -1,0 +1,28 @@
+{
+  "title": "Strongly Language-Centric Causal World Models",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.41447",
+  "date": "2026-12-26",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "interest_score": 6,
+  "why_read": "An interesting architectural idea for world models that treats text, not pixels, as the primary carrier of cause-and-effect, which could meaningfully improve long-horizon video generation stability.",
+  "analysis": "The paper argues that video world models, which predict how a scene evolves given actions or instructions, should rely more heavily on language to represent causal structure rather than treating text as a one-off prompt. Their approach has a language model generate a detailed textual description of the next scene state every few frames, with a video generator acting mainly as a renderer filling in visual details the text omits. The two models share attention and are trained jointly, which the authors claim improves two known weak points of world models: drifting off-track over long rollouts and maintaining memory of past scene states. This is a reasonably novel architectural bet worth attention from people working on video generation and simulation, though it's evaluated on the authors' own metrics without strong external benchmarking mentioned in the abstract.",
+  "authors": [
+    "Shengqu Cai",
+    "Jiuhai Chen",
+    "Zhiyang Xu",
+    "Hansheng Chen",
+    "Boyang Deng",
+    "Ceyuan Yang",
+    "Zhengzhong Liu",
+    "Lvmin Zhang",
+    "Maneesh Agrawala",
+    "Leonidas Guibas",
+    "Gordon Wetzstein"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

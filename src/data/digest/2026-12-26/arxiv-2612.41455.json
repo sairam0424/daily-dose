@@ -1,0 +1,20 @@
+{
+  "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.41455",
+  "date": "2026-12-26",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "interest_score": 6,
+  "why_read": "A clever training-free technique for editing content inside generative 'world models' without disrupting real-time exploration, relevant to the growing field of interactive video/world generation.",
+  "analysis": "WorldShop tackles the problem that autoregressive world models, which generate explorable 3D-like environments from a single image, make it hard to edit content after it's already been generated during interactive exploration. Their key trick is treating the model's internal memory of past views as an editable panorama, applying edits there, and letting the model's own retrieval mechanism propagate those edits forward as the user keeps exploring. This avoids retraining or breaking the live, interactive generation loop, and the reported edit success rates (97% local, 99% global) are a large jump over the prior best method (80%, 38%). It's a solid applied contribution for people working on generative world models and interactive content creation, though it's an engineering trick on top of existing models rather than a fundamentally new architecture.",
+  "authors": [
+    "Kiymet Akdemir",
+    "Yusuf Dalva",
+    "Pinar Yanardag"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "vunokfertoas/codex-jailbreak",
+  "source": "github",
+  "url": "https://github.com/vunokfertoas/codex-jailbreak",
+  "date": "2026-12-26",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 1,
+  "why_read": "A repository of prompts designed to bypass safety guardrails in AI coding assistants, which is more about circumventing provider policies than genuine technical craft.",
+  "analysis": "This repo collects prompts and techniques intended to 'jailbreak' AI coding tools like Codex and other LLMs, explicitly marketed around bypassing restrictions imposed by providers. While prompt injection and jailbreak research has legitimate security-research value when done responsibly and disclosed to vendors, this repository reads as a practical toolkit for everyday circumvention rather than rigorous security research. It has some relevance to engineers tracking LLM security and robustness issues, but the framing is oriented toward enabling restricted outputs rather than analysis or responsible disclosure.",
+  "authors": [],
+  "stars": 1579,
+  "image_url": "https://opengraph.githubassets.com/0bf82e76526a78eaa09a0ed583e4137da2a3213e56017da48f965bd205ca0d7b/vunokfertoas/codex-jailbreak",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Inference Cooperative",
+  "source": "hn",
+  "url": "https://docs.inference.coop/",
+  "date": "2026-12-26",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "Likely discusses collaborative or federated approaches to running LLM inference, a timely topic given rising interest in decentralized compute for AI.",
+  "analysis": "Without more detail, this appears to concern a cooperative model for sharing or pooling AI inference compute, possibly similar to distributed computing projects like Folding@home but for LLMs. This matters because centralized GPU costs are a major bottleneck for open AI development, and cooperative or federated inference schemes could lower barriers to running large models. The technical challenges include latency, trust, and load balancing across heterogeneous nodes. Interest depends heavily on execution details not visible from the title alone.",
+  "authors": [
+    "ntnsndr"
+  ],
+  "hn_id": 51050669,
+  "points": 280,
+  "favicon_url": "https://docs.inference.coop/publishing/logo.svg"
+}

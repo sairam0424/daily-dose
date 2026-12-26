@@ -1,0 +1,19 @@
+{
+  "title": "We're Using StoreString on the Wire Here",
+  "source": "devto",
+  "url": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051",
+  "date": "2026-12-26",
+  "tags": [
+    "smalltalk",
+    "ai",
+    "programming",
+    "opensource"
+  ],
+  "interest_score": 5,
+  "why_read": "A niche but genuinely interesting proposal reviving a 46-year-old Smalltalk text format as a human-readable, crash-safe alternative to JSON for streaming logs and agent checkpoints.",
+  "analysis": "The post pitches StoreString, a wire and log format based on Smalltalk-80's #storeString object serialization and its exclamation-mark-delimited chunk framing, as a solution to common JSON pain points like comments, type tags, binary data, and safely appending records without corrupting a file. The pitch is that this old format already solved streaming, human-readability, and crash-safety problems that people keep re-solving badly in JSON-based systems today. It's a specialized, opinionated proposal rather than a widely adopted standard, so its practical impact is unproven, but the historical angle and the specific technical problem (safe append-only structured logs) are genuinely interesting to engineers who design data formats or agent checkpointing systems.",
+  "authors": [],
+  "reactions": 12,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7psmpfbrz1n9vn8d3agj.jpg"
+}

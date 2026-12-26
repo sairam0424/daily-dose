@@ -1,0 +1,17 @@
+{
+  "title": "Found a backdoor on my NixOS laptop",
+  "source": "hn",
+  "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+  "date": "2026-12-26",
+  "tags": [],
+  "interest_score": 8,
+  "why_read": "A concrete first-hand account of discovering a backdoor on a real system is exactly the kind of practical security story engineers should read.",
+  "analysis": "This is presumably a detailed writeup of someone discovering unauthorized malicious access or a planted backdoor on their NixOS machine, which is interesting both for the security forensics and because NixOS's declarative, reproducible configuration model makes such backdoors unusually visible and traceable. The high comment count suggests active debate over the root cause, perhaps a compromised package, build script, or supply-chain issue. Supply-chain and endpoint compromise stories are highly relevant to engineers managing their own systems and packages. Real technical substance will depend on whether the writeup includes concrete evidence and remediation steps.",
+  "authors": [
+    "aendruk"
+  ],
+  "hn_id": 51050196,
+  "points": 508,
+  "image_url": "https://discourse.nixos.org/uploads/default/original/3X/a/5/a5e0d7873e3d34aecf874c577c91a1c06490f436.svg",
+  "favicon_url": "https://discourse.nixos.org/uploads/default/optimized/3X/a/5/a5e0d7873e3d34aecf874c577c91a1c06490f436_2_32x32.svg"
+}

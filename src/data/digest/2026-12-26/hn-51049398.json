@@ -1,0 +1,15 @@
+{
+  "title": "The Grug Brained Developer (2022)",
+  "source": "hn",
+  "url": "https://grugbrain.dev/",
+  "date": "2026-12-26",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A well-known, still-relevant essay about writing simple, maintainable code resurfacing for discussion, valuable for its pragmatic engineering philosophy.",
+  "analysis": "This is a widely shared essay arguing that much software complexity comes from engineers overengineering rather than embracing simplicity, using the memorable metaphor of a 'grug brained' developer who distrusts cleverness. It touches on real issues like premature abstraction, excessive type systems, microservices overuse, and the value of boring, maintainable solutions. The piece is opinion rather than new research, but its ideas are grounded in common industry experience and it continues to resonate strongly with practitioners. Good for a reflective read on engineering culture rather than any new technical finding.",
+  "authors": [
+    "tosh"
+  ],
+  "hn_id": 51049398,
+  "points": 570
+}

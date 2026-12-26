@@ -1,0 +1,16 @@
+{
+  "title": "yetone/alma",
+  "source": "github",
+  "url": "https://github.com/yetone/alma",
+  "date": "2026-12-26",
+  "tags": [
+    "Go"
+  ],
+  "interest_score": 4,
+  "why_read": "A cross-platform AI agent GUI client with decent traction, but the description is vague about what makes its approach technically distinct.",
+  "analysis": "This appears to be a GUI front-end and agent harness for interacting with an AI system ('herdr') across desktop and mobile platforms, written in Go. Without more detail on the underlying agent architecture, tool use, or context handling, it's hard to assess technical novelty beyond being another cross-platform AI chat/agent client. The star count suggests community interest, but the description alone doesn't convey a unique technical contribution. Worth a glance for engineers tracking the crowded AI-agent-client space, but not clearly differentiated from competitors.",
+  "authors": [],
+  "stars": 4876,
+  "image_url": "https://opengraph.githubassets.com/7d712cc5f834d4905d7c23579ce1064effce2de546c0f4ee0a0c8c8a2106bbb9/yetone/alma",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}
