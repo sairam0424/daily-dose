@@ -1,0 +1,17 @@
+{
+  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "source": "hn",
+  "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "date": "2026-12-27",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A timely observation about how quickly top-tier AI capabilities get compressed into small open-weight models, which matters for anyone tracking the open-model landscape.",
+  "analysis": "The title points to a trend where capabilities that once required huge frontier models now appear in laptop-sized open models roughly a year later, which has real implications for local inference and competitive dynamics in AI. This kind of compression timeline affects decisions about whether to build on proprietary APIs or self-hosted open models. Without more detail in the post itself, the discussion thread is likely the real value, covering benchmarks and reasoning about why the gap is shrinking. It is a useful signal post even if thin on hard technical substance by itself.",
+  "authors": [
+    "ksec"
+  ],
+  "hn_id": 51062875,
+  "points": 730,
+  "image_url": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
+  "favicon_url": "https://epoch.ai/favicon.svg"
+}

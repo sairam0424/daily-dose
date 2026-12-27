@@ -1,0 +1,18 @@
+{
+  "title": "Designing a Streaming Folder Vault in Python: Key Commitment, AAD, and AFA1",
+  "source": "devto",
+  "url": "https://dev.to/akhourianmolkumar/designing-a-streaming-folder-vault-in-python-key-commitment-aad-and-afa1-4fij",
+  "date": "2026-12-27",
+  "tags": [
+    "python",
+    "security",
+    "showdev"
+  ],
+  "interest_score": 8,
+  "why_read": "A detailed, concrete writeup of real engineering tradeoffs in building a streaming encrypted archive format, covering key commitment, authenticated data, and chunked integrity checks.",
+  "analysis": "This article walks through redesigning a folder-encryption tool to stream large files instead of loading everything into RAM, which is a real and common engineering problem when naive encryption demos meet production-scale data. It specifically addresses hard cryptographic engineering questions like declaring archive length before it's built, detecting missing or reordered chunks, rejecting wrong keys before leaking plaintext, and handling files that change mid-read. The two-layer design separating the archive format from the encryption layer is a sound architectural pattern worth learning from. This is a substantive, practically useful piece for anyone building secure file-handling systems, grounded in specifics rather than generic advice.",
+  "authors": [],
+  "reactions": 41,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8my0wxygw8r1qcjx0g2b.png"
+}

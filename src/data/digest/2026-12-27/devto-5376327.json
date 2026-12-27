@@ -1,0 +1,19 @@
+{
+  "title": "I Built a Government Department for Doing Absolutely Nothing. Yes, Seriously.",
+  "source": "devto",
+  "url": "https://dev.to/necoz/i-built-a-government-department-for-doing-absolutely-nothing-yes-seriously-4pi6",
+  "date": "2026-12-27",
+  "tags": [
+    "webdev",
+    "javascript",
+    "showdev",
+    "buildinpublic"
+  ],
+  "interest_score": 1,
+  "why_read": "A lighthearted joke website generating fake 'certificates' for doing nothing, which is a fun side project but has no real technical content to analyze.",
+  "analysis": "This is a novelty web app that issues satirical certificates for silly activities like procrastination or napping, built presumably as a fun, low-stakes side project. There's no discussion of architecture, challenges, or interesting engineering decisions in the excerpt beyond it being a website with a certificate generator feature. It might amuse readers browsing for fun but offers essentially nothing for engineers seeking technical insight. It's harmless but belongs at the very bottom of interest for a technical digest.",
+  "authors": [],
+  "reactions": 43,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiyie9ulaz6imd5to72yp.png"
+}

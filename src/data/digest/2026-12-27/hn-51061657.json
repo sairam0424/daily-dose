@@ -1,0 +1,15 @@
+{
+  "title": "The bitter lesson of biology: Compute doesn’t always win",
+  "source": "hn",
+  "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+  "date": "2026-12-27",
+  "tags": [],
+  "interest_score": 8,
+  "why_read": "A thought-provoking take arguing that unlike in AI, raw compute scaling hasn't delivered equivalent breakthroughs in biology, which is a genuinely debatable and substantive claim.",
+  "analysis": "The 'bitter lesson' in AI argues that general methods leveraging compute beat hand-crafted human knowledge, and this piece appears to argue biology doesn't follow the same pattern. That's an interesting contrarian angle given how much computational biology and AI-driven drug discovery investment assumes compute will dominate. The large comment count suggests real debate over how AlphaFold-like successes do or don't generalize to all of biology. This is a meaty conceptual discussion with implications for how computational biology research should be funded and pursued.",
+  "authors": [
+    "JohnHammersley"
+  ],
+  "hn_id": 51061657,
+  "points": 241
+}

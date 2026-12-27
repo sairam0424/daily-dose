@@ -1,0 +1,27 @@
+{
+  "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.41454",
+  "date": "2026-12-27",
+  "tags": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+  ],
+  "interest_score": 7,
+  "why_read": "A rigorous controlled comparison between two major robot-control paradigms (vision-language-action models vs world-action models) that isolates the real source of performance differences rather than confounding backbone and data choices.",
+  "analysis": "Much of the hype around robot learning architectures comes from comparisons that mix different backbones, datasets, and training recipes, making it hard to know what actually drives gains. This paper fixes that by pairing comparably-sized backbones with identical action experts and training schedules, then testing across three major simulation benchmarks and real robots. The finding that predicting future video frames during training, even though it's discarded at inference, meaningfully improves success rates and robustness to distractors is a useful and somewhat counterintuitive empirical result. This kind of careful ablation work is more valuable to robotics practitioners than flashy demos because it clarifies what actually matters architecturally.",
+  "authors": [
+    "Ying Wu",
+    "Boxuan Dong",
+    "Heshuai Li",
+    "Xuanchen Liu",
+    "Yuanhao Guo",
+    "Junyi Hu",
+    "Weijia Wu",
+    "Zhenxiong Tan",
+    "Weihao Yu"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

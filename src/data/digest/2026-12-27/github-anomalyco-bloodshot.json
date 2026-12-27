@@ -1,0 +1,16 @@
+{
+  "title": "anomalyco/bloodshot",
+  "source": "github",
+  "url": "https://github.com/anomalyco/bloodshot",
+  "date": "2026-12-27",
+  "tags": [
+    "C"
+  ],
+  "interest_score": 4,
+  "why_read": "An unusual 'code-first film studio' project written in a custom-sounding language called Blood, intriguing as a creative-coding curiosity but the description is too sparse to assess real technical depth.",
+  "analysis": "The description is cryptic, calling itself a 'code-first film studio written in Blood,' which could mean a domain-specific language or framework for programmatically generating film/animation content. Without more detail it's hard to tell whether this is a serious rendering/animation pipeline or an experimental art project, and C as the primary language suggests a performance-oriented custom engine or interpreter. The project has meaningful traction at nearly 3000 stars, which hints at real community curiosity. It's worth noting as a novelty but the write-up gives too little to judge actual engineering substance.",
+  "authors": [],
+  "stars": 2921,
+  "image_url": "https://opengraph.githubassets.com/6e3b9317694183755579f412fadffe4a48988dea95dc101fdb60b373ca9ff806/anomalyco/bloodshot",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}
