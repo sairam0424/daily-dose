@@ -1,0 +1,16 @@
+{
+  "title": "anomalyco/bloodshot",
+  "source": "github",
+  "url": "https://github.com/anomalyco/bloodshot",
+  "date": "2026-12-28",
+  "tags": [
+    "C"
+  ],
+  "interest_score": 3,
+  "why_read": "A C project described as a 'code-first film studio' written in an apparently obscure or new language called 'Blood', which is too vague to assess real technical merit.",
+  "analysis": "The description is thin and the premise (a 'film studio' driven by code) combined with an unfamiliar language name makes it difficult to evaluate what problem this actually solves or how it works technically. It could be a genuinely interesting procedural video/animation tool, but there isn't enough here to confirm real substance versus a novelty project. Readers would need to dig into the repo itself to know if it's worth their time.",
+  "authors": [],
+  "stars": 4589,
+  "image_url": "https://opengraph.githubassets.com/f4e8de90849e7f20b11890f0cc988b2c6ce0ec3c84f1573fc1e976c6db9e1451/anomalyco/bloodshot",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

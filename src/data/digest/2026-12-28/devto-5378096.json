@@ -1,0 +1,19 @@
+{
+  "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+  "source": "devto",
+  "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
+  "date": "2026-12-28",
+  "tags": [
+    "ai",
+    "tutorial",
+    "discuss",
+    "opensource"
+  ],
+  "interest_score": 6,
+  "why_read": "A candid, first-person account of why an AI-generated technical tutorial failed and what human-written tutorials still do better, relevant to anyone using AI to produce technical content.",
+  "analysis": "The author describes concretely how an AI-drafted embedded-C/ESP32 tutorial lost track of pacing across chapters, referenced concepts before introducing them, and skipped over genuinely difficult material, leading them to scrap it and rewrite everything by hand. This is a useful, specific case study on a real limitation of current LLMs for long-form structured technical writing: maintaining consistent pedagogical state across a multi-chapter document even with full context available. It also implicitly documents a solid resource, a from-scratch ESP-IDF (not Arduino) tutorial for ESP32, that's relevant to embedded developers wanting to learn the hardware and FreeRTOS layer directly. The lesson generalizes well beyond this one tutorial to anyone considering AI-assisted technical writing at scale.",
+  "authors": [],
+  "reactions": 52,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj7fbe2tco6i8lr8xrusl.jpg"
+}

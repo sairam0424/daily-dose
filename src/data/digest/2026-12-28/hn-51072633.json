@@ -1,0 +1,15 @@
+{
+  "title": "New Collision Attacks on SHA-512",
+  "source": "hn",
+  "url": "https://eprint.iacr.org/2026/3595",
+  "date": "2026-12-28",
+  "tags": [],
+  "interest_score": 9,
+  "why_read": "A genuine cryptographic research result on reduced-round SHA-512 collisions, relevant to anyone tracking hash function security margins.",
+  "analysis": "This covers new collision attacks against SHA-512, a widely used cryptographic hash function underlying many security protocols. Collision attacks on strong hash functions are rare and technically significant, usually applying to reduced-round variants rather than the full algorithm, but they still inform the security margin estimates the field relies on. This is the kind of result cryptographers and security engineers genuinely need to track even if practical exploitation is distant.",
+  "authors": [
+    "quantumauditlab"
+  ],
+  "hn_id": 51072633,
+  "points": 539
+}

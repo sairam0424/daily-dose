@@ -1,0 +1,17 @@
+{
+  "title": "Asahi Linux Progress Linux 7.4",
+  "source": "hn",
+  "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+  "date": "2026-12-28",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A progress update on Asahi Linux, the long-running effort to bring mainline Linux support to Apple Silicon Macs.",
+  "analysis": "Asahi Linux is a well-regarded reverse-engineering project working to get Linux running natively and well on Apple's M-series chips, which use a very different, undocumented hardware platform compared to standard PCs. Progress reports from this project are valuable because they detail real engineering wins around GPU drivers, power management, and other deep low-level hardware support. Readers interested in kernel development, GPU driver reverse engineering, or ARM hardware bring-up will find genuine substance here.",
+  "authors": [
+    "hjun1052"
+  ],
+  "hn_id": 51072336,
+  "points": 443,
+  "image_url": "https://asahilinux.org/img/AsahiLinux_logomark_256px.png",
+  "favicon_url": "https://www.google.com/s2/favicons?domain=asahilinux.org&sz=32"
+}

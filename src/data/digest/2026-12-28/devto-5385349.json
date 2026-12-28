@@ -1,0 +1,19 @@
+{
+  "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+  "source": "devto",
+  "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+  "date": "2026-12-28",
+  "tags": [
+    "javascript",
+    "typescript",
+    "webdev",
+    "node"
+  ],
+  "interest_score": 4,
+  "why_read": "A short, accessible explainer on JavaScript's permissive Date constructor overflow behavior, a well-known quirk but explained in a fun, approachable way.",
+  "analysis": "This piece demonstrates that JavaScript's Date object will happily accept out-of-range values like day 32 and silently roll them over into the following month, a long-known but still surprising behavior for many developers. It's part of a recurring 'JS WTF' series explaining language quirks through small code examples rather than deep technical analysis. It's a fine quick read for less experienced developers but won't teach much to anyone already familiar with JavaScript date-handling edge cases.",
+  "authors": [],
+  "reactions": 45,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F46bj3ijtm9bsy1cnoq8g.png"
+}

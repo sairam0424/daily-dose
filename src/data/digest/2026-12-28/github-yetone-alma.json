@@ -1,0 +1,16 @@
+{
+  "title": "yetone/alma",
+  "source": "github",
+  "url": "https://github.com/yetone/alma",
+  "date": "2026-12-28",
+  "tags": [
+    "Go"
+  ],
+  "interest_score": 5,
+  "why_read": "A cross-platform GUI client and agent harness for an AI tool called 'herdr', but the description alone gives little insight into what makes it technically distinctive.",
+  "analysis": "This project provides a GUI and underlying harness for running an AI agent system across desktop and mobile platforms, built in Go. Without more detail on 'herdr' itself or what agent tasks it targets, it's hard to judge novelty versus the many other agent-harness projects proliferating right now. The broad platform support (macOS, Windows, Linux, iPhone, Android) is a notable engineering lift regardless of the underlying agent's capabilities.",
+  "authors": [],
+  "stars": 6891,
+  "image_url": "https://opengraph.githubassets.com/82a59fde09514ced00f9a12c37a6fd80d68e32f37aaa55d0d76318b091d9551c/yetone/alma",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

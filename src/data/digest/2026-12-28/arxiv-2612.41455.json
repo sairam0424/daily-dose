@@ -1,0 +1,20 @@
+{
+  "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.41455",
+  "date": "2026-12-28",
+  "tags": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "interest_score": 6,
+  "why_read": "A training-free method for editing persistent content inside AI-generated interactive 'world model' environments, a niche but active research area.",
+  "analysis": "World models that let users explore a generated environment chunk-by-chunk usually can't let you go back and change something you already generated without retraining or breaking the interactive flow. WorldShop proposes treating the model's internal memory of what it's already generated as an editable canvas, projecting overlapping views into one panorama, editing it, then pushing changes back into the stored history so they persist as you keep exploring. The reported success rates (97% local, 99% global edits vs 80%/38% for the best baseline) are a large improvement, though these are self-reported benchmarks from one paper. This matters to anyone working on generative video/world models for games, simulation, or robotics training.",
+  "authors": [
+    "Kiymet Akdemir",
+    "Yusuf Dalva",
+    "Pinar Yanardag"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

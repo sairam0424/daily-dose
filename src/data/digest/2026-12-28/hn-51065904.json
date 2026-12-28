@@ -1,0 +1,17 @@
+{
+  "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+  "source": "hn",
+  "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+  "date": "2026-12-28",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A neat generative-art/graphics algorithm problem with an elegant-sounding solution for packing patterns into arbitrary shapes.",
+  "analysis": "This describes a procedural generation technique for filling any given 2D shape with flower-like patterns that don't overlap, a classic computational geometry and packing problem. Such techniques are used in generative art, texture synthesis, and game asset design, and the challenge of non-overlapping placement inside arbitrary boundaries is non-trivial algorithmically. The high engagement suggests a visually compelling writeup, which matters for readers interested in procedural content generation.",
+  "authors": [
+    "ndr"
+  ],
+  "hn_id": 51065904,
+  "points": 587,
+  "image_url": "https://dam-prod.media.mit.edu/thumb/2026/07/20/Screenshot%202026-07-20%20at%2010.03.11PM.png.1400x1400.png",
+  "favicon_url": "https://www.media.mit.edu/static/images/icons/android-icon-192x192.png"
+}

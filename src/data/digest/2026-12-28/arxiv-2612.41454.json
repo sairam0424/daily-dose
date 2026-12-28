@@ -1,0 +1,27 @@
+{
+  "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.41454",
+  "date": "2026-12-28",
+  "tags": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+  ],
+  "interest_score": 7,
+  "why_read": "A rigorous controlled comparison isolating whether predicting future video frames actually helps robot action-prediction models, with a clear and sizable experimental result.",
+  "analysis": "The paper compares two classes of robot control models - ones based on vision-language inputs (VLA) versus ones that also predict future video frames (WAM) - while holding backbone size, training data, and action-prediction architecture constant, which is rare in this area since most prior comparisons mix these together. They find the video-predicting approach wins on the majority of simulated and real-world tasks, is more robust to distractors, and scales better with more data, attributing the gain specifically to the video supervision signal. This kind of ablation-style comparison is valuable because it isolates cause and effect in a space usually cluttered with confounded claims. Real robot experiments alongside large benchmark suites add credibility beyond pure simulation results.",
+  "authors": [
+    "Ying Wu",
+    "Boxuan Dong",
+    "Heshuai Li",
+    "Xuanchen Liu",
+    "Yuanhao Guo",
+    "Junyi Hu",
+    "Weijia Wu",
+    "Zhenxiong Tan",
+    "Weihao Yu"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

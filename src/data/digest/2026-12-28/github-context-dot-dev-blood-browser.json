@@ -1,0 +1,16 @@
+{
+  "title": "context-dot-dev/blood-browser",
+  "source": "github",
+  "url": "https://github.com/context-dot-dev/blood-browser",
+  "date": "2026-12-28",
+  "tags": [
+    "JavaScript"
+  ],
+  "interest_score": 4,
+  "why_read": "A single-file headless browser implementation claiming broad compatibility with major automation tools, written in an unfamiliar language called 'Blood'.",
+  "analysis": "Building a headless browser from scratch that can render HTML and Markdown, take screenshots, and expose compatibility with Playwright, Puppeteer, Selenium, and MCP protocols in one file is an ambitious claim. If genuinely true this would be a significant engineering feat given how complex real browser engines are, but claims like 'one file' and compatibility with four distinct automation ecosystems warrant skepticism without seeing real test results. The use of an obscure language named 'Blood' alongside the previous repo suggests these may be related experimental or esoteric-language projects worth a skeptical look.",
+  "authors": [],
+  "stars": 3296,
+  "image_url": "https://opengraph.githubassets.com/d619afd7ab8d65ce7efc3cd0206b8915840deb4fccd4492fd4f197b456898fa6/context-dot-dev/blood-browser",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}
