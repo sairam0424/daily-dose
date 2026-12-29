@@ -1,0 +1,17 @@
+{
+  "title": "Claymation with Three.js",
+  "source": "hn",
+  "url": "https://github.com/fournarin/claymation",
+  "date": "2026-12-29",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A creative graphics demo showing how Three.js can be pushed to mimic a stop-motion claymation aesthetic, a nice showcase of rendering technique.",
+  "analysis": "This is likely a WebGL/Three.js project that stylizes 3D rendering to look like claymation, probably using techniques like low-poly deformation, noise-based displacement, or custom shaders to fake the handmade clay look. These kinds of stylized rendering projects are interesting to graphics programmers because they show how far you can push a general-purpose engine toward a specific aesthetic without a dedicated pipeline. It's a fun, inspiring technical showcase rather than a deep research contribution, appealing mainly to creative coding and front-end 3D audiences.",
+  "authors": [
+    "_doctor_love"
+  ],
+  "hn_id": 51090336,
+  "points": 673,
+  "image_url": "https://repository-images.githubusercontent.com/1492355998/c19f4932-8d42-43ad-aeaa-0de4e45ad043",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

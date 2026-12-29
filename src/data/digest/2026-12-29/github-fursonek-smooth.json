@@ -1,0 +1,16 @@
+{
+  "title": "fursonek/smooth",
+  "source": "github",
+  "url": "https://github.com/fursonek/smooth",
+  "date": "2026-12-29",
+  "tags": [
+    "Rust"
+  ],
+  "interest_score": 6,
+  "why_read": "A Rust-based taskbar and window switcher replacement for Windows 11 with strong community traction, interesting for systems and desktop UI developers.",
+  "analysis": "This project reimplements core Windows 11 shell components, like the taskbar, start menu, and window switcher, in Rust rather than relying on the default Windows shell. Building replacement shell components is technically demanding because it requires deep integration with Windows APIs and careful handling of system-level UI behavior. The high star count and fork count suggest real community interest in customizing or improving the default Windows desktop experience. It's a good read for systems programmers interested in Windows internals or Rust desktop application development.",
+  "authors": [],
+  "stars": 10843,
+  "image_url": "https://opengraph.githubassets.com/4312f78cf9a1f66b04848b43936ff5cbba9d8887a5faf4bf80179a5a772f476d/fursonek/smooth",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

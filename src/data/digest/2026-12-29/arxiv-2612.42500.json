@@ -1,0 +1,26 @@
+{
+  "title": "Limits of peer review: Persistent misalignment with later scientific attention and methodological gaps",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.42500",
+  "date": "2026-12-29",
+  "tags": [
+    "cs.AI"
+  ],
+  "interest_score": 8,
+  "why_read": "A rigorous empirical study quantifying how poorly peer review at a major ML conference predicts later citation impact and misses methodological flaws.",
+  "analysis": "This study links ICLR peer review scores and decisions from 2020-2022 to over 400,000 citations accumulated in the following years, directly measuring how well reviewer judgments predict long-term impact. It finds that nearly half of the most-cited papers were rated outside the top 20% by reviewers, and that adding more reviewers gives diminishing returns for predicting impact. Notably, it also finds reviewers frequently miss methodological weaknesses that later citing papers raise, with most individually-caught weaknesses spotted by only one reviewer. This is a genuinely useful empirical result for anyone involved in academic publishing, conference organization, or thinking about how to reform peer review processes.",
+  "authors": [
+    "Jiacheng Yao",
+    "Xiaoqian Zhang",
+    "Jinquan Zheng",
+    "Chenyang Gu",
+    "Pujun Zheng",
+    "Meicong Zhang",
+    "Yufeng Duan",
+    "Guoxiu He",
+    "Qi Zhang",
+    "Aixin Sun"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

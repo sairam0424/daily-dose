@@ -1,0 +1,17 @@
+{
+  "title": "Check if Claude Desktop's hidden device check ran on your computer",
+  "source": "hn",
+  "url": "https://github.com/LayoutXML/Umber-Finch-check",
+  "date": "2026-12-29",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A concrete, actionable technical tool letting users inspect what a desktop AI app is doing on their machine, relevant to privacy and reverse engineering interests.",
+  "analysis": "This item describes a way to check whether Claude Desktop ran an undisclosed 'device check,' implying some kind of local fingerprinting or hardware identification happening without clear disclosure. For engineers, this kind of investigation into opaque desktop app behavior is genuinely useful since it demonstrates practical reverse-engineering and transparency techniques. It ties into the broader controversy around Anthropic's practices but offers something concrete you can run yourself, which is more valuable than pure commentary. The privacy and trust angle around AI desktop clients is a legitimate and growing engineering concern.",
+  "authors": [
+    "prototo3"
+  ],
+  "hn_id": 51093851,
+  "points": 755,
+  "image_url": "https://opengraph.githubassets.com/89cb6851cfb3c525f98b1ca564d109fc4b9bffdf892a2b767ffd7ce95a75592e/LayoutXML/Umber-Finch-check",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

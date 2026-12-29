@@ -1,0 +1,17 @@
+{
+  "title": "Time to DeClaude",
+  "source": "hn",
+  "url": "https://de-claude.net/",
+  "date": "2026-12-29",
+  "tags": [],
+  "interest_score": 4,
+  "why_read": "A reactive post riding the same Anthropic controversy wave, likely more opinion and pile-on than new technical information.",
+  "analysis": "'Time to DeClaude' appears to be a call to stop using Claude or Anthropic products, likely spurred by the same controversy as the related HN item about account bans. This is consumer/developer sentiment content rather than a technical deep-dive, and titles like this tend to be advocacy pieces. It may be useful as a pulse-check on community trust in Anthropic, but offers little engineering substance on its own.",
+  "authors": [
+    "hdjY28"
+  ],
+  "hn_id": 51093837,
+  "points": 1351,
+  "image_url": "https://de-claude.net/art/cover.jpg",
+  "favicon_url": "https://de-claude.net/favicon.svg"
+}

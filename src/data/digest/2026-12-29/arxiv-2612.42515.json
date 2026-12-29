@@ -1,0 +1,22 @@
+{
+  "title": "Shape-Morphing Mechanisms with Freeform Plates",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.42515",
+  "date": "2026-12-29",
+  "tags": [
+    "cs.GR",
+    "cs.AI"
+  ],
+  "interest_score": 6,
+  "why_read": "A niche but genuinely novel mechanical engineering paper on designing shape-changing mechanisms using freeform plates instead of simple line or arc links.",
+  "analysis": "This paper extends shape-morphing mechanism design, a subfield of computational design and robotics, by allowing each rigid link to be an arbitrarily shaped flat plate rather than a simple line or arc. Stacking these plates lets the silhouette approximate much more complex 2D shapes than prior simpler-link mechanisms could achieve. The authors back this with an optimization-based design pipeline and even a text-to-shape generation step using a vision-language model, plus physical validation via 3D-printed prototypes. It's a solid computational fabrication contribution for readers interested in mechanism design, robotics kinematics, or generative design tools.",
+  "authors": [
+    "Siqi Li",
+    "Haoyu Tang",
+    "Kan Chen",
+    "Kenny Tsu Wei Choo",
+    "Peng Song"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

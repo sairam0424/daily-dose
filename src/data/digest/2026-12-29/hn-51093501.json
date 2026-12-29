@@ -1,0 +1,15 @@
+{
+  "title": "Linux man-pages are no longer maintained due to lack of funding",
+  "source": "hn",
+  "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+  "date": "2026-12-29",
+  "tags": [],
+  "interest_score": 8,
+  "why_read": "An important and concerning piece of infrastructure news: core Linux documentation maintenance is at risk due to lack of funding, affecting every developer who relies on man pages.",
+  "analysis": "The Linux man-pages project is fundamental documentation infrastructure used by virtually every Linux and Unix developer worldwide, covering system calls, library functions, and command usage. The claim that it's no longer maintained due to funding issues is a significant open-source sustainability story, highlighting how even widely-relied-upon infrastructure can be chronically underfunded. This matters technically because stale or unmaintained documentation leads to incorrect assumptions about APIs and system behavior over time. It's a useful reminder of the fragility of the open-source commons that much of the software industry depends on without contributing back.",
+  "authors": [
+    "LawnGnome"
+  ],
+  "hn_id": 51093501,
+  "points": 662
+}

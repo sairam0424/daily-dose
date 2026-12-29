@@ -1,0 +1,27 @@
+{
+  "title": "RoboTisan: Robotic English-Wheel Forming with Vision-Language Planning and Online Adaptation",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.42508",
+  "date": "2026-12-29",
+  "tags": [
+    "cs.RO",
+    "cs.AI"
+  ],
+  "interest_score": 6,
+  "why_read": "A solid applied robotics paper on automating a skilled manual metal-forming craft using vision-language planning combined with real-time physical feedback.",
+  "analysis": "English-wheel forming is a manual craft where skilled workers roll sheet metal repeatedly to shape curved panels, and automating it requires both planning where to apply force and adapting to how each individual sheet responds. The paper's system, RoboTisan, uses a vision-language model trained on simulation data to decide where to form, then adjusts how much to roll in real time based on scans of the sheet's actual response. This closed-loop design meaningfully improved success rates and reduced overforming compared to an open-loop baseline in simulation, and it showed promising early results on physical sheets. It's a nice example of combining foundation models with classical control for a tricky manufacturing automation problem, of moderate interest to robotics and manufacturing engineers.",
+  "authors": [
+    "Xiangyu Shi",
+    "Putong Kang",
+    "Danish Tiro Galebotswe",
+    "Zahra Sadeghi",
+    "Guanzhong Hu",
+    "Yi-Ping Chen",
+    "Wei Chen",
+    "Jian Cao",
+    "Ping Guo",
+    "Qi Zhu"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

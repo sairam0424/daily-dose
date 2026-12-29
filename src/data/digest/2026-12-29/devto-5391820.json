@@ -1,0 +1,19 @@
+{
+  "title": "Finding a fair café to meet at on Sofia's transit",
+  "source": "devto",
+  "url": "https://dev.to/remdore/finding-a-fair-cafe-to-meet-at-on-sofias-transit-5bjh",
+  "date": "2026-12-29",
+  "tags": [
+    "python",
+    "algorithms",
+    "opensource",
+    "digitalocean"
+  ],
+  "interest_score": 6,
+  "why_read": "A practical, well-documented case study on building a fairness-optimized meeting-point app using real transit data, with genuine engineering lessons about naive optimization versus real-world usability.",
+  "analysis": "This is part three of a series building a meetup-location app for Sofia's public transit system, and it includes a genuinely interesting engineering lesson: optimizing purely for mathematical fairness picked a bus stop nobody would actually want to meet at. The author then pivots to optimizing among real venues like cafes and restaurants, and finds that picking the fairest cafe versus the geographically central one meaningfully shortens the slower party's commute by about 5 minutes at the median. This kind of concrete, data-backed iteration story, including the admission that an initial assumption was wrong, is a valuable and honest case study in applied optimization and product design. It's a modest but well-grounded piece of practical engineering content.",
+  "authors": [],
+  "reactions": 12,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcbka5uxurfzbd1tjtrkr.png"
+}

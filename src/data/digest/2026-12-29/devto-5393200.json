@@ -1,0 +1,19 @@
+{
+  "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
+  "source": "devto",
+  "url": "https://dev.to/amananandrai/software-factories-explained-from-hitachi-in-1969-to-grok-bot-and-dots-22c8",
+  "date": "2026-12-29",
+  "tags": [
+    "ai",
+    "agents",
+    "softwareengineering",
+    "productivity"
+  ],
+  "interest_score": 6,
+  "why_read": "A historical retrospective tracing the 'software factory' concept from 1960s industrial process ideas to modern AI coding agent pipelines, offering useful context for current agent-driven development trends.",
+  "analysis": "This article traces the lineage of 'software factory' thinking from Bob Bemer's 1968 proposal and Hitachi's 1969 implementation through to today's AI coding agent pipelines, framing current agentic development tools as the latest iteration of a much older idea. It's valuable because it grounds the current hype around autonomous coding agents in decades of prior attempts at systematizing software production, including documented failures like Hitachi's late-project rate swinging dramatically. This historical framing helps readers evaluate claims about today's 'agent factories' with more skepticism and context rather than treating them as entirely novel. It's a thoughtful, well-researched piece for engineers interested in the history and sociology of software engineering practice.",
+  "authors": [],
+  "reactions": 12,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwab2dgdibqlp2bzdfgcf.jpg"
+}

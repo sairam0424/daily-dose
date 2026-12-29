@@ -1,0 +1,16 @@
+{
+  "title": "yetone/alma",
+  "source": "github",
+  "url": "https://github.com/yetone/alma",
+  "date": "2026-12-29",
+  "tags": [
+    "Go"
+  ],
+  "interest_score": 5,
+  "why_read": "An AI agent harness and cross-platform GUI client, part of the growing ecosystem of tools for running and managing autonomous AI agents.",
+  "analysis": "This project provides both a backend harness for running AI agents and a GUI client that works across desktop and mobile platforms, suggesting an effort to make agent orchestration more accessible and portable. Written in Go, it fits into the broader trend of tooling built around agentic AI workflows, an area with a lot of experimentation but not always lasting architectural significance. Without more detail on the underlying agent design or reasoning approach, it's hard to judge novelty beyond being another entry in a crowded space of agent frameworks. Worth a skim for people actively building or evaluating agent tooling, but not clearly groundbreaking from the description alone.",
+  "authors": [],
+  "stars": 7752,
+  "image_url": "https://opengraph.githubassets.com/f3cfbb0422f14d18732d4ec20eac3f8d2e76ef20945b4675206753dcf23b6ea6/yetone/alma",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

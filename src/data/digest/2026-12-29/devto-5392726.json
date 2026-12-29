@@ -1,0 +1,19 @@
+{
+  "title": "Billy Debug needs testers: will you play it with me?",
+  "source": "devto",
+  "url": "https://dev.to/necoz/billy-debug-needs-testers-will-you-play-it-with-me-1ap6",
+  "date": "2026-12-29",
+  "tags": [
+    "gamedev",
+    "javascript",
+    "opensource",
+    "testing"
+  ],
+  "interest_score": 2,
+  "why_read": "A solo developer's call for playtesters on a small browser-based platformer game, more of a community engagement post than a technical deep-dive.",
+  "analysis": "This is a lighthearted request for feedback on a small indie game called Billy Debug, built by a solo developer and currently in a three-level test phase. There's no substantial technical discussion of how the game was built, what engine or techniques were used, or any architectural insight beyond a brief mention of JavaScript as the tag. It may be of passing interest to readers who enjoy supporting small indie game projects, but it offers essentially no technical content for a professional engineering digest. It's harmless community content, appropriate to include but with low technical interest.",
+  "authors": [],
+  "reactions": 26,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnjxm9mfkl6pf12xjfbkm.png"
+}

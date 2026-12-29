@@ -1,0 +1,19 @@
+{
+  "title": "Dynamic Perception Model (DPM): A Hybrid Physics and Deep Learning Approach for Interpretable Car-Following Modeling",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.42503",
+  "date": "2026-12-29",
+  "tags": [
+    "cs.LG",
+    "eess.SY"
+  ],
+  "interest_score": 5,
+  "why_read": "A hybrid physics plus deep learning traffic model that improves interpretability in car-following simulations, useful mainly to transportation and autonomous driving researchers.",
+  "analysis": "Car-following models predict how a driver adjusts speed and gap based on the vehicle ahead, and they're core building blocks for traffic simulators used to evaluate road systems and self-driving algorithms. This paper's Dynamic Perception Model extends the well-known Intelligent Driver Model by letting surrounding traffic factors adjust desired following distance, using Shapley value attribution to make each factor's influence interpretable. It's trained in a more realistic closed-loop setup, where simulated vehicles follow other simulated vehicles rather than just replaying recorded data, and shows meaningful accuracy gains on real highway datasets. This is a solid but narrow contribution mainly relevant to traffic simulation and autonomous vehicle researchers rather than general software engineers.",
+  "authors": [
+    "Yan Chen",
+    "Yunmei Liu"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}
