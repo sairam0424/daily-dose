@@ -1,0 +1,17 @@
+{
+  "title": "A 26-year-old glibc bug that gives you root without a password",
+  "source": "hn",
+  "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+  "date": "2026-12-30",
+  "tags": [],
+  "interest_score": 8,
+  "why_read": "A long-lived glibc privilege escalation bug is exactly the kind of deep, technical security finding that matters to systems engineers.",
+  "analysis": "This describes a newly discovered vulnerability in glibc, the core C library underlying most Linux systems, that has apparently existed for 26 years and can be exploited to gain root access without authentication. Bugs of this age and severity are notable because they show how subtle memory or logic errors can hide in widely-audited, security-critical code for decades. The topic is squarely in classic low-level systems security territory that engineers who work with Linux internals will want to understand. The high comment count suggests active technical discussion of the exploit mechanics and patching status.",
+  "authors": [
+    "MrFinch"
+  ],
+  "hn_id": 51109070,
+  "points": 723,
+  "image_url": "https://wakefield.co/og/research-glibc-lpe.png",
+  "favicon_url": "https://wakefield.co/favicon.ico?v=2"
+}

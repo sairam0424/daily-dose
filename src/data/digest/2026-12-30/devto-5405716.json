@@ -1,0 +1,19 @@
+{
+  "title": "An Open-Source Rust GPU Driver in Early Alpha Runs Gemma 4 Within 5% of NVIDIA's",
+  "source": "devto",
+  "url": "https://dev.to/gde/an-open-source-rust-gpu-driver-in-early-alpha-runs-gemma-4-within-5-of-nvidias-2e74",
+  "date": "2026-12-30",
+  "tags": [
+    "gemma",
+    "nvidia",
+    "rust",
+    "llamacpp"
+  ],
+  "interest_score": 8,
+  "why_read": "An open-source, clean-room Rust kernel driver for NVIDIA GPUs reaching near-parity performance with NVIDIA's own driver is a significant and verifiable systems achievement.",
+  "analysis": "nvdriver is a from-scratch, MIT-licensed Rust kernel driver for NVIDIA GPUs that loads NVIDIA's own firmware and runs NVIDIA's unmodified CUDA libraries on top of it, rather than reimplementing CUDA itself. The author benchmarked it against NVIDIA's official driver running the Gemma 4 language model on a low-end laptop GPU, finding prompt processing speed essentially equal and generation speed only about 4% slower, attributed to a power-limit difference. This matters because open alternatives to NVIDIA's proprietary driver stack have historically lagged far behind in performance and compatibility, so a credible early-alpha project reaching near-parity is a meaningful milestone for Linux and open-source GPU computing. The methodology, using identical kernel, llama.cpp binaries, and model files, is transparent enough that the claims are reasonably easy to verify.",
+  "authors": [],
+  "reactions": 13,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fnvdriver-gtx1650-gemma4%2Fmain%2Fdevto-cover.d7c1b195.jpg"
+}

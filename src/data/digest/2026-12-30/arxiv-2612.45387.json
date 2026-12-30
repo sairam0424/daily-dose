@@ -1,0 +1,25 @@
+{
+  "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.45387",
+  "date": "2026-12-30",
+  "tags": [
+    "cs.RO",
+    "cs.CV",
+    "cs.LG"
+  ],
+  "interest_score": 6,
+  "why_read": "A solid robotics coordination paper tackling a real tradeoff between centralized and decentralized multi-robot control.",
+  "analysis": "This paper proposes splitting multi-robot coordination into a shared 'Brain' that predicts the team's near future and separate per-robot 'Action Experts' that execute locally, aiming to get coordination benefits without fully coupling all robots' policies together. The reported success rates, 86.8% and 73.5% on two benchmark suites, beat both fully centralized and fully decentralized baselines they compared against. The appealing engineering property is modularity: individual robot controllers can reportedly be swapped out without retraining the shared coordination model. This is a focused, technically concrete contribution for people working in multi-robot manipulation and imitation learning.",
+  "authors": [
+    "Yu-Yang Sheng",
+    "Chang-Hsun Wu",
+    "Kuei-Chun Wang",
+    "Hung-Kai Chung",
+    "Sheng-Yu Huang",
+    "Chi-Pin Huang",
+    "Yu-Chiang Frank Wang"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

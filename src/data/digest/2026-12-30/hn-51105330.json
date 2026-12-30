@@ -1,0 +1,17 @@
+{
+  "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+  "source": "hn",
+  "url": "https://github.com/simeronAI/marlin",
+  "date": "2026-12-30",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A new small open LLM claiming to beat much larger models is worth scrutiny given how common inflated benchmark claims are in this space.",
+  "analysis": "Marlin-4B is presented as a 2.6GB language model that reportedly outperforms Mistral 24B and Gemma 12B while running much faster, at 115 tokens per second. If true, this would be a notable efficiency result, since it implies a dramatically smaller model matching far larger ones on whatever benchmarks were used. Claims like this need scrutiny around benchmark selection, since small models often win narrowly scoped tests while losing generality. Still, efficient small models are commercially and technically important given the costs of running large ones, so this is worth a skeptical read.",
+  "authors": [
+    "CostasSarantino"
+  ],
+  "hn_id": 51105330,
+  "points": 448,
+  "image_url": "https://opengraph.githubassets.com/530cc69e95dbf52f15ba46c77169afabdb3b3ea7b29ffe0d9fcbaa9f033372fa/simeronAI/marlin",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

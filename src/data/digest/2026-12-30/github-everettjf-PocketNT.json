@@ -1,0 +1,16 @@
+{
+  "title": "everettjf/PocketNT",
+  "source": "github",
+  "url": "https://github.com/everettjf/PocketNT",
+  "date": "2026-12-30",
+  "tags": [
+    "C++"
+  ],
+  "interest_score": 7,
+  "why_read": "A user-mode NT kernel letting Windows programs run natively on Android without a VM is a genuinely interesting low-level compatibility engineering feat.",
+  "analysis": "PocketNT implements a user-mode reimplementation of the Windows NT kernel interface on Android, letting unmodified Windows binaries run without a full virtual machine, using native execution for ARM64 code and Windows' own built-in translator for x64 and x86 binaries. This is conceptually similar in spirit to projects like Wine but targeting mobile ARM hardware and leaning on Microsoft's own translation layer for non-native instruction sets. Pulling this off requires reimplementing enough of the NT system call and loader semantics to satisfy real Windows executables, which is a serious compatibility engineering challenge. This is a solid technical project for engineers interested in OS compatibility layers, emulation, and binary translation.",
+  "authors": [],
+  "stars": 2450,
+  "image_url": "https://opengraph.githubassets.com/acb96e19301d1d31574cffd3fdbf8d4d5a73efb271a0b0f1ccae2057e3bfa147/everettjf/PocketNT",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

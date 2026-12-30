@@ -1,0 +1,23 @@
+{
+  "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.45385",
+  "date": "2026-12-30",
+  "tags": [
+    "cs.CL",
+    "cs.AI"
+  ],
+  "interest_score": 7,
+  "why_read": "A clever systems-level trick to offload adapter memory to CPU RAM, letting fine-tuning scale past GPU memory limits with good reported gains.",
+  "analysis": "LexA is a parameter-efficient fine-tuning method that keeps a large bank of lexical pattern embeddings in ordinary CPU memory rather than GPU memory, while only a small gating module lives on the GPU. By predicting which lexical entries will be needed, it can prefetch them efficiently, letting the method scale to far more adaptation capacity without inflating GPU memory use. The reported numbers are striking: accuracy jumps from 26.65% to 88.76% on a synthetic benchmark just by growing the lexical bank, while GPU-side parameters stay fixed. This matters for anyone fine-tuning language models on memory-constrained hardware, since it suggests a practical way to add knowledge capacity cheaply.",
+  "authors": [
+    "Woomin Song",
+    "JB Kim",
+    "Daewon Choi",
+    "Saket Dingliwal",
+    "Jinwoo Shin",
+    "Aram Galstyan"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "yetone/alma",
+  "source": "github",
+  "url": "https://github.com/yetone/alma",
+  "date": "2026-12-30",
+  "tags": [
+    "Go"
+  ],
+  "interest_score": 5,
+  "why_read": "An AI agent harness with a cross-platform GUI client, part of a growing crowd of general-purpose AI agent frameworks.",
+  "analysis": "Alma appears to be a client application and harness for running AI agents, paired with something called 'herdr', across desktop and mobile platforms. The project's broad platform support, covering macOS, Windows, Linux, iOS, and Android, is a notable engineering undertaking in itself. However, the description is thin on what makes its agent architecture or capabilities distinct from the many other AI agent frameworks currently being released. Worth a glance for engineers tracking the agent tooling space, but not clearly differentiated from competitors based on this description alone.",
+  "authors": [],
+  "stars": 8053,
+  "image_url": "https://opengraph.githubassets.com/63fb9c64e8f7061e0ed887597e42c4b943377f425050dee7fd347648fda02489/yetone/alma",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

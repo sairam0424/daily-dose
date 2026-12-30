@@ -1,0 +1,19 @@
+{
+  "title": "CI/CD is underrated",
+  "source": "devto",
+  "url": "https://dev.to/thomasbnt/cicd-is-underrated-40j9",
+  "date": "2026-12-30",
+  "tags": [
+    "devops",
+    "github",
+    "cicd",
+    "productivity"
+  ],
+  "interest_score": 4,
+  "why_read": "A general, fairly basic overview of common CI/CD optimization tips without much novel insight beyond standard best practices.",
+  "analysis": "This post covers well-known CI/CD optimization advice such as caching dependencies, avoiding redundant runner time, managing secrets properly, and reducing YAML duplication across pipelines, framed around GitHub Actions. None of the content presented in the excerpt is new or surprising to experienced engineers who already follow standard DevOps practices. It could be a useful primer for less experienced developers getting into CI/CD, but doesn't offer deep technical insight for a digest aimed at engineers wanting more advanced or novel content.",
+  "authors": [],
+  "reactions": 26,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmwlp5t2wov5o9kptq0xn.webp"
+}

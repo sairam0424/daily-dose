@@ -1,0 +1,23 @@
+{
+  "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.45380",
+  "date": "2026-12-30",
+  "tags": [
+    "cs.CL"
+  ],
+  "interest_score": 8,
+  "why_read": "A rigorous and genuinely useful critique showing that fine-tuning can inflate benchmark scores by making models more likely to be graded as correct, without actually improving correctness.",
+  "analysis": "The paper shows that after supervised fine-tuning on GSM8K math problems, a model's measured benchmark score goes up mainly because an automated grader accepts more of its answers, not because the answers are more often actually correct. In fact, extracted-answer accuracy dropped by nearly 11 percentage points on the very same questions where acceptance rose, meaning a chunk of the apparent gain is now-accepted wrong answers. They test this across 15 model checkpoints and multiple benchmarks and even show the accuracy effect flips sign under different generation-length settings, suggesting metric and evaluation-protocol choices can completely change the reported verdict on a training method. This is a methodologically important result for anyone building or evaluating fine-tuned language models, since it exposes a real failure mode in how benchmark 'improvements' get reported.",
+  "authors": [
+    "Kinga Tshering",
+    "Sumon Das",
+    "Shahriyar Zaman Ridoy",
+    "Md. Samiul Alim",
+    "Azmine Toushik Wasi",
+    "Dong-Kyu Chae",
+    "Mohammad Ali Moni"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

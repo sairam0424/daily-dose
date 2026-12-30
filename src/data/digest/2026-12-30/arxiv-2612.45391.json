@@ -1,0 +1,24 @@
+{
+  "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.45391",
+  "date": "2026-12-30",
+  "tags": [
+    "cs.AI"
+  ],
+  "interest_score": 5,
+  "why_read": "An interesting but narrow research idea about agents that write code to control video generation, with modest reported gains.",
+  "analysis": "Reelvolve is a system where an AI agent writes 3D scene-description code to steer a video-generating model, and then iteratively rewrites its own code and strategies based on experiment results from past runs. The core technical problem is balancing how much the code should rigidly control the video versus letting the video model freely interpret it, called under-following and over-following. The reported improvement is modest, around 6-7% over a baseline agent, and relies on a newly introduced benchmark that isn't independently validated. This is a reasonably creative agent-design paper but the gains are incremental and mostly relevant to people working specifically on video generation pipelines.",
+  "authors": [
+    "Merrick Lei",
+    "Yujia Zhang",
+    "Longbin Ji",
+    "Kaifei Wang",
+    "Xiaodi Li",
+    "Le Wang",
+    "Quande Liu",
+    "Xi Chen"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

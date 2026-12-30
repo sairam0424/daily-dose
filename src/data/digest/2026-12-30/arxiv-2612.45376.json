@@ -1,0 +1,17 @@
+{
+  "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.45376",
+  "date": "2026-12-30",
+  "tags": [
+    "cs.LG"
+  ],
+  "interest_score": 8,
+  "why_read": "A genuinely clever and well-tested technique for detecting whether RL training logs about reward signals were falsified, by reverse-engineering reward information directly from model weight changes.",
+  "analysis": "The core idea is that during reinforcement learning, each training step nudges token probabilities up or down according to whether a response scored above or below average, and these nudges leave a decodable signature in the weight changes between checkpoints. The authors show they can recover which responses were actually rewarded with very high accuracy across model sizes from 8B up to 120B parameters, and across different optimizers like AdamW and PPO, correctly identifying falsified reward logs in the vast majority of test cases. One important limitation they report is that the technique breaks when a particular optimizer variant, Pure Muon, updates the output matrix directly, which removes the exploitable signal. This is a notable result for AI safety and auditing because it offers an independent, cryptography-adjacent way to verify what a model was actually trained to do, rather than trusting a vendor's self-reported training log.",
+  "authors": [
+    "Ely Sheikh"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

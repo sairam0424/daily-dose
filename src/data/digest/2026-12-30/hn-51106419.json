@@ -1,0 +1,17 @@
+{
+  "title": "Europe's Electricity, Live",
+  "source": "hn",
+  "url": "https://380kv.eu/",
+  "date": "2026-12-30",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "A live data visualization of Europe's power grid is a nice engineering and data visualization example but not deeply technical content itself.",
+  "analysis": "This is apparently a live dashboard or visualization showing real-time electricity generation and consumption data across European countries. These kinds of projects are interesting for how they handle streaming data aggregation, grid-mix visualization, and cross-border energy data standards. It's more of a data journalism or dashboard project than a deep technical write-up, so its appeal is mostly to people interested in energy systems or dataviz craft. Worth a look for the dataset and presentation, less so for any novel engineering technique.",
+  "authors": [
+    "plurby"
+  ],
+  "hn_id": 51106419,
+  "points": 586,
+  "image_url": "https://380kv.eu/og.png?v=63510d42",
+  "favicon_url": "https://380kv.eu/favicon.svg"
+}

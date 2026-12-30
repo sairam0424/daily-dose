@@ -1,0 +1,16 @@
+{
+  "title": "context-dot-dev/blood-browser",
+  "source": "github",
+  "url": "https://github.com/context-dot-dev/blood-browser",
+  "date": "2026-12-30",
+  "tags": [
+    "JavaScript"
+  ],
+  "interest_score": 5,
+  "why_read": "A from-scratch headless browser implementation in a single file is an ambitious systems project worth a look for its engineering scope.",
+  "analysis": "This project claims to implement a headless browser from scratch, including HTML and Markdown rendering, screenshot capture, and compatibility layers for Playwright, Puppeteer, Selenium, and MCP, all within one file in the 'Blood' language. Building a browser engine from scratch is an enormous undertaking, so if genuine, this would be a notable feat of low-level engineering, though claims this broad deserve skepticism until tested. The compatibility with multiple automation frameworks suggests it's targeting browser-automation and scraping workflows as a lightweight alternative to Chromium-based headless browsers. It's worth investigating for engineers interested in browser internals or automation tooling, with appropriate caution about the project's actual maturity.",
+  "authors": [],
+  "stars": 4975,
+  "image_url": "https://opengraph.githubassets.com/6a0ea821e5634757c0f7c383bdac9b6ac8fc75c42e5c06b253c028fba95573e3/context-dot-dev/blood-browser",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}
