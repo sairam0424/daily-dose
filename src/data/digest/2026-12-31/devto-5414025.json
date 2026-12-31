@@ -1,0 +1,19 @@
+{
+  "title": "Day 37 of Building CrowdWide — Another Social Platform? Yeah, I Know What You're Thinking. 💀",
+  "source": "devto",
+  "url": "https://dev.to/startupcafe/day-37-of-building-crowdwide-another-social-platform-yeah-i-know-what-youre-thinking-3ej0",
+  "date": "2026-12-31",
+  "tags": [
+    "buildinpublic",
+    "webdev",
+    "opensource",
+    "community"
+  ],
+  "interest_score": 1,
+  "why_read": "A personal build-log update for a small hobby social platform with minimal technical detail and tiny user numbers.",
+  "analysis": "This is a casual day-37 progress update for a solo-built social media platform called CrowdWide, focused on community voting for a platform currency name and basic usage stats like 26 members and 172 posts. There is no architecture discussion, code walkthrough, or engineering challenge described in the excerpt, just informal narration and screenshots of a naming poll. It reads as a personal blog-style update rather than content offering transferable technical knowledge. It may interest a small hobbyist audience following the project but has little value for a general technical digest.",
+  "authors": [],
+  "reactions": 41,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuh6tis0v7rs8yii9tfju.png"
+}

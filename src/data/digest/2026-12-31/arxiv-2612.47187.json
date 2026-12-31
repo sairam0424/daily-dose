@@ -1,0 +1,19 @@
+{
+  "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.47187",
+  "date": "2026-12-31",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ],
+  "interest_score": 6,
+  "why_read": "A thoughtful approach to combining learned perceptual models with rule-based analytic models for forecasting, tested on real storm data.",
+  "analysis": "This paper tackles the problem of combining two different kinds of predictors: one trained from raw visual data, and one built from known physical equations, so they can correct each other's errors over time. The method, called bidirectional function alignment, lets each predictor use the other's past outputs as extra context without forcing both into an identical representation. Tested on simulations and real storm nowcasting, the coupled system beats single unified models on accuracy over multiple prediction steps. This matters for any domain where you have both noisy sensor data and known physical rules, such as weather or robotics, because it offers a principled way to blend them without losing either model's strengths.",
+  "authors": [
+    "Yuxuan Wu",
+    "Gus Xia"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.47169",
+  "date": "2026-12-31",
+  "tags": [
+    "cs.LG"
+  ],
+  "interest_score": 5,
+  "why_read": "A useful empirical benchmark paper showing self-supervised sequence encoders don't transfer as cleanly across tasks as hoped, with a nod toward a practical fusion fix.",
+  "analysis": "Self-supervised learning aims to produce general-purpose data representations usable for many downstream tasks without needing labels during pretraining, and this paper builds a large benchmark covering 12 datasets and four domains of sequence data to test that generality. Their main finding is sobering: no single pretrained encoder or label-free selection metric reliably picks the best model checkpoint across different downstream tasks. They also test a fusion approach, combining representations selected for different tasks, which sometimes beats either individual encoder across all tasks without increasing dimensionality beyond the larger original embedding. This is a solid, useful empirical contribution for people building or evaluating self-supervised sequence models, mainly valuable as a caution against assuming one encoder generalizes well everywhere.",
+  "authors": [
+    "Egor Surkov",
+    "Andrey Savochkin",
+    "Grigorii Gulii",
+    "Konstantin Sozykin",
+    "Dmitry Osin",
+    "Albert Bogdanov",
+    "Aleksei Shestov",
+    "Artem Sakhno",
+    "Maksim Makarenko",
+    "Andrey Savchenko",
+    "Evgeny Burnaev",
+    "Egor Shvetsov"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

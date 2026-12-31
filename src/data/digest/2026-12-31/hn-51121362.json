@@ -1,0 +1,16 @@
+{
+  "title": "Down the USB-C rabbit hole",
+  "source": "hn",
+  "url": "https://chuck.is/usb-c/",
+  "date": "2026-12-31",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A deep dive into USB-C's surprisingly complex electrical and protocol layers is the kind of practical hardware knowledge engineers rarely get elsewhere.",
+  "analysis": "USB-C is deceptively complicated, bundling power delivery negotiation, alternate modes for video and other protocols, and varying cable capabilities behind one connector shape. An article going 'down the rabbit hole' likely covers how cables and devices negotiate power and data modes, and why seemingly identical cables can behave very differently. This is valuable practical knowledge for anyone doing hardware or embedded work, since USB-C compatibility issues are a common real-world headache. The high engagement and comment count suggest it resonates with people who have been burned by USB-C quirks.",
+  "authors": [
+    "speckx"
+  ],
+  "hn_id": 51121362,
+  "points": 308,
+  "favicon_url": "https://chuck.is/favicon.ico"
+}

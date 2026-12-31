@@ -1,0 +1,20 @@
+{
+  "title": "Toner: Improving Muon and AdamW with Input Geometry",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.47176",
+  "date": "2026-12-31",
+  "tags": [
+    "cs.LG"
+  ],
+  "interest_score": 7,
+  "why_read": "A concrete, measurable optimizer improvement for transformer training that reports real token and time savings at scale.",
+  "analysis": "Transformer layers receive inputs that are heavily skewed toward a few directions, but common optimizers like Muon and AdamW don't account for this skew when deciding how to update weights. Toner introduces a preconditioning step that reshapes updates based on how input directions vary, making training more efficient without changing the underlying optimizer's core idea. Tested up to 1.2 billion parameters, the method reportedly saves over 13% of training tokens at one batch size and over 22% at a larger batch size, with minimal added training time. This is a relatively rare case of an optimizer tweak with concrete, reproducible efficiency numbers rather than just theoretical justification, which matters a lot given how expensive large model training is.",
+  "authors": [
+    "Mohamad Amin Mohamadi",
+    "Kaiyue Wen",
+    "Tianhao Wang",
+    "Zhiyuan Li"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

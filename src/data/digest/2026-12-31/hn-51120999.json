@@ -1,0 +1,16 @@
+{
+  "title": "Ladybird is now available for Windows",
+  "source": "hn",
+  "url": "https://ladybird.org/posts/windows-alpha/",
+  "date": "2026-12-31",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A genuinely independent, from-scratch browser engine shipping on a new platform is a notable milestone for web engine diversity.",
+  "analysis": "Ladybird is a browser engine built from scratch, not based on Chromium, WebKit, or Gecko, aiming for standards-compliant rendering with a small independent codebase. Porting it to Windows is a significant engineering lift because the project has mostly targeted Linux and macOS, requiring work on windowing, graphics, and system integration layers. This matters for engineers because browser engine diversity affects the whole web platform's health and is extremely rare to see attempted successfully. The high comment count suggests real technical discussion about the port's maturity and limitations.",
+  "authors": [
+    "frabjoused"
+  ],
+  "hn_id": 51120999,
+  "points": 904,
+  "favicon_url": "https://ladybird.org/assets/img/ladybird_favicon.png"
+}

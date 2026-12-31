@@ -1,0 +1,19 @@
+{
+  "title": "A Rust GPU Driver Against NVIDIA's Own: Gemma 4 on an RTX 3050, Side by Side",
+  "source": "devto",
+  "url": "https://dev.to/gde/a-rust-gpu-driver-against-nvidias-own-gemma-4-on-an-rtx-3050-side-by-side-57lj",
+  "date": "2026-12-31",
+  "tags": [
+    "gemma",
+    "nvidia",
+    "rust",
+    "llamacpp"
+  ],
+  "interest_score": 6,
+  "why_read": "A concrete, benchmarked comparison between a clean-room Rust NVIDIA driver and the official driver running a real LLM workload is unusually solid, practical systems content.",
+  "analysis": "This article compares nvdriver, a from-scratch open-source Rust kernel driver for NVIDIA GPUs, against NVIDIA's official proprietary driver, running the same LLM inference workload on the same hardware. The headline result is that both drivers perform within 0.2% of each other and produce identical model outputs, which is a meaningful validation of the Rust driver's correctness and performance. It also identifies that a specific llama.cpp flag for GPU-side token sampling gives a consistent roughly 12% speed boost on both drivers, and that a memory clock offset adds another small gain. This is useful, reproducible systems-level benchmarking work that matters for anyone interested in open-source GPU driver efforts or local LLM inference tuning.",
+  "authors": [],
+  "reactions": 16,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fxbill9%2Fnvdriver-rtx3050-gemma4%2Fmain%2Fdevto-cover.0ced49be.jpg"
+}

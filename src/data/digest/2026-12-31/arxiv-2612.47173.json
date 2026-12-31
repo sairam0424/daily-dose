@@ -1,0 +1,20 @@
+{
+  "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.47173",
+  "date": "2026-12-31",
+  "tags": [
+    "cs.LG",
+    "math.DS"
+  ],
+  "interest_score": 5,
+  "why_read": "A dense theoretical analysis of when generative flow-matching models memorize versus generalize, useful mainly for researchers working on diffusion-style generative model theory.",
+  "analysis": "Flow matching is a technique behind many modern generative models, and this paper proves that the mathematically exact version of it, as opposed to the trained approximation, tends to just reproduce exact training examples. It analyzes under what conditions common tricks like adding label noise, using classifier-free guidance, or combining multiple conditional generations can make the model's outputs move away from memorized training points. The math is fairly intricate, deriving exact thresholds for when combined predictions will blend two classes versus collapse to one. This is a niche but legitimate theoretical contribution for people studying why guided generative sampling produces novel versus memorized outputs, though it's unlikely to be of broad interest outside generative modeling theory circles.",
+  "authors": [
+    "Khoi Tran",
+    "Minh-Khang Tran",
+    "Minh-Hieu Duong"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Shrooms.md – recreational drugs for your agent",
+  "source": "hn",
+  "url": "https://github.com/xraymemory/shrooms.md",
+  "date": "2026-12-31",
+  "tags": [],
+  "interest_score": 4,
+  "why_read": "A quirky, joke-adjacent project about giving AI agents simulated 'recreational drugs' via prompt files is more novelty than substance.",
+  "analysis": "This appears to be a satirical or experimental project that frames prompt-engineering tricks as 'drugs' that alter an AI agent's behavior, likely by injecting unusual system prompts or parameter changes. It's an amusing take on how fragile and manipulable LLM agent behavior is through text-based interventions. The technical content is probably thin, serving more as commentary on prompt engineering culture than a rigorous tool. Worth a skim for entertainment value but unlikely to teach anything deeply new about agent architecture.",
+  "authors": [
+    "idempotent_"
+  ],
+  "hn_id": 51120843,
+  "points": 390,
+  "image_url": "https://opengraph.githubassets.com/c4db5038ac82bbd5f2a13b7a4f938b6c9cd99f7bff5d4086c40b7ccf86fe809b/xraymemory/shrooms.md",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

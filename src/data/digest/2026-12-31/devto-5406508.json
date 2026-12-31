@@ -1,0 +1,19 @@
+{
+  "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
+  "source": "devto",
+  "url": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
+  "date": "2026-12-31",
+  "tags": [
+    "opensource",
+    "githubactions",
+    "cli",
+    "ai"
+  ],
+  "interest_score": 3,
+  "why_read": "A release announcement for a changelog-automation bot, useful mainly to teams who already use or are evaluating this specific tool.",
+  "analysis": "This is a v1.0.0 launch post for changelog-bot, an open-source tool that automates generating changelogs and release notes from commit history or pull requests. The excerpt is mostly a thank-you to contributors and a narrative about the project's history rather than a technical breakdown of how the tool works internally. There's no detail here on the underlying approach, such as how it classifies changes or extracts the 'why' behind commits, which would be the actually interesting engineering part. It's a reasonable tool for teams maintaining multiple OSS projects, but this particular post is community announcement, not technical content.",
+  "authors": [],
+  "reactions": 65,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd26d17is4xtxta6d6erw.gif"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "How LLMs work, an intuitive and visual guide",
+  "source": "hn",
+  "url": "https://www.jonathanlhuang.com/llms/",
+  "date": "2026-12-31",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A well-regarded visual explainer of LLM mechanics is useful for engineers who want intuition without wading through papers.",
+  "analysis": "This is an educational resource that tries to explain how large language models work using visual diagrams and intuitive analogies rather than heavy math. These guides are valuable because transformer internals like attention and token prediction are often taught in ways that obscure the basic mechanics. The high engagement suggests it succeeds at making the concepts accessible to a broad technical audience. It's not novel research, but a good synthesis of existing knowledge is still useful for ramping up newer engineers or filling gaps.",
+  "authors": [
+    "jonathanhuang"
+  ],
+  "hn_id": 51120884,
+  "points": 727
+}

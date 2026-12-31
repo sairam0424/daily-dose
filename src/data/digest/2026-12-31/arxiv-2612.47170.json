@@ -1,0 +1,20 @@
+{
+  "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.47170",
+  "date": "2026-12-31",
+  "tags": [
+    "cs.RO",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "interest_score": 7,
+  "why_read": "A rigorous critique of how robot-policy evaluators are validated, showing rank correlation is a weak and sometimes misleading metric for real deployment decisions.",
+  "analysis": "Robot learning researchers often use automatic scoring methods to decide which trained policy to actually deploy on physical robots, and this paper argues the standard validation metric, rank correlation with human judgment, hides serious practical risks. They introduce a 'selection regret' measure that quantifies how much worse an evaluator's chosen policy actually is compared to the true best one, tested across real benchmarks with thousands of robot episodes. They find cases where evaluators with statistically similar correlation scores pick policies differing by double-digit success-rate points, and that many published evaluator correlations can't even be distinguished from zero with statistical confidence. This is a solid methodological contribution that should make practitioners more skeptical of evaluator benchmarks commonly cited in robot learning papers.",
+  "authors": [
+    "Dongda Li",
+    "Senem Velipasalar"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}
