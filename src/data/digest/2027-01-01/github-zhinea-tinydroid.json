@@ -1,0 +1,16 @@
+{
+  "title": "zhinea/tinydroid",
+  "source": "github",
+  "url": "https://github.com/zhinea/tinydroid",
+  "date": "2027-01-01",
+  "tags": [
+    "Rust"
+  ],
+  "interest_score": 8,
+  "why_read": "A genuinely impressive systems engineering feat: running Android apps without a VM in just 50MB of RAM, across desktop and browser.",
+  "analysis": "TinyDroid claims to run Android 11 applications in a single process without the usual heavyweight virtual machine, fitting within 50MB of RAM, and working across Windows, Linux, and even in-browser. This is a serious low-level systems engineering challenge, since Android normally depends on a full Linux kernel, ART runtime, and numerous system services. If the claims hold up, it would be of strong interest to people working on emulation, app compatibility layers, or lightweight sandboxing. The project's popularity (4400+ stars) and scope suggest real technical substance worth digging into.",
+  "authors": [],
+  "stars": 4422,
+  "image_url": "https://repository-images.githubusercontent.com/1514605974/b9e1f55d-9206-46ee-a8dc-e9619262f5f4",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

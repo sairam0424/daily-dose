@@ -1,0 +1,20 @@
+{
+  "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.49149",
+  "date": "2027-01-01",
+  "tags": [
+    "cs.CV",
+    "cs.LG"
+  ],
+  "interest_score": 5,
+  "why_read": "A focused computer vision paper on speeding up 3D object localization by reading NeRF model weights directly instead of rendering images, with solid quantitative comparisons.",
+  "analysis": "This work explores 'weight-space learning,' training neural networks to read 3D bounding boxes directly out of the internal weights of a trained NeRF scene representation rather than rendering and analyzing images. Using a triplane-based NeRF fit to over 12,000 real-world scenes, their best method is dramatically faster (11.5ms vs 450ms per scene) than rendering multiple views and running a standard detector, though it trades off some accuracy. It's a solid, well-quantified engineering tradeoff study rather than a conceptual breakthrough, of interest mainly to people working in neural scene representations and 3D perception.",
+  "authors": [
+    "Azeez Abdikarim",
+    "Simon Matern",
+    "Olaf Hellwich"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "constantterm/gln",
+  "source": "github",
+  "url": "https://github.com/constantterm/gln",
+  "date": "2027-01-01",
+  "tags": [
+    "Lean"
+  ],
+  "interest_score": 5,
+  "why_read": "A project written in Lean with no description provided, likely related to formal verification or theorem proving given the language choice.",
+  "analysis": "The repository 'gln' is written in Lean, a language primarily used for formal mathematics and program verification, with no description given to clarify its purpose. Given Lean's niche but highly technical user base, a project reaching nearly 3,000 stars suggests it could be a notable library, tactic, or proof tool, but without more context the specific contribution is unknown. Readers interested in formal methods or theorem proving might want to investigate further, but the lack of a description limits how much can be judged here.",
+  "authors": [],
+  "stars": 2992,
+  "image_url": "https://opengraph.githubassets.com/c00ea941a89507053462bef901b8c2ec7433f8ed25d755f0de3efcb9fda89f46/constantterm/gln",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

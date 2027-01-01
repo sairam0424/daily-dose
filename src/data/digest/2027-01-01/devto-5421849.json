@@ -1,0 +1,17 @@
+{
+  "title": "In 2027, I Want to Ask “What Happened Next?” More Often",
+  "source": "devto",
+  "url": "https://dev.to/xulingfeng/in-2027-i-want-to-ask-what-happened-next-more-often-mnc",
+  "date": "2027-01-01",
+  "tags": [
+    "devchallenge",
+    "newyearchallenge"
+  ],
+  "interest_score": 2,
+  "why_read": "A personal reflective essay about a writer's year on Dev.to, with only a brief technical anecdote about reducing AI testing costs.",
+  "analysis": "This post is largely a personal retrospective about the author's writing journey on Dev.to, including a shift into writing workplace fiction, with only a passing reference to an earlier technical post about cutting AI test automation costs by replacing vision-model calls with Playwright's built-in checks. The underlying technical insight, that many vision-model calls for UI testing could be replaced by existing deterministic tools, is mildly interesting but is not actually elaborated on here. As presented, this is mostly a reflective year-end essay rather than a technical piece.",
+  "authors": [],
+  "reactions": 110,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6qmjo73lvj5ma81vu3y7.png"
+}

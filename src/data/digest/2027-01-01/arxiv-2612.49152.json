@@ -1,0 +1,20 @@
+{
+  "title": "Threat Protection Configuration for AI-Assisted Programming",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.49152",
+  "date": "2027-01-01",
+  "tags": [
+    "cs.HC",
+    "cs.AI",
+    "cs.SE"
+  ],
+  "interest_score": 6,
+  "why_read": "A human-computer interaction study on designing configurable safeguards against overreliance on AI coding assistants, relevant to educators and team leads.",
+  "analysis": "This paper tackles a genuinely underexplored problem: how instructors, mentors, or team leads can configure AI coding assistants to protect long-term goals like learning and code quality, even though they don't control how individual programmers use the tool. The authors developed 'Threat Protection Configurations,' a framework letting stakeholders define threat models (knowledge threats and implementation threats) and attach interventions to them, validated through a survey, co-design sessions, and a 12-participant user study. It's a thoughtful socio-technical contribution rather than a raw engineering result, useful for those thinking about AI-assisted programming policy in classrooms or organizations. The paper also honestly reports challenges like circumvention and privacy concerns rather than overselling the solution.",
+  "authors": [
+    "Chao Zhang",
+    "Abe Davis"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

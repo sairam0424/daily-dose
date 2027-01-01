@@ -1,0 +1,27 @@
+{
+  "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.49156",
+  "date": "2027-01-01",
+  "tags": [
+    "q-bio.NC",
+    "cs.LG"
+  ],
+  "interest_score": 7,
+  "why_read": "A neuroscience/ML paper proposing a clever in-context calibration method for brain-computer interfaces that removes the need for costly retraining across subjects.",
+  "analysis": "PANEA addresses a real bottleneck in brain-computer interfaces: neural recordings differ enough between individuals, sessions, and species that decoders normally need retraining or new embeddings each time. Instead, PANEA uses a small number of calibration trials to infer a functional description of each neural channel on the fly, then combines this with live neural data to predict movement without updating any model weights. It generalizes from monkey motor data to unseen monkeys, new body parts, and even human motor imagery, and calibration takes under two seconds versus much longer fine-tuning for competing methods. This is a substantive technical contribution with real implications for making BCIs more practical and universal.",
+  "authors": [
+    "Mu Nan",
+    "Changmin Chen",
+    "Chenghan Xie",
+    "Yujie Sun",
+    "Yiheng Zhang",
+    "Chunfeng Song",
+    "Michael Häusser",
+    "Zhiguo Zhang",
+    "He Cui",
+    "Andrew F. Luo"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

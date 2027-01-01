@@ -1,0 +1,15 @@
+{
+  "title": "Performance Prompts",
+  "source": "hn",
+  "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+  "date": "2027-01-01",
+  "tags": [],
+  "interest_score": 4,
+  "why_read": "Likely about prompt engineering techniques for performance optimization tasks, a topic of practical but fairly narrow appeal.",
+  "analysis": "The title 'Performance Prompts' suggests a discussion of prompt engineering strategies, possibly aimed at getting AI models to help with code performance tuning or benchmarking. Without an abstract, the exact scope and rigor are unclear, and the topic is inherently soft (prompt wording) rather than a hard technical result. Moderate engagement suggests some practical utility but not a landmark technical contribution.",
+  "authors": [
+    "mfrw"
+  ],
+  "hn_id": 51131787,
+  "points": 310
+}

@@ -1,0 +1,32 @@
+{
+  "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.49157",
+  "date": "2027-01-01",
+  "tags": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+  ],
+  "interest_score": 7,
+  "why_read": "A detailed robotics paper tackling the real engineering problem of smooth, human-like whole-body control in humanoid robots trained from huge amounts of human video.",
+  "analysis": "AnthroVLA is a humanoid robot control system that splits decision-making into a high-level policy predicting just hand and foot poses, pretrained on 50,000 hours of human video, and a separate whole-body motion tracker trained on 4,000 hours of human motion capture. Its key technical contribution is 'anchored real-time chunking,' a method for executing planned motion segments in a moving body-relative frame so that robot movements don't pause or jerk between chunks. Tested on a real Unitree G1 humanoid across four manipulation-and-walking tasks, it reached an 82.5% success rate with smoother motion than human teleoperation. The result is a meaningful, measurable improvement on a well-known pain point in humanoid robotics: smooth continuous whole-body coordination.",
+  "authors": [
+    "Xuchuan Chen",
+    "Zekun Qi",
+    "Yintianrun Zhang",
+    "Ruixi Yu",
+    "Dairu Liu",
+    "Luyang Niu",
+    "Yuxuan Wan",
+    "Weiheng Liu",
+    "Zekai Li",
+    "Chenghuai Lin",
+    "Yingsheng Zhang",
+    "Zhuo Cao",
+    "He Wang",
+    "Li Yi"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

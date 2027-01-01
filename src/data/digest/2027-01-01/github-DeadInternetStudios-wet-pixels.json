@@ -1,0 +1,16 @@
+{
+  "title": "DeadInternetStudios/wet-pixels",
+  "source": "github",
+  "url": "https://github.com/DeadInternetStudios/wet-pixels",
+  "date": "2027-01-01",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 4,
+  "why_read": "An AI-driven pixel art generation toolkit with real-time lighting integration for game engines, interesting mainly to indie game developers.",
+  "analysis": "Wet Pixels is pitched as an AI agent skill plus Python toolkit that generates pixel art with dynamic, real-time 3D lighting and weather effects inside engines like Godot. The technical interest here is moderate: combining generative AI art workflows with real-time lighting systems is a practical but fairly niche problem for indie game development pipelines. Without more detail on the underlying generation method or lighting integration approach, it's hard to assess novelty versus just a convenient packaging of existing techniques. It's useful to a specific audience of game developers more than general software engineers.",
+  "authors": [],
+  "stars": 3926,
+  "image_url": "https://repository-images.githubusercontent.com/1518415022/a486aa0f-932e-4107-906a-5940236a38d5",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

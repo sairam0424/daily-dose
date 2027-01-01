@@ -1,0 +1,17 @@
+{
+  "title": "Grok 5",
+  "source": "hn",
+  "url": "https://spacexsi.com/news/grok-5",
+  "date": "2027-01-01",
+  "tags": [],
+  "interest_score": 5,
+  "why_read": "A major model release announcement is worth noting for engineers tracking the frontier, but without technical detail here it's mostly a product update.",
+  "analysis": "This is a bare title referencing 'Grok 5,' presumably xAI's next large language model release, with no abstract or technical detail provided. The engagement is high because any frontier model launch draws attention, but the actual content of the discussion (benchmarks, architecture, pricing) isn't captured in the title. Its interest depends entirely on what specific capabilities or comparisons the discussion reveals, which can't be judged from this listing alone.",
+  "authors": [
+    "jdoliner"
+  ],
+  "hn_id": 51138528,
+  "points": 690,
+  "image_url": "https://spacexsi.com/images/news-covers/cards/grok-5.png",
+  "favicon_url": "https://spacexsi.com/favicon.ico?favicon.20vf3wo2fe309.ico?dpl=171e1e6575cae28df62033340afe0efecea57dd8"
+}

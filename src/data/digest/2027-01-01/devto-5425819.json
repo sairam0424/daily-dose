@@ -1,0 +1,18 @@
+{
+  "title": "Open source got me 0 contributors. Going private got me 130 users",
+  "source": "devto",
+  "url": "https://dev.to/startupcafe/open-source-got-me-0-contributors-going-private-got-me-130-users-3297",
+  "date": "2027-01-01",
+  "tags": [
+    "opensource",
+    "discuss",
+    "startup"
+  ],
+  "interest_score": 5,
+  "why_read": "A candid personal account of open-source contributor dynamics, offering a commonly-needed lesson about why 'asking for contributors' doesn't work before a project has real users.",
+  "analysis": "This post recounts a founder's experience getting zero contributors despite open-sourcing a project and even offering to pay for pull requests, until reframing the problem as needing real users before contributors. The core insight, that open-source contribution typically follows organic usage and personal pain points rather than altruistic or paid recruitment, is a commonly cited but still practically useful lesson for engineers running side projects. It's more of a product/community lesson than a deep technical one, but it's grounded in concrete, relatable experience rather than abstract advice.",
+  "authors": [],
+  "reactions": 80,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1up77u09eh5xskpmvb48.png"
+}

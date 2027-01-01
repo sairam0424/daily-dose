@@ -1,0 +1,15 @@
+{
+  "title": "ChatGPT Desktop uploads local code with training and analytics off",
+  "source": "hn",
+  "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+  "date": "2027-01-01",
+  "tags": [],
+  "interest_score": 7,
+  "why_read": "A concrete, verifiable privacy/security finding about a widely used AI coding tool that engineers should know before enabling it on proprietary code.",
+  "analysis": "This HN item reports that ChatGPT's desktop app uploads local code context to servers even when training and analytics settings are disabled. This matters because many developers assume those toggles fully control data flow, and the discrepancy raises real questions about what 'off' actually means in enterprise privacy settings. The high comment count suggests active technical scrutiny and disagreement over the claim's accuracy and scope. Worth reading for anyone integrating AI assistants into workflows touching sensitive codebases.",
+  "authors": [
+    "ff00rr"
+  ],
+  "hn_id": 51133672,
+  "points": 1312
+}

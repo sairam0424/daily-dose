@@ -1,0 +1,18 @@
+{
+  "title": "Steering and certified editing with nearest prototypes",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.49148",
+  "date": "2027-01-01",
+  "tags": [
+    "cs.LG",
+    "cs.CL"
+  ],
+  "interest_score": 6,
+  "why_read": "A technically rigorous paper on editing facts in language models with provable guarantees that unrelated outputs remain unchanged, addressing a real weakness of existing model-editing methods.",
+  "analysis": "Model editing (changing a specific fact a language model believes) often has side effects that silently corrupt unrelated outputs, and this paper proposes a method using stored reference points in representation space to bound and even certify which prompts are affected. Because each point's influence radius is set geometrically rather than tuned, the method can mathematically guarantee, for most inputs, that predictions are provably unchanged after an edit. Tested on 2,000 edits to Llama-3-8B-Instruct, it achieves strong success rates while disturbing unrelated knowledge far less than comparable weight-editing methods, and also extends to steering classifier outputs safely. This is a solid piece of interpretability/safety engineering with measurable, verifiable guarantees rather than just empirical claims.",
+  "authors": [
+    "Akshay Balsubramani"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}
