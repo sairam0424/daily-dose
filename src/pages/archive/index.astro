@@ -1,12 +1,20 @@
 ---
 import { getCollection } from 'astro:content';
+import DateFinder from '../../components/DateFinder.astro';
 import DigestPreviewCard from '../../components/DigestPreviewCard.astro';
 import Logo from '../../components/Logo.astro';
+import MonthCalendar from '../../components/MonthCalendar.astro';
 import PreferenceControls from '../../components/PreferenceControls.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
 import Layout from '../../layouts/Layout.astro';
+import {
+  buildCalendarMonths,
+  formatLongDate,
+  splitByRecency,
+} from '../../lib/archiveCalendar.js';
 import { groupEntriesByDate } from '../../lib/digestGrouping.js';
 import { isFlagEnabled } from '../../lib/featureFlags.js';
+import { interestTier } from '../../lib/interestTier.js';
 import { safeJsonLdString } from '../../lib/jsonLd.js';
 
 const devModeEnabled = isFlagEnabled(import.meta.env.ENABLE_DEV_MODE);
@@ -19,6 +27,28 @@ const devModeEnabled = isFlagEnabled(import.meta.env.ENABLE_DEV_MODE);
 const showArchivePreviewImages = isFlagEnabled(import.meta.env.ENABLE_ARCHIVE_PREVIEW_IMAGES);
 const allEntries = await getCollection('digest');
 const dateGroups = groupEntriesByDate(allEntries);
+
+const days = dateGroups.map((group) => ({
+  date: group.date,
+  storyCount: group.entries.length,
+  mustReadCount: group.entries.filter(
+    (entry) => interestTier(entry.data.interest_score) === 'must-read',
+  ).length,
+  leadTitle: group.entries[0].data.title,
+}));
+const { recent, olderByYear } = splitByRecency(buildCalendarMonths(days));
+const latestGroup = dateGroups.at(0);
+const firstDate = dateGroups.at(-1)?.date;
+
+const recentYears = [...new Set(recent.map((month) => month.year))].map((year) => ({
+  year,
+  months: recent.filter((month) => month.year === year),
+}));
+
+const tagline =
+  latestGroup && firstDate
+    ? `${dateGroups.length} ${dateGroups.length === 1 ? 'digest' : 'digests'}, ${formatLongDate(firstDate)} to ${formatLongDate(latestGroup.date)}.`
+    : 'Every past digest, most recent first.';
 
 // CollectionPage wrapping an ItemList of the real dated sub-pages - a
 // different shape than DigestList.astro's own ItemList (which points at
@@ -68,17 +98,61 @@ const breadcrumbSchema = {
     </div>
     <hgroup class="masthead-brand">
       <h1><Logo /> All digests</h1>
-      <p class="tagline">Every past day's digest, most recent first.</p>
+      <p class="tagline">{tagline}</p>
     </hgroup>
   </header>
 
-  <main>
-    {dateGroups.length > 0 ? (
-      <ul class="date-list">
-        {dateGroups.map((group) => (
-          <DigestPreviewCard group={group} showImage={showArchivePreviewImages} />
+  <main id="main-content" tabindex="-1">
+    {latestGroup && firstDate ? (
+      <Fragment>
+        <section class="latest-digest" aria-labelledby="latest-heading">
+          <h2 id="latest-heading">Latest digest</h2>
+          <ul class="date-list">
+            <DigestPreviewCard group={latestGroup} showImage={showArchivePreviewImages} />
+          </ul>
+        </section>
+
+        <DateFinder min={firstDate} max={latestGroup.date} />
+
+        <h2>Browse by month</h2>
+        <nav class="month-jump" aria-label="Jump to month">
+          {recentYears.map(({ year, months }) => (
+            <p>
+              <span class="jump-year">{year}</span>
+              {months.map((month) => (
+                <a href={`#month-${month.key}`} aria-label={`${month.name} ${month.year}`}>{month.name}</a>
+              ))}
+            </p>
+          ))}
+          {olderByYear.map(({ year }) => (
+            <p><a href={`#year-${year}`}>Older digests from {year}</a></p>
+          ))}
+        </nav>
+        <p class="legend">
+          Boxed days have a digest. Dots count its must-read stories, up to three.
+          The filled day is the latest.
+        </p>
+
+        <div class="month-grid">
+          {recent.map((month) => (
+            <MonthCalendar month={month} latestDate={latestGroup.date} />
+          ))}
+        </div>
+
+        {olderByYear.map(({ year, months }) => (
+          <section class="older-year" aria-labelledby={`year-${year}`}>
+            <h2 id={`year-${year}`}>Older digests from {year}</h2>
+            <details>
+              <summary>Show {months.length} {months.length === 1 ? 'month' : 'months'}</summary>
+              <div class="month-grid">
+                {months.map((month) => (
+                  <MonthCalendar month={month} latestDate={latestGroup.date} />
+                ))}
+              </div>
+            </details>
+          </section>
         ))}
-      </ul>
+      </Fragment>
     ) : (
       <p class="empty-state">
         No digest data yet. Run <code>npm run pipeline</code> to fetch the latest Hacker News,
@@ -91,12 +165,58 @@ const breadcrumbSchema = {
 </Layout>
 
 <style>
+  h2 {
+    margin: 0 0 0.6rem;
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    font-weight: 600;
+    scroll-margin-top: 1rem;
+  }
+
+  .latest-digest {
+    margin-bottom: 1.5rem;
+  }
+
   .date-list {
     list-style: none;
     margin: 0;
     padding: 0;
+  }
+
+  .month-jump p {
     display: flex;
-    flex-direction: column;
-    gap: 0.75rem;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.9rem;
+    margin: 0 0 0.25rem;
+    font-family: var(--font-body);
+  }
+
+  .jump-year {
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .legend {
+    margin: 0.5rem 0 1.25rem;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+  }
+
+  .month-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+    align-items: start;
+    gap: 2rem 1.5rem;
+  }
+
+  .older-year {
+    margin-top: 2.5rem;
+  }
+
+  summary {
+    margin-bottom: 1rem;
+    font-family: var(--font-body);
+    cursor: pointer;
   }
 </style>

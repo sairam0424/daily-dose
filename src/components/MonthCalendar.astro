@@ -1,0 +1,237 @@
+---
+import {
+  formatShortDate,
+  type CalendarMonth,
+  type DaySummary,
+} from '../lib/archiveCalendar.js';
+
+interface Props {
+  month: CalendarMonth;
+  latestDate: string;
+}
+
+const { month, latestDate } = Astro.props;
+const headingId = `month-${month.key}`;
+const monthLabel = `${month.name} ${month.year}`;
+
+const WEEKDAYS = [
+  ['Mo', 'Monday'],
+  ['Tu', 'Tuesday'],
+  ['We', 'Wednesday'],
+  ['Th', 'Thursday'],
+  ['Fr', 'Friday'],
+  ['Sa', 'Saturday'],
+  ['Su', 'Sunday'],
+];
+const MAX_DOTS = 3;
+
+const countsText = ({ storyCount, mustReadCount }: DaySummary) =>
+  [
+    `${storyCount} ${storyCount === 1 ? 'story' : 'stories'}`,
+    ...(mustReadCount > 0 ? [`${mustReadCount} must-read`] : []),
+  ].join(', ');
+
+const digestTotal = `${month.digests.length} ${month.digests.length === 1 ? 'digest' : 'digests'}`;
+---
+
+<section class="month">
+  <h3 id={headingId}>{monthLabel}</h3>
+  <table aria-labelledby={headingId}>
+    <thead>
+      <tr>{WEEKDAYS.map(([short, full]) => <th scope="col" abbr={full}>{short}</th>)}</tr>
+    </thead>
+    <tbody>
+      {month.weeks.map((week) => (
+        <tr>
+          {week.map((day) => (
+            <td>
+              {day?.digest ? (
+                <a
+                  class:list={['day', { latest: day.date === latestDate }]}
+                  href={`/archive/${day.date}/`}
+                  data-day={day.date}
+                  data-dots={Math.min(day.digest.mustReadCount, MAX_DOTS)}
+                  aria-label={`${day.dayOfMonth} ${monthLabel}: ${countsText(day.digest)}${day.date === latestDate ? ', latest' : ''}`}
+                >
+                  <span class="day-number">{day.dayOfMonth}</span>
+                </a>
+              ) : (
+                day && <span class="day empty">{day.dayOfMonth}</span>
+              )}
+            </td>
+          ))}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+  {month.digests.length === 0 ? (
+    <p class="month-empty">No digests this month.</p>
+  ) : (
+    <details>
+      <summary>List {digestTotal} from {monthLabel}</summary>
+      <ol class="month-list">
+        {month.digests.map((digest) => (
+          <li class="month-row" data-row-date={digest.date}>
+            <a class="row-link" href={`/archive/${digest.date}/`}>
+              <span class="row-date">{formatShortDate(digest.date)} {month.year}</span>
+              <span class="row-title">{digest.leadTitle}</span>
+            </a>
+            <span class="row-meta">{countsText(digest)}</span>
+          </li>
+        ))}
+      </ol>
+    </details>
+  )}
+</section>
+
+<style>
+  .month {
+    min-width: 0;
+  }
+
+  h3 {
+    margin: 0 0 0.5rem;
+    padding-bottom: 0.3rem;
+    border-bottom: 1px solid var(--rule);
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    font-weight: 600;
+    scroll-margin-top: 1rem;
+  }
+
+  table {
+    width: 100%;
+    max-width: 22rem;
+    table-layout: fixed;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+  }
+
+  th {
+    padding: 0.2rem 0;
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: var(--ink-soft);
+  }
+
+  td {
+    padding: 2px;
+    text-align: center;
+  }
+
+  .day {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 2.75rem;
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    line-height: 1.05;
+  }
+
+  /* A digest day is marked by box, underline and weight, not by colour alone. */
+  a.day {
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  /* Underline the number only: on the link it would also run under the dots,
+     which are a flex item and so inherit it. */
+  .day-number {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  a.day:hover {
+    background: var(--rule-soft);
+  }
+
+  /* The thicker border is what survives forced-colours mode. */
+  a.day.latest {
+    background: var(--accent);
+    border: 2px solid var(--accent);
+    color: var(--accent-ink);
+  }
+
+  a.day::after {
+    height: 0.7rem;
+    font-size: 0.7rem;
+    line-height: 0.7rem;
+    content: '';
+  }
+
+  a.day[data-dots='1']::after {
+    content: '•';
+  }
+
+  a.day[data-dots='2']::after {
+    content: '••';
+  }
+
+  a.day[data-dots='3']::after {
+    content: '•••';
+  }
+
+  .empty {
+    color: var(--ink-soft);
+    opacity: 0.85;
+  }
+
+  .month-empty,
+  summary {
+    margin: 0.6rem 0 0;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+  }
+
+  summary {
+    cursor: pointer;
+    padding: 0.25rem 0;
+  }
+
+  .month-list {
+    list-style: none;
+    margin: 0.4rem 0 0;
+    padding: 0;
+  }
+
+  .month-row {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--rule-soft);
+    font-family: var(--font-body);
+    overflow-wrap: anywhere;
+  }
+
+  .row-link {
+    display: block;
+    text-decoration: none;
+  }
+
+  .row-link:hover .row-title {
+    text-decoration: underline;
+  }
+
+  .row-date {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  .row-title {
+    display: block;
+    color: var(--ink);
+    line-height: 1.35;
+  }
+
+  .row-meta {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--ink-soft);
+  }
+</style>

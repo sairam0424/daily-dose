@@ -65,6 +65,7 @@ function representativePages(): PageCheck[] {
   const archiveDate = findLatestArchiveDate();
   return [
     { name: "homepage", relPath: "index.html" },
+    { name: "all digests", relPath: join("archive", "index.html") },
     {
       name: `archive date (${archiveDate})`,
       relPath: join("archive", archiveDate, "index.html"),
