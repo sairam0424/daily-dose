@@ -1,0 +1,16 @@
+{
+  "title": "TRELLIS.3",
+  "source": "hn",
+  "url": "https://microsoft.github.io/TRELLIS.3/",
+  "date": "2027-01-02",
+  "tags": [],
+  "interest_score": 5,
+  "why_read": "Likely a new version of the TRELLIS 3D generation model, interesting to people working in generative 3D but the entry lacks technical specifics.",
+  "analysis": "TRELLIS is a known line of work on generating 3D assets from images or text using structured latent representations, so a '.3' update suggests incremental improvements to quality or speed. Without abstract or description text, it is impossible to confirm what changed technically in this release. The topic area, text-to-3D generation, is a genuinely active and interesting research area for graphics and game development.",
+  "authors": [
+    "lasajar"
+  ],
+  "hn_id": 51148915,
+  "points": 681,
+  "favicon_url": "https://microsoft.github.io/TRELLIS.3/assets/favicon.png"
+}

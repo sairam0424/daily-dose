@@ -1,0 +1,19 @@
+{
+  "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
+  "source": "devto",
+  "url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
+  "date": "2027-01-02",
+  "tags": [
+    "ai",
+    "programming",
+    "webdev",
+    "discuss"
+  ],
+  "interest_score": 2,
+  "why_read": "A heavily metaphor-laden essay using an ancient Chinese fable to make a point about outdated documentation after AI-assisted code changes, with very little concrete technical content visible in the excerpt.",
+  "analysis": "The piece uses the classical Chinese story of a man who marks the spot on a moving boat where his sword fell, as a metaphor for engineers trusting stale maps or documentation after code has been restructured by AI tools. The underlying point, that dashboards and mental models can lie once the codebase has shifted, is a reasonable and relatable software engineering concern. However, the excerpt is dominated by narrative framing rather than technical detail about what the 'three habits' or tooling actually are. It may deliver practical advice later in the piece, but what's shown here is mostly literary setup.",
+  "authors": [],
+  "reactions": 57,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwdxhdgeqhuerl7dz1j40.gif"
+}

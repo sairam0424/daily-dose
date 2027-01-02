@@ -1,0 +1,16 @@
+{
+  "title": "constantterm/gln",
+  "source": "github",
+  "url": "https://github.com/constantterm/gln",
+  "date": "2027-01-02",
+  "tags": [
+    "Lean"
+  ],
+  "interest_score": 3,
+  "why_read": "A Lean-based project with high star count but no description provided, making it impossible to assess real technical substance from the given data.",
+  "analysis": "The repository is written primarily in Lean, a proof assistant and functional programming language often used for formal mathematics and program verification. Without any description, abstract, or README excerpt, there's no way to know what 'gln' actually does, whether it's a library, proof, or tool. The high star and fork counts suggest some community interest, but that alone isn't enough to judge genuine technical value.",
+  "authors": [],
+  "stars": 3148,
+  "image_url": "https://opengraph.githubassets.com/042a0c76b33c4a138debfe7be67eb09ae02f42126fa95c320599872d6dcae6b9/constantterm/gln",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

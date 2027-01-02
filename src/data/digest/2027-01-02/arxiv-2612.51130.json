@@ -1,0 +1,18 @@
+{
+  "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.51130",
+  "date": "2027-01-02",
+  "tags": [
+    "cs.LG",
+    "cs.AI"
+  ],
+  "interest_score": 6,
+  "why_read": "An ambitious proposal for combining transformers with a separate persistent memory store to handle long-context reasoning, with some striking reported numbers but written in a dense, hard-to-parse statistical style.",
+  "analysis": "The core idea borrows from neuroscience theory that says memory needs two complementary systems, fast specific recall and slow generalization, and argues a single transformer cannot do both well. Their system pairs a transformer reader with a separate versioned memory store that extracts facts, tracks which facts superseded older ones, and selects only the relevant few for each query. They report that using roughly 700 selected tokens from this store beats using a raw 959,000-token context window on a multi-hop reasoning benchmark, and that replay from this store significantly reduces catastrophic forgetting during fine-tuning. The abstract is packed with statistical caveats and benchmark-specific numbers, which makes it hard to assess robustness without reading the full methodology, but the architectural idea is a genuinely interesting angle on long-context AI memory.",
+  "authors": [
+    "Oliver Zahn"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

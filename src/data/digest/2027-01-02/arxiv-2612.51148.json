@@ -1,0 +1,22 @@
+{
+  "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.51148",
+  "date": "2027-01-02",
+  "tags": [
+    "cond-mat.str-el",
+    "cs.LG",
+    "physics.comp-ph",
+    "quant-ph"
+  ],
+  "interest_score": 4,
+  "why_read": "A physics-focused machine learning study on using neural networks to extrapolate quantum many-body wavefunctions beyond what exact computation can handle, niche but technically interesting to computational physicists.",
+  "analysis": "Exact diagonalization can compute precise quantum states for small systems but becomes computationally infeasible as system size grows exponentially. This work trains convolutional neural network representations of quantum states on small, exactly solvable systems and tests whether they generalize to larger systems beyond direct computation. They show reasonable accuracy on the one-dimensional Hubbard model, a standard testbed in condensed matter physics. The topic is specialized and mainly relevant to researchers in quantum many-body physics rather than general software engineering readers.",
+  "authors": [
+    "Shouvik Sur",
+    "Sayan Mitra",
+    "Chandan Setty"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}
