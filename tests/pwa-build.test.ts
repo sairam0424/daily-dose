@@ -90,9 +90,9 @@ describe("pages are ready to install", () => {
   });
 
   it("puts the theme colour in step with a saved dark theme before first paint", () => {
-    const head = read("index.html").match(/<head[^>]*>[\s\S]*?<\/head>/)![0];
-    const bootstrap = [...head.matchAll(/<script>([\s\S]*?)<\/script>/g)]
-      .map((match) => match[1])
+    const built = new JSDOM(read("index.html")).window.document;
+    const bootstrap = [...built.head.querySelectorAll("script")]
+      .map((element) => element.textContent!)
       .find((code) => code.includes('localStorage.getItem("theme")'))!;
     const dom = new JSDOM(
       '<head><meta name="theme-color" content="#f8f4e8"></head>',

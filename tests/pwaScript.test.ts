@@ -11,9 +11,10 @@ const source = readFileSync(
   "utf-8",
 );
 const markup = source.split(/^---$/m)[2].split("<style")[0];
+// A parser, not a pattern, finds the script: it reads tags as a browser does.
+const componentScript = new JSDOM(source).window.document.querySelector("script")!.textContent!;
 const script = ts.transpileModule(
-  source
-    .match(/<script>([\s\S]*?)<\/script>/)![1]
+  componentScript
     .replace(/^\s*import [^;]*;$/gm, "")
     .replaceAll("import.meta.env.PROD", "true"),
   { compilerOptions: { target: ts.ScriptTarget.ES2022 } },
