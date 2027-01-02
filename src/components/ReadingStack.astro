@@ -1,0 +1,142 @@
+---
+// "Pick days" controls, the stack they produce, and the tray that follows the
+// reader while picking. Hidden until its script runs.
+---
+
+<div class="reading-stack" data-stack hidden>
+  <div class="stack-toolbar">
+    <button type="button" data-pick>Pick days</button>
+    <button type="button" data-last>Last 7 digests</button>
+  </div>
+  <p class="stack-status" aria-live="polite" data-stack-status></p>
+
+  <section class="stack-sheet" aria-labelledby="stack-heading" data-stack-sheet hidden>
+    <div class="sheet-head">
+      <h2 id="stack-heading" tabindex="-1" data-sheet-title>Your reading stack</h2>
+      <button type="button" data-close>Close</button>
+    </div>
+    <div class="stack-days" data-sheet-days></div>
+  </section>
+
+</div>
+
+<script>
+  import { initReadingStack } from '../lib/readingStack.js';
+
+  initReadingStack(document, {
+    hash: window.location.hash,
+    pageUrl: window.location.origin + window.location.pathname,
+    loadMonth: async (key) => {
+      const response = await fetch(`/archive/gist/${key}.json`);
+      if (!response.ok) throw new Error(`gist ${key}: ${response.status}`);
+      return response.json();
+    },
+    copy: (text) => navigator.clipboard.writeText(text),
+  });
+</script>
+
+<style>
+  /* No display value on the root, the sheet or the tray without a [hidden]
+     guard: it would override the hidden attribute. */
+  .reading-stack {
+    margin: 0 0 1rem;
+    font-family: var(--font-body);
+  }
+
+  .stack-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  button {
+    min-height: 2.5rem;
+    padding: 0.3rem 1rem;
+    border: 1px solid var(--accent);
+    border-radius: 4px;
+    background: transparent;
+    color: var(--accent);
+    font: inherit;
+    cursor: pointer;
+  }
+
+  button.picking {
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+
+  .stack-status {
+    margin: 0.5rem 0 0;
+  }
+
+  .stack-sheet {
+    margin: 0.75rem 0 1.5rem;
+    padding-top: 0.9rem;
+    border-top: 3px double var(--rule);
+    border-bottom: 3px double var(--rule);
+  }
+
+  .sheet-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  h2 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    font-weight: 600;
+  }
+
+  .stack-days {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+    gap: 1.25rem 2rem;
+    padding: 0.9rem 0 1rem;
+  }
+
+  /* Stack entries are created by script, so they are styled from here. */
+  .stack-days :global(h3) {
+    margin: 0 0 0.35rem;
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+  }
+
+  .stack-days :global(ol) {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .stack-days :global(li) {
+    padding: 0.4rem 0;
+    border-top: 1px solid var(--rule-soft);
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+  }
+
+  .stack-days :global(li a) {
+    display: block;
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .stack-days :global(li a:hover) {
+    text-decoration: underline;
+  }
+
+  .stack-days :global(.stack-meta) {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--ink-soft);
+  }
+
+  .stack-days :global(.stack-note) {
+    margin: 0.35rem 0 0;
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+  }
+</style>

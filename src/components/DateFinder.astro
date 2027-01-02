@@ -1,0 +1,121 @@
+---
+interface Props {
+  min: string;
+  max: string;
+}
+
+const { min, max } = Astro.props;
+---
+
+<!-- Hidden until the script below runs: without JavaScript the calendar and
+     month lists are the complete way in. The form is only for native Enter
+     handling: the script cancels every submit (CSP form-action 'none').
+     novalidate lets a date outside min/max reach the script, which then
+     names the nearest digests. -->
+<section class="date-finder" aria-labelledby="find-heading" data-date-finder hidden>
+  <h2 id="find-heading">Find by date</h2>
+  <form class="finder-fields" novalidate>
+    <label>
+      <span>From</span>
+      <input type="date" min={min} max={max} data-from />
+    </label>
+    <label>
+      <span>To (optional)</span>
+      <input type="date" min={min} max={max} data-to />
+    </label>
+    <button type="submit" data-find>Show digests</button>
+  </form>
+  <p class="finder-status" aria-live="polite" data-find-status></p>
+  <button type="button" class="range-read" data-range-read hidden></button>
+  <ul class="finder-results" data-find-results></ul>
+</section>
+
+<script>
+  import { initDateFinder } from '../lib/dateFinder.js';
+
+  initDateFinder(document, (path) => window.location.assign(path));
+</script>
+
+<style>
+  /* No display value on the root: it would override the hidden attribute. */
+  .date-finder {
+    margin: 0 0 1.5rem;
+    font-family: var(--font-body);
+  }
+
+  h2 {
+    margin: 0 0 0.5rem;
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    font-weight: 600;
+  }
+
+  .finder-fields {
+    display: flex;
+    margin: 0;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 0.75rem;
+  }
+
+  label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    flex: 1 1 9rem;
+    max-width: 13rem;
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+  }
+
+  input,
+  button {
+    min-height: 2.5rem;
+    border: 1px solid var(--ink-faint);
+    border-radius: 4px;
+    font: inherit;
+    font-size: 1rem;
+  }
+
+  input {
+    width: 100%;
+    padding: 0.3rem 0.5rem;
+    background: var(--bg-page);
+    color: var(--ink);
+    color-scheme: light;
+  }
+
+  :global([data-theme='dark']) input {
+    color-scheme: dark;
+  }
+
+  button {
+    padding: 0.3rem 1rem;
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--accent-ink);
+    cursor: pointer;
+  }
+
+  .range-read {
+    margin: 0.6rem 0;
+  }
+
+  .finder-status {
+    margin: 0.6rem 0 0;
+    color: var(--ink);
+  }
+
+  .finder-results {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-width: 40rem;
+  }
+
+  /* Rows are cloned from the month lists (their own styles travel with
+     them); the "nearest digest" links are created by script. */
+  .finder-results :global(li) {
+    padding-block: 0.4rem;
+  }
+</style>

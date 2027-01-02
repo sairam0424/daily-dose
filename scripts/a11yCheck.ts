@@ -65,6 +65,11 @@ function representativePages(): PageCheck[] {
   const archiveDate = findLatestArchiveDate();
   return [
     { name: "homepage", relPath: "index.html" },
+    { name: "all digests", relPath: join("archive", "index.html") },
+    {
+      name: `month front pages (${archiveDate.slice(0, 7)})`,
+      relPath: join("archive", "month", archiveDate.slice(0, 7), "index.html"),
+    },
     {
       name: `archive date (${archiveDate})`,
       relPath: join("archive", archiveDate, "index.html"),

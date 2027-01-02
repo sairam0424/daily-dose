@@ -1,0 +1,118 @@
+---
+// Headline search. Hidden until its script runs; the month pages are the
+// no-JavaScript way through the same headlines.
+---
+
+<section class="archive-search" aria-labelledby="search-heading" data-archive-search hidden>
+  <h2 id="search-heading">Search headlines</h2>
+  <input
+    type="search"
+    aria-labelledby="search-heading"
+    placeholder="A word or two from a headline"
+    autocomplete="off"
+    spellcheck="false"
+    data-search-input
+  />
+  <p class="search-status" aria-live="polite" data-search-status></p>
+  <ol class="search-results" data-search-results></ol>
+  <button type="button" data-search-more hidden>Show more</button>
+</section>
+
+<script>
+  import { initArchiveSearch } from '../lib/archiveSearch.js';
+
+  initArchiveSearch(document, async () => {
+    const response = await fetch('/archive/search.json');
+    if (!response.ok) throw new Error(`search index: ${response.status}`);
+    return response.json();
+  });
+</script>
+
+<style>
+  /* No display value on the root: it would override the hidden attribute. */
+  .archive-search {
+    margin: 0 0 1.5rem;
+    font-family: var(--font-body);
+  }
+
+  h2 {
+    margin: 0 0 0.5rem;
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    font-weight: 600;
+  }
+
+  input {
+    width: 100%;
+    max-width: 34rem;
+    min-height: 2.75rem;
+    padding: 0.4rem 0.75rem;
+    border: 1px solid var(--ink-faint);
+    border-radius: 4px;
+    background: var(--bg-page);
+    color: var(--ink);
+    font: inherit;
+    font-size: 1.05rem;
+    color-scheme: light;
+  }
+
+  /* The browser's default placeholder grey misses AA on this paper. */
+  input::placeholder {
+    color: var(--ink-soft);
+    opacity: 1;
+  }
+
+  :global([data-theme='dark']) input {
+    color-scheme: dark;
+  }
+
+  .search-status {
+    margin: 0.5rem 0 0;
+  }
+
+  /* Results scroll inside their own box, so the calendar below does not jump
+     away while someone types. */
+  .search-results {
+    list-style: none;
+    max-width: 44rem;
+    max-height: 26rem;
+    margin: 0;
+    padding: 0 0.25rem 0 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  /* Rows are created by script, so they are styled from here. */
+  .search-results :global(li) {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--rule-soft);
+    overflow-wrap: anywhere;
+  }
+
+  .search-results :global(a) {
+    display: block;
+    text-decoration: none;
+  }
+
+  .search-results :global(a:hover) {
+    text-decoration: underline;
+  }
+
+  .search-results :global(.search-meta) {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--ink-soft);
+  }
+
+  button {
+    margin-top: 0.75rem;
+    min-height: 2.5rem;
+    padding: 0.3rem 1rem;
+    border: 1px solid var(--accent);
+    border-radius: 4px;
+    background: transparent;
+    color: var(--accent);
+    font: inherit;
+    cursor: pointer;
+  }
+</style>

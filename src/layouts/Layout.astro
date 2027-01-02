@@ -274,6 +274,14 @@ const devModeEnabled = isFlagEnabled(import.meta.env.ENABLE_DEV_MODE);
         outline-offset: 2px;
       }
 
+      /* A quiet cross-fade between this site's pages. CSS only; browsers
+         without support just load the next page. */
+      @media (prefers-reduced-motion: no-preference) {
+        @view-transition {
+          navigation: auto;
+        }
+      }
+
       /* (accessibility audit fix) Visually hidden off-screen until it
          receives keyboard focus, then pinned to the top-left corner above
          everything else on the page - the standard skip-link pattern.

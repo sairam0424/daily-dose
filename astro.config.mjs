@@ -4,6 +4,11 @@ import vercel from '@astrojs/vercel';
 
 export default defineConfig({
   output: 'static',
+  // Fetch a digest page when its link is hovered or focused. Only links marked
+  // data-astro-prefetch take part; Astro holds back on slow or data-saver
+  // connections. Chosen over the Speculation Rules API, whose prefetch WebKit
+  // switched off after blank pages.
+  prefetch: { prefetchAll: false, defaultStrategy: 'hover' },
   adapter: vercel(),
   site: 'https://daily-dose-hazel-delta.vercel.app',
   // This project has zero astro:assets/<Image> usage anywhere (all images
@@ -36,6 +41,12 @@ export default defineConfig({
       // than fabricating one. Every other page falls back to the build
       // timestamp.
       serialize(item) {
+        // A month page last changes on that month's last day, or today.
+        const monthMatch = item.url.match(/\/archive\/month\/(\d{4})-(\d{2})\/?$/);
+        if (monthMatch) {
+          const monthEnd = new Date(Date.UTC(Number(monthMatch[1]), Number(monthMatch[2]), 0));
+          return { ...item, lastmod: new Date(Math.min(monthEnd.getTime(), Date.now())) };
+        }
         const dateMatch = item.url.match(/\/archive\/(\d{4}-\d{2}-\d{2})\/?$/);
         return {
           ...item,

@@ -1,0 +1,111 @@
+---
+// One day's front page: its dateline, three headlines and the first one's note.
+// Used on /archive/ and on the month pages.
+import { formatLongDate } from '../lib/archiveCalendar.js';
+import { headlineLabels, storyHref, type GistDay } from '../lib/gist.js';
+
+interface Props {
+  day: GistDay;
+  /** Month pages use real h2s. /archive/ uses a level-3 heading role, because
+   * its h3s are the month names. */
+  heading?: 'h2' | 'level3';
+}
+
+const { day, heading = 'h2' } = Astro.props;
+const dateline = formatLongDate(day.date);
+const counts = [
+  `${day.storyCount} ${day.storyCount === 1 ? 'story' : 'stories'}`,
+  ...(day.mustReadCount > 0 ? [`${day.mustReadCount} must-read`] : []),
+].join(', ');
+---
+
+<article class="day-gist">
+  {heading === 'h2' ? (
+    <h2 class="gist-date"><a href={`/archive/${day.date}/`} data-astro-prefetch>{dateline}</a></h2>
+  ) : (
+    <p class="gist-date" role="heading" aria-level="3"><a href={`/archive/${day.date}/`} data-astro-prefetch>{dateline}</a></p>
+  )}
+  <p class="gist-counts">{counts}</p>
+  <ol class="gist-headlines">
+    {day.headlines.map((headline) => (
+      <li>
+        <a href={storyHref(day.date, headline.id)}>{headline.title}</a>
+        <span class="gist-meta">{headlineLabels(headline)}</span>
+      </li>
+    ))}
+  </ol>
+  <p class="gist-note">{day.note}</p>
+</article>
+
+<style>
+  .day-gist {
+    min-width: 0;
+    font-family: var(--font-body);
+    overflow-wrap: anywhere;
+  }
+
+  .gist-date {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.25;
+  }
+
+  .gist-date a {
+    text-decoration: none;
+  }
+
+  .gist-date a:hover {
+    text-decoration: underline;
+  }
+
+  .gist-counts {
+    margin: 0.15rem 0 0.6rem;
+    font-size: 0.8rem;
+    color: var(--ink-soft);
+  }
+
+  .gist-headlines {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .gist-headlines li {
+    padding: 0.45rem 0;
+    border-top: 1px solid var(--rule-soft);
+    line-height: 1.3;
+  }
+
+  .gist-headlines a {
+    display: block;
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .gist-headlines a:hover {
+    text-decoration: underline;
+  }
+
+  .gist-headlines li:first-child a {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.25;
+  }
+
+  .gist-meta {
+    display: block;
+    margin-top: 0.15rem;
+    font-size: 0.75rem;
+    color: var(--ink-soft);
+  }
+
+  .gist-note {
+    margin: 0.4rem 0 0;
+    font-size: 0.9rem;
+    line-height: 1.45;
+    color: var(--ink-soft);
+  }
+</style>

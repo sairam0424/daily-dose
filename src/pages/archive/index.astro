@@ -1,12 +1,26 @@
 ---
 import { getCollection } from 'astro:content';
+import ArchiveSearch from '../../components/ArchiveSearch.astro';
+import DateFinder from '../../components/DateFinder.astro';
 import DigestPreviewCard from '../../components/DigestPreviewCard.astro';
+import FrontPages from '../../components/FrontPages.astro';
 import Logo from '../../components/Logo.astro';
+import MonthCalendar from '../../components/MonthCalendar.astro';
 import PreferenceControls from '../../components/PreferenceControls.astro';
+import ReadingStack from '../../components/ReadingStack.astro';
+import StackTray from '../../components/StackTray.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
 import Layout from '../../layouts/Layout.astro';
+import {
+  buildCalendarMonths,
+  formatLongDate,
+  splitByRecency,
+  type CalendarMonth,
+} from '../../lib/archiveCalendar.js';
 import { groupEntriesByDate } from '../../lib/digestGrouping.js';
 import { isFlagEnabled } from '../../lib/featureFlags.js';
+import { buildDayGists, monthStats } from '../../lib/gist.js';
+import { interestTier } from '../../lib/interestTier.js';
 import { safeJsonLdString } from '../../lib/jsonLd.js';
 
 const devModeEnabled = isFlagEnabled(import.meta.env.ENABLE_DEV_MODE);
@@ -19,6 +33,31 @@ const devModeEnabled = isFlagEnabled(import.meta.env.ENABLE_DEV_MODE);
 const showArchivePreviewImages = isFlagEnabled(import.meta.env.ENABLE_ARCHIVE_PREVIEW_IMAGES);
 const allEntries = await getCollection('digest');
 const dateGroups = groupEntriesByDate(allEntries);
+
+const days = dateGroups.map((group) => ({
+  date: group.date,
+  storyCount: group.entries.length,
+  mustReadCount: group.entries.filter(
+    (entry) => interestTier(entry.data.interest_score) === 'must-read',
+  ).length,
+  leadTitle: group.entries[0].data.title,
+}));
+const { recent, olderByYear } = splitByRecency(buildCalendarMonths(days));
+const latestGroup = dateGroups.at(0);
+const gists = buildDayGists(dateGroups);
+const statsFor = (month: CalendarMonth) =>
+  monthStats(gists.filter((day) => day.date.startsWith(month.key)));
+const firstDate = dateGroups.at(-1)?.date;
+
+const recentYears = [...new Set(recent.map((month) => month.year))].map((year) => ({
+  year,
+  months: recent.filter((month) => month.year === year),
+}));
+
+const tagline =
+  latestGroup && firstDate
+    ? `${dateGroups.length} ${dateGroups.length === 1 ? 'digest' : 'digests'}, ${formatLongDate(firstDate)} to ${formatLongDate(latestGroup.date)}.`
+    : 'Every past digest, most recent first.';
 
 // CollectionPage wrapping an ItemList of the real dated sub-pages - a
 // different shape than DigestList.astro's own ItemList (which points at
@@ -68,17 +107,72 @@ const breadcrumbSchema = {
     </div>
     <hgroup class="masthead-brand">
       <h1><Logo /> All digests</h1>
-      <p class="tagline">Every past day's digest, most recent first.</p>
+      <p class="tagline">{tagline}</p>
     </hgroup>
   </header>
 
-  <main>
-    {dateGroups.length > 0 ? (
-      <ul class="date-list">
-        {dateGroups.map((group) => (
-          <DigestPreviewCard group={group} showImage={showArchivePreviewImages} />
+  <main id="main-content" tabindex="-1">
+    {latestGroup && firstDate ? (
+      <Fragment>
+        <section class="latest-digest" aria-labelledby="latest-heading">
+          <h2 id="latest-heading">Latest digest</h2>
+          <ul class="date-list">
+            <DigestPreviewCard group={latestGroup} showImage={showArchivePreviewImages} />
+          </ul>
+        </section>
+
+        <p class="skim-link"><a href="#front-pages">Skim the last three days</a></p>
+
+        <div class="find-row">
+          <DateFinder min={firstDate} max={latestGroup.date} />
+          <ArchiveSearch />
+        </div>
+
+        <h2 id="browse">Browse by month</h2>
+        <ReadingStack />
+        <nav class="month-jump" aria-label="Jump to month">
+          {recentYears.map(({ year, months }) => (
+            <p>
+              <span class="jump-year">{year}</span>
+              {months.map((month) => (
+                <a href={`#month-${month.key}`} aria-label={`${month.name} ${month.year}`}>{month.name}</a>
+              ))}
+            </p>
+          ))}
+          {olderByYear.map(({ year }) => (
+            <p><a href={`#year-${year}`}>Older digests from {year}</a></p>
+          ))}
+        </nav>
+        <p class="legend">
+          Boxed days have a digest. Dots count its must-read stories, up to three.
+          The filled day is the latest.
+        </p>
+
+        <div class="month-grid">
+          {recent.map((month) => (
+            <MonthCalendar month={month} latestDate={latestGroup.date} stats={statsFor(month)} />
+          ))}
+        </div>
+
+        {olderByYear.map(({ year, months }) => (
+          <section class="older-year" aria-labelledby={`year-${year}`}>
+            <h2 id={`year-${year}`}>Older digests from {year}</h2>
+            <details>
+              <summary>Show {months.length} {months.length === 1 ? 'month' : 'months'}</summary>
+              <div class="month-grid">
+                {months.map((month) => (
+                  <MonthCalendar month={month} latestDate={latestGroup.date} stats={statsFor(month)} />
+                ))}
+              </div>
+            </details>
+          </section>
         ))}
-      </ul>
+
+        <StackTray />
+
+        {/* Below the calendar: picking a date is this page's main job. */}
+        <FrontPages days={gists.slice(1, 4)} />
+      </Fragment>
     ) : (
       <p class="empty-state">
         No digest data yet. Run <code>npm run pipeline</code> to fetch the latest Hacker News,
@@ -91,12 +185,73 @@ const breadcrumbSchema = {
 </Layout>
 
 <style>
+  h2 {
+    margin: 0 0 0.6rem;
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    font-weight: 600;
+    scroll-margin-top: 1rem;
+  }
+
+  .latest-digest {
+    margin-bottom: 0.5rem;
+  }
+
+  .skim-link {
+    margin: 0 0 1rem;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+  }
+
+  @media (min-width: 60rem) {
+    .find-row {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      align-items: start;
+      column-gap: 2rem;
+    }
+  }
+
   .date-list {
     list-style: none;
     margin: 0;
     padding: 0;
+  }
+
+  .month-jump p {
     display: flex;
-    flex-direction: column;
-    gap: 0.75rem;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.9rem;
+    margin: 0 0 0.25rem;
+    font-family: var(--font-body);
+  }
+
+  .jump-year {
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .legend {
+    margin: 0.5rem 0 1.25rem;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+  }
+
+  .month-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+    align-items: start;
+    gap: 2rem 1.5rem;
+  }
+
+  .older-year {
+    margin-top: 2.5rem;
+  }
+
+  summary {
+    margin-bottom: 1rem;
+    font-family: var(--font-body);
+    cursor: pointer;
   }
 </style>
