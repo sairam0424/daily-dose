@@ -46,6 +46,6 @@
   "overrides": {
     "path-to-regexp": "^6.3.0",
     "css-select": "^7.0.0",
-    "tar": "^8.2.1"
+    "tar": "^8.2.5"
   }
 }
