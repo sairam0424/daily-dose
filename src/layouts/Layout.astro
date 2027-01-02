@@ -300,7 +300,8 @@ const devModeEnabled = isFlagEnabled(import.meta.env.ENABLE_DEV_MODE);
          assistive tech while off-screen. */
       .skip-link {
         position: absolute;
-        top: -40px;
+        /* A whole screen up: a fixed offset left a sliver showing. */
+        top: -100%;
         left: 0;
         z-index: 100;
         padding: 0.6rem 1.1rem;

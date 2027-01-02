@@ -173,6 +173,8 @@ const tier = interestTier(entry.data.interest_score);
 
   /* Dev-editorial headline (default/unscoped values). */
   .story-title {
+    /* owner/repository names have no break points of their own. */
+    overflow-wrap: anywhere;
     font-family: var(--font-display);
     font-size: 0.95rem;
     font-weight: 500;

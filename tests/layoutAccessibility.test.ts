@@ -135,3 +135,20 @@ describe("skip-to-main-content link (accessibility audit fix, item 6c)", () => {
     expect(focusBlock![1]).toMatch(/top:\s*0/);
   });
 });
+
+describe("phone layout", () => {
+  // 40px left a sliver showing: the link is 40.8px tall on a phone, and about
+  // twice that at large text sizes.
+  it("parks the skip link a whole screen above the page, whatever its height", () => {
+    const skipLinkBlock = source.match(/\.skip-link\s*\{([^}]*)\}/);
+    expect(skipLinkBlock![1]).toMatch(/top:\s*-100%/);
+  });
+
+  // Repository names such as owner/very-long-name have no break points, which
+  // made the page scroll sideways at large text sizes.
+  it("lets a long story title break instead of widening the page", () => {
+    const card = readFileSync("src/components/StoryCard.astro", "utf-8");
+    const titleBlock = card.match(/\n  \.story-title\s*\{([^}]*)\}/);
+    expect(titleBlock![1]).toMatch(/overflow-wrap:\s*anywhere/);
+  });
+});
