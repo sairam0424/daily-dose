@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8f4e8" />
+    <meta name="robots" content="noindex" />
+    <title>You are offline: The Daily Dose</title>
+    <style>
+      @font-face {
+        font-family: 'Fraunces';
+        font-weight: 400 900;
+        font-display: swap;
+        src: url('/fonts/fraunces-variable-normal.woff2') format('woff2');
+      }
+
+      :root {
+        color-scheme: light;
+        --bg: #f8f4e8;
+        --ink: #1f1d18;
+        --soft: #4a4536;
+        --accent: #7a2618;
+        --rule: rgba(31, 29, 24, 0.15);
+      }
+
+      [data-theme='dark'] {
+        color-scheme: dark;
+        --bg: #201d16;
+        --ink: #ddd3ba;
+        --soft: #a89b7c;
+        --accent: #c99356;
+        --rule: rgba(221, 211, 186, 0.14);
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font: 1.05rem/1.5 Georgia, serif;
+      }
+
+      main {
+        max-width: 34rem;
+        margin: 0 auto;
+        padding: 2rem 1.25rem;
+      }
+
+      h1 {
+        margin: 0 0 0.5rem;
+        font-family: 'Fraunces', Georgia, serif;
+        font-size: 2rem;
+      }
+
+      p {
+        color: var(--soft);
+      }
+
+      ul {
+        margin: 1.5rem 0 0;
+        padding: 0;
+        list-style: none;
+        border-top: 1px solid var(--rule);
+      }
+
+      li a {
+        display: block;
+        box-sizing: border-box;
+        min-height: 44px;
+        padding: 0.7rem 0;
+        border-bottom: 1px solid var(--rule);
+        color: var(--accent);
+      }
+
+      button {
+        min-height: 44px;
+        padding: 0 1.25rem;
+        border: 1px solid var(--rule);
+        background: none;
+        color: var(--ink);
+        font: inherit;
+        cursor: pointer;
+      }
+
+      a:focus-visible,
+      button:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>You are offline</h1>
+      <p id="saved-intro">This page is not saved on this device.</p>
+      <button type="button" id="retry">Try again</button>
+      <ul id="saved" hidden></ul>
+    </main>
+    <script>
+      (function () {
+        if (localStorage.getItem('theme') === 'dark') {
+          document.documentElement.dataset.theme = 'dark';
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#201d16');
+        }
+        document.getElementById('retry').addEventListener('click', function () {
+          location.reload();
+        });
+
+        // Editions and archive pages only, home first, then newest first.
+        function describe(path) {
+          if (path === '/') return { path: path, text: 'Latest edition saved here', order: '3' };
+          var day = path.match(/^\/archive\/(\d{4}-\d{2}-\d{2})\/$/);
+          if (day) return { path: path, text: 'Edition of ' + day[1], order: '2' + day[1] };
+          var month = path.match(/^\/archive\/month\/(\d{4}-\d{2})\/$/);
+          if (month) return { path: path, text: 'Front pages for ' + month[1], order: '1' + month[1] };
+          if (path === '/archive/') return { path: path, text: 'All digests', order: '0' };
+          return null;
+        }
+
+        if (!('caches' in window)) return;
+        caches
+          .open('dd-pages-v1')
+          .then(function (cache) {
+            return cache.keys();
+          })
+          .then(function (keys) {
+            var pages = keys
+              .map(function (key) {
+                return describe(new URL(key.url).pathname);
+              })
+              .filter(Boolean)
+              .sort(function (a, b) {
+                return b.order.localeCompare(a.order);
+              });
+            if (!pages.length) return;
+
+            var list = document.getElementById('saved');
+            pages.forEach(function (page) {
+              var link = document.createElement('a');
+              link.href = page.path;
+              link.textContent = page.text;
+              list.appendChild(document.createElement('li')).appendChild(link);
+            });
+            list.hidden = false;
+            document.getElementById('saved-intro').textContent =
+              'This page is not saved on this device. You can read these:';
+          })
+          .catch(function () {});
+      })();
+    </script>
+  </body>
+</html>

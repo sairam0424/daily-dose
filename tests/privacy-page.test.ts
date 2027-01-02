@@ -3,7 +3,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { beforeAll, describe, expect, it } from "vitest";
-import { DIST_DIR } from "./testUtils.js";
+import { DIST_DIR, decodeHtmlEntities } from "./testUtils.js";
 
 const DIST_PRIVACY = join(DIST_DIR, "privacy", "index.html");
 const DIST_INDEX = join(DIST_DIR, "index.html");
@@ -53,5 +53,15 @@ describe("dist/privacy/index.html", () => {
 describe("privacy page is proactively linked (audit fix - a privacy page must be easily accessible, not just present)", () => {
   it("the homepage footer links to /privacy", () => {
     expect(homeHtml).toMatch(/<a href="\/privacy"[^>]*>Privacy<\/a>/);
+  });
+});
+
+describe("privacy page covers the installable app", () => {
+  it("says pages are saved on the device, are not sent anywhere, and can be cleared", () => {
+    const text = decodeHtmlEntities(privacyHtml).replace(/\s+/g, " ");
+    expect(text).toContain("keeps a copy of the latest edition and of pages you open");
+    expect(text).toContain("the install hint, that choice is remembered in <code>localStorage</code>");
+    expect(text).toContain("not sent anywhere");
+    expect(text).toContain("clearing this site's data");
   });
 });

@@ -120,3 +120,21 @@ describe("PreferenceControls.astro real click behavior (regression - a real DOM 
     expect(themeButton.getAttribute("aria-pressed")).toBe("false");
   });
 });
+
+describe("PreferenceControls.astro keeps the browser chrome colour in step", () => {
+  it("switches theme-color with the theme on real clicks", () => {
+    const { document } = runScriptAgainstDom(
+      PREFERENCE_CONTROLS_HTML.replace(
+        "<body>",
+        '<head><meta name="theme-color" content="#f8f4e8"></head><body>',
+      ),
+    );
+    const meta = document.querySelector('meta[name="theme-color"]')!;
+    const themeButton = document.getElementById("theme-toggle")!;
+
+    themeButton.click();
+    expect(meta.getAttribute("content")).toBe("#201d16");
+    themeButton.click();
+    expect(meta.getAttribute("content")).toBe("#f8f4e8");
+  });
+});

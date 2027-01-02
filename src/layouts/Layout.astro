@@ -2,6 +2,7 @@
 import Analytics from '@vercel/analytics/astro';
 import SpeedInsights from '@vercel/speed-insights/astro';
 import SiteMeta from '../components/SiteMeta.astro';
+import PwaClient from '../components/PwaClient.astro';
 import ScrollToTop from '../components/ScrollToTop.astro';
 import { isFlagEnabled } from '../lib/featureFlags.js';
 
@@ -165,6 +166,11 @@ const devModeEnabled = isFlagEnabled(import.meta.env.ENABLE_DEV_MODE);
         } else if (localStorage.getItem("theme") === "dark") {
           document.documentElement.dataset.theme = "dark";
         }
+        // The installed app's status bar follows the same choice.
+        if (document.documentElement.dataset.theme === "dark") {
+          var themeColor = document.querySelector('meta[name="theme-color"]');
+          if (themeColor) themeColor.setAttribute("content", "#201d16");
+        }
       })();
     </script>
   </head>
@@ -188,12 +194,16 @@ const devModeEnabled = isFlagEnabled(import.meta.env.ENABLE_DEV_MODE);
     <nav aria-label="Skip links">
       <a href="#main-content" class="skip-link">Skip to main content</a>
     </nav>
+    {/* Early in the page so a notice is not the last stop for keyboard and
+        screen-reader users. Empty until there is something to say. */}
+    <PwaClient />
     <Analytics />
     <SpeedInsights />
     <ScrollToTop />
     <div class="page-sheet">
       <slot />
     </div>
+
     <script is:inline>
       (function () {
         var main = document.querySelector("main");
@@ -319,6 +329,14 @@ const devModeEnabled = isFlagEnabled(import.meta.env.ENABLE_DEV_MODE);
          prose links, instead of copy-pasting it a third time. */
       main a {
         color: var(--accent);
+      }
+
+      /* The installed app has no back button, and a raw feed has no links, so
+         feed links would strand the reader. They stay in the browser. */
+      @media (display-mode: standalone) {
+        a[href^='/'][href$='.xml'] {
+          display: none;
+        }
       }
 
       body {

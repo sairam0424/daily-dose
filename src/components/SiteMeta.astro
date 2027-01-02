@@ -41,6 +41,10 @@ const websiteSchema = {
 ---
 
 <link rel="icon" type="image/svg+xml" href={`/favicon.svg?v=${FAVICON_VERSION}`} />
+<link rel="manifest" href="/manifest.webmanifest" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="theme-color" content="#f8f4e8" />
+<meta name="apple-mobile-web-app-title" content="Daily Dose" />
 <script type="application/ld+json" set:html={safeJsonLdString(websiteSchema)} />
 <meta name="description" content={description} />
 <link rel="canonical" href={pageUrl} />

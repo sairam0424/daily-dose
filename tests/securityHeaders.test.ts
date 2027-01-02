@@ -50,3 +50,20 @@ describe("vercel.json security headers", () => {
     expect(value).toBe("public, max-age=31536000, immutable");
   });
 });
+
+describe("vercel.json PWA cache rules", () => {
+  it.each(["/sw.js", "/offline.html", "/manifest.webmanifest"])(
+    "makes browsers revalidate %s on every load",
+    (source) => {
+      expect(findHeader(source, "Cache-Control")).toBe(
+        "public, max-age=0, must-revalidate",
+      );
+    },
+  );
+
+  it("adds the installable app without widening the CSP", () => {
+    expect(findHeader("/(.*)", "Content-Security-Policy")).toBe(
+      "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' https:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'",
+    );
+  });
+});

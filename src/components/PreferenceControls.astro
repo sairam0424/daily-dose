@@ -164,6 +164,9 @@ const { devModeEnabled = false } = Astro.props;
     }
     devButton?.setAttribute('aria-pressed', String(isDev));
     newspaperButton?.setAttribute('aria-pressed', String(!isDev));
+    document
+      .querySelector('meta[name="theme-color"]')
+      ?.setAttribute('content', isDark ? '#201d16' : '#f8f4e8');
   }
 
   function setSkin(skin: 'dev' | 'newspaper') {
