@@ -1,0 +1,193 @@
+---
+// Install and offline support: registers the service worker, tells an app
+// left open that a new edition is out, and shows iPhone readers how to install
+// (iOS has no install prompt). Nothing is visible until it is needed.
+---
+
+<div class="pwa-notices" role="status" data-pwa-notices></div>
+
+<template data-pwa-template="edition">
+  <p class="pwa-notice">
+    <span>A new edition is out.</span>
+    <button type="button" data-pwa-refresh>Refresh</button>
+    <button type="button" class="pwa-quiet" data-pwa-later>Later</button>
+  </p>
+</template>
+
+<template data-pwa-template="ios">
+  <p class="pwa-notice">
+    <span>To keep The Daily Dose on your home screen, tap Share, then Add to Home Screen.</span>
+    <button type="button" data-pwa-dismiss>Got it</button>
+  </p>
+</template>
+
+<style is:global>
+  /* Sits left of the scroll-to-top button, above the home indicator. */
+  .pwa-notices {
+    position: fixed;
+    z-index: 50;
+    left: 0.75rem;
+    right: 4.5rem;
+    bottom: calc(0.75rem + env(safe-area-inset-bottom));
+    max-width: 30rem;
+    margin-inline: auto;
+    max-height: 50vh;
+    overflow-y: auto;
+  }
+
+  /* Room to scroll the last lines of the page clear of a notice. */
+  html:has([data-pwa-shown]) body {
+    padding-bottom: 8rem;
+  }
+
+  .pwa-notice {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin: 0.5rem 0 0;
+    padding: 0.5rem 0.5rem 0.5rem 0.9rem;
+    border: 1px solid var(--rule);
+    background: var(--bg-surface);
+    color: var(--ink);
+    box-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.45);
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+  }
+
+  .pwa-notice span {
+    flex: 1 1 8rem;
+  }
+
+  .pwa-notice button {
+    flex-shrink: 0;
+    min-height: 2.75rem;
+    padding: 0 1rem;
+    border: none;
+    background: var(--accent);
+    color: var(--accent-ink);
+    font: inherit;
+    cursor: pointer;
+  }
+
+  .pwa-notice .pwa-quiet {
+    border: 1px solid var(--rule);
+    background: none;
+    color: var(--ink-soft);
+  }
+</style>
+
+<script>
+  import { isNewEdition, refreshHomeCopy, shouldShowIosHint } from '../lib/pwaClient.js';
+
+  const HINT_KEY = 'pwa-ios-hint';
+  const holder = document.querySelector('[data-pwa-notices]');
+  const shownRevision = document.querySelector('main')?.dataset.editionRev;
+  const isHome = location.pathname === '/';
+  const standalone =
+    window.matchMedia('(display-mode: standalone)').matches ||
+    (navigator as Navigator & { standalone?: boolean }).standalone === true;
+
+  function show(name: 'edition' | 'ios'): HTMLElement | null {
+    if (!holder || holder.querySelector(`[data-pwa-shown="${name}"]`)) return null;
+    const template = document.querySelector<HTMLTemplateElement>(
+      `template[data-pwa-template="${name}"]`,
+    );
+    const notice = template?.content.firstElementChild?.cloneNode(true) as HTMLElement | undefined;
+    if (!notice) return null;
+    notice.dataset.pwaShown = name;
+    holder.append(notice);
+    return notice;
+  }
+
+  function dismiss(notice: HTMLElement) {
+    notice.remove();
+    document.querySelector<HTMLElement>('main')?.focus({ preventScroll: true });
+  }
+
+  async function checkForNewEdition() {
+    if (!shownRevision) return;
+    try {
+      const response = await fetch('/edition.json', { cache: 'no-store' });
+      if (!response.ok || !isNewEdition(shownRevision, await response.json())) return;
+      // No automatic reload: it would lose the reader's place and filters.
+      const notice = show('edition');
+      notice?.querySelector('[data-pwa-later]')?.addEventListener('click', () => dismiss(notice));
+      const refresh = notice?.querySelector<HTMLButtonElement>('[data-pwa-refresh]');
+      refresh?.addEventListener('click', async () => {
+        refresh.disabled = true;
+        refresh.textContent = 'Refreshing…';
+        await refreshHomeCopy({
+          origin: location.origin,
+          // Bounded, so a stalled connection cannot leave the button spinning.
+          fetch: (input, init) => fetch(input, { ...init, signal: AbortSignal.timeout(20000) }),
+          caches: window.caches,
+        });
+        location.reload();
+      });
+    } catch {
+      // Offline: nothing to report.
+    }
+  }
+
+  // An installed app brought back to the foreground shows yesterday's page
+  // without loading anything, so ask when it returns.
+  function onResume() {
+    navigator.serviceWorker
+      ?.getRegistration()
+      .then((registration) => registration?.update())
+      .catch(() => {});
+    void checkForNewEdition();
+  }
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') onResume();
+  });
+  window.addEventListener('pageshow', (event) => {
+    if (event.persisted) onResume();
+  });
+
+  // Production only: a worker on the dev server would serve stale files.
+  if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+    window.addEventListener('load', async () => {
+      const firstVisit = !navigator.serviceWorker.controller;
+      try {
+        await navigator.serviceWorker.register('/sw.js', { scope: '/', updateViaCache: 'none' });
+        if (!firstVisit) return;
+        const registration = await navigator.serviceWorker.ready;
+        registration.active?.postMessage({ type: 'save-page', url: location.href });
+      } catch {
+        // Private mode or an old browser: the site works as it did before.
+      }
+    });
+  }
+
+  if (standalone) void navigator.storage?.persist?.();
+
+  function hintDismissed(): boolean {
+    try {
+      return localStorage.getItem(HINT_KEY) === 'dismissed';
+    } catch {
+      return true;
+    }
+  }
+
+  const wantsHint = shouldShowIosHint({
+    userAgent: navigator.userAgent,
+    maxTouchPoints: navigator.maxTouchPoints,
+    standalone,
+    dismissed: hintDismissed(),
+  });
+  const hint = isHome && wantsHint ? show('ios') : null;
+  if (hint) {
+    hint.querySelector('[data-pwa-dismiss]')?.addEventListener('click', () => {
+      try {
+        localStorage.setItem(HINT_KEY, 'dismissed');
+      } catch {
+        // It will show again next time, which is acceptable.
+      }
+      dismiss(hint);
+    });
+  }
+</script>

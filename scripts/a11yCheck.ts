@@ -76,6 +76,7 @@ function representativePages(): PageCheck[] {
     },
     { name: "methodology", relPath: join("methodology", "index.html") },
     { name: "privacy", relPath: join("privacy", "index.html") },
+    { name: "offline page", relPath: "offline.html" },
   ];
 }
 

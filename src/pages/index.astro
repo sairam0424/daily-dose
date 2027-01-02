@@ -7,6 +7,7 @@ import PreferenceControls from '../components/PreferenceControls.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import Layout from '../layouts/Layout.astro';
 import { groupEntriesByDate } from '../lib/digestGrouping.js';
+import { editionRevision } from '../lib/editionRevision.js';
 import { isFlagEnabled } from '../lib/featureFlags.js';
 
 const devModeEnabled = isFlagEnabled(import.meta.env.ENABLE_DEV_MODE);
@@ -49,7 +50,7 @@ const olderDate = dateGroups[1]?.date ?? null;
     </hgroup>
   </header>
 
-  <main>
+  <main data-edition-rev={latestDate ? editionRevision(latestEntries) : undefined}>
     {latestDate ? (
       <>
         <h2 class="section-heading">Latest digest — {latestDate}</h2>
