@@ -1,0 +1,17 @@
+{
+  "title": "I Turned 102 DEV Posts Into an Interactive Chinese Handscroll. The Last Page Is Yours.",
+  "source": "devto",
+  "url": "https://dev.to/xulingfeng/i-turned-102-dev-posts-into-an-interactive-chinese-handscroll-the-last-page-is-yours-460b",
+  "date": "2027-01-02",
+  "tags": [
+    "devchallenge",
+    "newyearchallenge"
+  ],
+  "interest_score": 1,
+  "why_read": "A creative personal retrospective presented as an interactive scroll visualization of someone's blog posts, more art project than technical content.",
+  "analysis": "The author built an interactive bilingual 'handscroll' web page to visually summarize a year's worth of their own blog posts as a kind of personal yearbook. While there may be some front-end or visualization work involved in building the scroll interface, the excerpt focuses entirely on personal narrative about career changes and writing rather than technical implementation details. It's a nice personal project but offers little substantive engineering insight for readers.",
+  "authors": [],
+  "reactions": 111,
+  "reading_minutes": 1,
+  "image_url": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkjwznhl2dd8mfsnfkbzm.png"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "localhost has automatic subdomains",
+  "source": "hn",
+  "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+  "date": "2027-01-02",
+  "tags": [],
+  "interest_score": 5,
+  "why_read": "A small but genuinely handy networking/DNS quirk about localhost subdomains that many developers will find immediately useful for local dev setups.",
+  "analysis": "This item likely explains that browsers and operating systems resolve arbitrary subdomains of localhost, like foo.localhost, to the loopback address automatically. That behavior is useful for local development, letting engineers simulate multi-tenant or multi-service setups without editing hosts files. It is a minor but practical piece of web platform trivia rather than a deep technical discovery, which explains its popularity but modest lasting value.",
+  "authors": [
+    "michalc"
+  ],
+  "hn_id": 51146184,
+  "points": 884,
+  "favicon_url": "https://www.google.com/s2/favicons?domain=charemza.name&sz=32"
+}

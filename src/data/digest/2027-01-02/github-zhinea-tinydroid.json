@@ -1,0 +1,16 @@
+{
+  "title": "zhinea/tinydroid",
+  "source": "github",
+  "url": "https://github.com/zhinea/tinydroid",
+  "date": "2027-01-02",
+  "tags": [
+    "Rust"
+  ],
+  "interest_score": 8,
+  "why_read": "A genuinely impressive systems engineering feat: running Android apps in a lightweight single-process emulator without a VM, across desktop and browser, in just 50MB of RAM.",
+  "analysis": "Most Android emulation today relies on heavyweight virtual machines like the official Android Emulator or QEMU-based solutions, which demand significant memory and CPU resources. This project claims to run Android 11 apps in a single process without virtualization, using only about 50MB of RAM, and supports Windows, Linux, and even browsers, implying it compiles to WebAssembly. Achieving this likely requires reimplementing large parts of the Android runtime and system services from scratch rather than emulating real hardware. If the claims hold up, this is a substantial and technically interesting engineering accomplishment relevant to app testing, sandboxing, and lightweight virtualization research.",
+  "authors": [],
+  "stars": 5420,
+  "image_url": "https://repository-images.githubusercontent.com/1514605974/b9e1f55d-9206-46ee-a8dc-e9619262f5f4",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

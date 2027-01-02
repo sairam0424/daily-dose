@@ -1,0 +1,21 @@
+{
+  "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.51122",
+  "date": "2027-01-02",
+  "tags": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "interest_score": 6,
+  "why_read": "A practical advance in world-model learning for robotics/planning that drastically reduces the need for labeled action data, with concrete and large reported performance gains.",
+  "analysis": "World models used for planning from images typically require an action label at every timestep of every training episode, which is expensive to collect. This paper's method learns most of its dynamics model from unlabeled video, using an inverse model to infer a discrete code standing in for the action, and only needs real action labels for about 1% of episodes. They report their approach solves 75% of planning tasks versus 64-66% for a fully labeled baseline, and it also addresses a background-distraction failure mode where models latch onto irrelevant visual details instead of the actual agent. The efficiency gain, being reportedly over 70 times faster at planning than a comparable method called DINO-WM, is a meaningful practical contribution for robotics and embodied AI research.",
+  "authors": [
+    "Ciem Cornelissen",
+    "Sam Leroux",
+    "Pieter Simoens"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

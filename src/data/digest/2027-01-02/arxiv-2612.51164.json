@@ -1,0 +1,23 @@
+{
+  "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+  "source": "arxiv",
+  "url": "https://arxiv.org/abs/2612.51164",
+  "date": "2027-01-02",
+  "tags": [
+    "stat.ML",
+    "cs.CE",
+    "cs.LG"
+  ],
+  "interest_score": 5,
+  "why_read": "A solid applied-statistics method for doing Bayesian inference when the simulator has no usable derivatives, relevant mainly to computational scientists in hydrology and geophysics.",
+  "analysis": "The paper addresses a common problem: many physical simulators used in fields like groundwater modeling are 'black boxes' that cannot provide gradients, which blocks the use of modern efficient Bayesian inference methods like Hamiltonian Monte Carlo. The authors combine black-box variational inference with deep generative priors and introduce a gradient correction technique to make this tractable in high dimensions. They demonstrate meaningful speed and accuracy improvements over standard MCMC on real inversion problems like hydraulic tomography. This is a niche but technically solid contribution mostly of interest to computational scientists rather than general software engineers.",
+  "authors": [
+    "Dhruv V. Patel",
+    "Jonghyun Lee",
+    "Matthew W. Farthing",
+    "Peter K. Kitanidis",
+    "Eric F. Darve"
+  ],
+  "reading_minutes": 1,
+  "favicon_url": "https://arxiv.org/static/browse/0.3.4/images/icons/favicon-32x32.png"
+}

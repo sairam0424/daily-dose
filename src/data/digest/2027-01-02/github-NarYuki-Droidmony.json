@@ -1,0 +1,16 @@
+{
+  "title": "NarYuki/Droidmony",
+  "source": "github",
+  "url": "https://github.com/NarYuki/Droidmony",
+  "date": "2027-01-02",
+  "tags": [
+    "Kotlin"
+  ],
+  "interest_score": 7,
+  "why_read": "A technically notable project letting HarmonyOS run as a regular app on rooted-free arm64 Android phones without a VM, relevant to OS compatibility and mobile systems researchers.",
+  "analysis": "HarmonyOS is Huawei's operating system, increasingly diverging from Android, and compatibility layers between the two ecosystems are technically tricky due to differing system call interfaces, frameworks, and binary formats. This project claims to run HarmonyOS as an ordinary application on standard arm64 Android phones without needing root access or a virtual machine, which implies significant work translating or emulating HarmonyOS's runtime environment on top of Android's kernel and userspace. This kind of cross-OS compatibility layer is a genuinely hard systems problem and worth attention from people interested in mobile OS internals. The lack of root or VM requirement suggests clever use of existing Android sandboxing and syscall interception techniques.",
+  "authors": [],
+  "stars": 3645,
+  "image_url": "https://repository-images.githubusercontent.com/1514814516/fbaace49-a1ca-45da-b2c4-624f87df5d69",
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

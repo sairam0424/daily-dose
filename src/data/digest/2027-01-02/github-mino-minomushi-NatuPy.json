@@ -1,0 +1,15 @@
+{
+  "title": "mino-minomushi/NatuPy",
+  "source": "github",
+  "url": "https://github.com/mino-minomushi/NatuPy",
+  "date": "2027-01-02",
+  "tags": [
+    "Python"
+  ],
+  "interest_score": 1,
+  "why_read": "A niche physics simulation library for anime-style character animation effects, of very limited general technical interest despite presumably real code behind it.",
+  "analysis": "This project implements physics simulation for a specific stylized animation effect common in anime and games, applied to 3D character models in Python. Technically it likely involves spring or soft-body physics simulation attached to skeletal rigs, which is a legitimate but narrow area of computer graphics. The framing and subject matter make it a low-value inclusion for a general software engineering digest focused on broadly useful or novel technical content.",
+  "authors": [],
+  "stars": 2533,
+  "favicon_url": "https://github.githubassets.com/favicons/favicon.svg"
+}

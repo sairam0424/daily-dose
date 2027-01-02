@@ -1,0 +1,17 @@
+{
+  "title": "River-1-Base: 2.66T-parameter open-weight model",
+  "source": "hn",
+  "url": "https://river.ai/river-1-base",
+  "date": "2027-01-02",
+  "tags": [],
+  "interest_score": 6,
+  "why_read": "A new trillion-plus parameter open-weight model release is notable for scale but the entry itself gives almost no technical detail to evaluate.",
+  "analysis": "This appears to announce a very large open-weight language model with 2.66 trillion parameters, which would be among the biggest publicly released models to date. Without more detail such as benchmark numbers, architecture choices like mixture-of-experts design, or training data composition, it is hard to judge real technical substance versus size as marketing. High engagement suggests the community found it noteworthy, likely for raw scale and openness rather than confirmed quality. Readers interested in the frontier of open-weight models would want to dig into the actual release notes before drawing conclusions.",
+  "authors": [
+    "jasondavies"
+  ],
+  "hn_id": 51136885,
+  "points": 1083,
+  "image_url": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+  "favicon_url": "https://river.ai/favicon.ico?v=2"
+}
