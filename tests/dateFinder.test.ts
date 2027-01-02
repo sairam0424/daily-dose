@@ -225,6 +225,21 @@ describe("initDateFinder", () => {
     expect(visited).toEqual([]);
   });
 
+  it("announces a range result, and withdraws it for anything else", () => {
+    const heard: string[][] = [];
+    dom.window.document.addEventListener("digest-range", (event) => {
+      heard.push((event as CustomEvent<{ dates: string[] }>).detail.dates);
+    });
+
+    setDates("2026-12-19", "2026-12-21");
+    press();
+    expect(heard.at(-1)).toEqual(["2026-12-21", "2026-12-19"]);
+
+    setDates("2026-12-20");
+    press();
+    expect(heard.at(-1)).toEqual([]);
+  });
+
   it("clears old results before showing new ones", () => {
     setDates("2026-12-19", "2026-12-21");
     press();

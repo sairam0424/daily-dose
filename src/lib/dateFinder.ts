@@ -121,9 +121,20 @@ export function initDateFinder(
     (link) => link.getAttribute("data-day") ?? "",
   );
 
+  // Lets the reading stack offer to read a range result. Any other outcome
+  // announces an empty range, which withdraws the offer.
+  const announce = (dates: string[]): void => {
+    const ViewEvent = doc.defaultView?.CustomEvent;
+    if (!ViewEvent) return;
+    finder.dispatchEvent(
+      new ViewEvent("digest-range", { bubbles: true, detail: { dates } }),
+    );
+  };
+
   const show = (): void => {
     // Cleared first, so the row lookup below never finds an earlier clone.
     results.replaceChildren();
+    announce([]);
 
     const badDate = badDateText(from, to);
     if (badDate) {
@@ -139,6 +150,7 @@ export function initDateFinder(
     }
     status.textContent = statusText(result);
     results.append(...resultItems(doc, result));
+    if (result.kind === "list") announce(result.dates);
   };
 
   // "submit" covers the button and Enter in a date field, never "change".

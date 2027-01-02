@@ -1,0 +1,67 @@
+---
+// The days just before the latest, set as newspaper columns.
+import type { GistDay } from '../lib/gist.js';
+import DayGist from './DayGist.astro';
+
+interface Props {
+  days: GistDay[];
+}
+
+const { days } = Astro.props;
+---
+
+{days.length > 0 && (
+  <section class="front-pages" id="front-pages" aria-labelledby="front-pages-heading">
+    <h2 id="front-pages-heading">Recent front pages</h2>
+    <p class="front-intro">Three stories from each day that had not run before.</p>
+    <div class="front-columns">
+      {days.map((day) => <DayGist day={day} heading="level3" />)}
+    </div>
+  </section>
+)}
+
+<style>
+  .front-pages {
+    margin: 2.5rem 0 0;
+    scroll-margin-top: 1rem;
+  }
+
+  h2 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    font-weight: 600;
+  }
+
+  .front-intro {
+    margin: 0.15rem 0 0.75rem;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+  }
+
+  /* Newspaper columns: a heavy rule on top, thin rules between. */
+  .front-columns {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    column-gap: 2rem;
+    row-gap: 1.5rem;
+    padding-top: 0.9rem;
+    border-top: 3px double var(--rule);
+  }
+
+  .front-columns > :global(*) {
+    position: relative;
+  }
+
+  @media (min-width: 60rem) {
+    .front-columns > :global(* + *)::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: -1rem;
+      border-left: 1px solid var(--rule);
+    }
+  }
+</style>

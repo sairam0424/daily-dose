@@ -8,9 +8,15 @@ import {
 interface Props {
   month: CalendarMonth;
   latestDate: string;
+  /** Totals for this month; rule-scored stories are not counted. */
+  stats: {
+    digests: number;
+    mustReads: number;
+    best: { date: string; mustReadCount: number } | null;
+  };
 }
 
-const { month, latestDate } = Astro.props;
+const { month, latestDate, stats } = Astro.props;
 const headingId = `month-${month.key}`;
 const monthLabel = `${month.name} ${month.year}`;
 
@@ -36,6 +42,16 @@ const digestTotal = `${month.digests.length} ${month.digests.length === 1 ? 'dig
 
 <section class="month">
   <h3 id={headingId}>{monthLabel}</h3>
+  {stats.digests > 0 && (
+    <p class="month-line">
+      {stats.digests} {stats.digests === 1 ? 'digest' : 'digests'}, {stats.mustReads} must-read.
+      {stats.best && (
+        <Fragment>
+          Most on <a href={`/archive/${stats.best.date}/`} data-astro-prefetch>{formatShortDate(stats.best.date)}</a> ({stats.best.mustReadCount}).
+        </Fragment>
+      )}
+    </p>
+  )}
   <table aria-labelledby={headingId}>
     <thead>
       <tr>{WEEKDAYS.map(([short, full]) => <th scope="col" abbr={full}>{short}</th>)}</tr>
@@ -51,6 +67,7 @@ const digestTotal = `${month.digests.length} ${month.digests.length === 1 ? 'dig
                   href={`/archive/${day.date}/`}
                   data-day={day.date}
                   data-dots={Math.min(day.digest.mustReadCount, MAX_DOTS)}
+                  data-astro-prefetch
                   aria-label={`${day.dayOfMonth} ${monthLabel}: ${countsText(day.digest)}${day.date === latestDate ? ', latest' : ''}`}
                 >
                   <span class="day-number">{day.dayOfMonth}</span>
@@ -67,6 +84,10 @@ const digestTotal = `${month.digests.length} ${month.digests.length === 1 ? 'dig
   {month.digests.length === 0 ? (
     <p class="month-empty">No digests this month.</p>
   ) : (
+    <Fragment>
+    <p class="month-page">
+      <a href={`/archive/month/${month.key}/`}>Read {monthLabel} as front pages</a>
+    </p>
     <details>
       <summary>List {digestTotal} from {monthLabel}</summary>
       <ol class="month-list">
@@ -81,6 +102,7 @@ const digestTotal = `${month.digests.length} ${month.digests.length === 1 ? 'dig
         ))}
       </ol>
     </details>
+    </Fragment>
   )}
 </section>
 
@@ -97,6 +119,18 @@ const digestTotal = `${month.digests.length} ${month.digests.length === 1 ? 'dig
     font-size: 1.15rem;
     font-weight: 600;
     scroll-margin-top: 1rem;
+  }
+
+  .month-line,
+  .month-page {
+    margin: 0 0 0.4rem;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+  }
+
+  .month-page {
+    margin: 0.6rem 0 0;
   }
 
   table {
@@ -155,6 +189,18 @@ const digestTotal = `${month.digests.length} ${month.digests.length === 1 ? 'dig
     background: var(--accent);
     border: 2px solid var(--accent);
     color: var(--accent-ink);
+  }
+
+  /* Chosen in "Pick days": an outline survives forced colours. */
+  a.day.picked {
+    outline: 3px solid var(--accent);
+    outline-offset: 1px;
+  }
+
+  /* Without this the picked outline hides keyboard focus. */
+  a.day.picked:focus-visible {
+    outline: 3px dashed var(--ink);
+    outline-offset: 2px;
   }
 
   a.day::after {

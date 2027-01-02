@@ -1,0 +1,136 @@
+---
+// One month as front pages: every day's headlines, newest first. Complete
+// without JavaScript, so it is also the skimming view on any device.
+import { getCollection } from 'astro:content';
+import DayGist from '../../../components/DayGist.astro';
+import Logo from '../../../components/Logo.astro';
+import PreferenceControls from '../../../components/PreferenceControls.astro';
+import SiteFooter from '../../../components/SiteFooter.astro';
+import Layout from '../../../layouts/Layout.astro';
+import { buildCalendarMonths, formatLongDate, type CalendarMonth } from '../../../lib/archiveCalendar.js';
+import { groupEntriesByDate } from '../../../lib/digestGrouping.js';
+import { isFlagEnabled } from '../../../lib/featureFlags.js';
+import { buildDayGists, monthStats, type GistDay } from '../../../lib/gist.js';
+import { safeJsonLdString } from '../../../lib/jsonLd.js';
+
+interface Props {
+  label: string;
+  days: GistDay[];
+  missed: string[];
+  older: { key: string; label: string } | null;
+  newer: { key: string; label: string } | null;
+}
+
+export async function getStaticPaths() {
+  const groups = groupEntriesByDate(await getCollection('digest'));
+  const gists = buildDayGists(groups);
+  const calendar = buildCalendarMonths(
+    gists.map((day) => ({ ...day, leadTitle: day.headlines[0]?.title ?? '' })),
+  ).filter((month) => month.digests.length > 0);
+  const first = gists.at(-1)?.date ?? '';
+  const latest = gists.at(0)?.date ?? '';
+  const link = (month: CalendarMonth | undefined) =>
+    month ? { key: month.key, label: `${month.name} ${month.year}` } : null;
+
+  return calendar.map((month, index) => ({
+    params: { month: month.key },
+    props: {
+      label: `${month.name} ${month.year}`,
+      days: gists.filter((day) => day.date.startsWith(month.key)),
+      // Gaps inside the archive's own span, not days that have not happened yet.
+      missed: month.weeks
+        .flat()
+        .flatMap((cell) =>
+          cell && !cell.digest && cell.date > first && cell.date < latest ? [cell.date] : [],
+        ),
+      newer: link(calendar[index - 1]),
+      older: link(calendar[index + 1]),
+    },
+  }));
+}
+
+const { month } = Astro.params as { month: string };
+const { label, days, missed, older, newer } = Astro.props as Props;
+const devModeEnabled = isFlagEnabled(import.meta.env.ENABLE_DEV_MODE);
+const { digests, mustReads } = monthStats(days);
+const tagline = `${digests} ${digests === 1 ? 'digest' : 'digests'}, ${mustReads} must-read ${mustReads === 1 ? 'story' : 'stories'}.`;
+const missedDays = missed.map((date) => formatLongDate(date).split(' ').slice(1).join(' '));
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'The Daily Dose', item: new URL('/', Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: 'All digests', item: new URL('/archive/', Astro.site).href },
+    { '@type': 'ListItem', position: 3, name: label },
+  ],
+};
+---
+
+<Layout
+  title={`The Daily Dose — ${label} front pages`}
+  description={`Every daily digest from ${label}: the new stories each day, with their headlines.`}
+  path={`/archive/month/${month}/`}
+>
+  <script type="application/ld+json" set:html={safeJsonLdString(breadcrumbSchema)} />
+  <header class="masthead">
+    <div class="masthead-utility">
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/">&larr; Latest digest</a>
+        <a href="/archive/">All digests</a>
+      </nav>
+      <PreferenceControls devModeEnabled={devModeEnabled} />
+    </div>
+    <hgroup class="masthead-brand">
+      <h1><Logo /> {label}</h1>
+      <p class="tagline">{tagline}</p>
+    </hgroup>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <p class="intro">Each day shows three stories that had not run on an earlier day.</p>
+    {missedDays.length > 0 && (
+      <p class="missed">No digest on {missedDays.join(', ')}.</p>
+    )}
+
+    <div class="day-grid">
+      {days.map((day) => <DayGist day={day} />)}
+    </div>
+
+    <nav class="month-nav" aria-label="Other months">
+      <span>{older && <a href={`/archive/month/${older.key}/`}>Older: {older.label}</a>}</span>
+      <span>{newer && <a href={`/archive/month/${newer.key}/`}>Newer: {newer.label}</a>}</span>
+    </nav>
+  </main>
+
+  <SiteFooter />
+</Layout>
+
+<style>
+  .intro,
+  .missed {
+    margin: 0 0 0.5rem;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+  }
+
+  .day-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+    column-gap: 2rem;
+    row-gap: 2rem;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 3px double var(--rule);
+  }
+
+  .month-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 2.5rem;
+    font-family: var(--font-body);
+  }
+</style>

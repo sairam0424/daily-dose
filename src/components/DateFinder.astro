@@ -26,6 +26,7 @@ const { min, max } = Astro.props;
     <button type="submit" data-find>Show digests</button>
   </form>
   <p class="finder-status" aria-live="polite" data-find-status></p>
+  <button type="button" class="range-read" data-range-read hidden></button>
   <ul class="finder-results" data-find-results></ul>
 </section>
 
@@ -94,6 +95,10 @@ const { min, max } = Astro.props;
     background: var(--accent);
     color: var(--accent-ink);
     cursor: pointer;
+  }
+
+  .range-read {
+    margin: 0.6rem 0;
   }
 
   .finder-status {

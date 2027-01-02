@@ -1,19 +1,25 @@
 ---
 import { getCollection } from 'astro:content';
+import ArchiveSearch from '../../components/ArchiveSearch.astro';
 import DateFinder from '../../components/DateFinder.astro';
 import DigestPreviewCard from '../../components/DigestPreviewCard.astro';
+import FrontPages from '../../components/FrontPages.astro';
 import Logo from '../../components/Logo.astro';
 import MonthCalendar from '../../components/MonthCalendar.astro';
 import PreferenceControls from '../../components/PreferenceControls.astro';
+import ReadingStack from '../../components/ReadingStack.astro';
+import StackTray from '../../components/StackTray.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
 import Layout from '../../layouts/Layout.astro';
 import {
   buildCalendarMonths,
   formatLongDate,
   splitByRecency,
+  type CalendarMonth,
 } from '../../lib/archiveCalendar.js';
 import { groupEntriesByDate } from '../../lib/digestGrouping.js';
 import { isFlagEnabled } from '../../lib/featureFlags.js';
+import { buildDayGists, monthStats } from '../../lib/gist.js';
 import { interestTier } from '../../lib/interestTier.js';
 import { safeJsonLdString } from '../../lib/jsonLd.js';
 
@@ -38,6 +44,9 @@ const days = dateGroups.map((group) => ({
 }));
 const { recent, olderByYear } = splitByRecency(buildCalendarMonths(days));
 const latestGroup = dateGroups.at(0);
+const gists = buildDayGists(dateGroups);
+const statsFor = (month: CalendarMonth) =>
+  monthStats(gists.filter((day) => day.date.startsWith(month.key)));
 const firstDate = dateGroups.at(-1)?.date;
 
 const recentYears = [...new Set(recent.map((month) => month.year))].map((year) => ({
@@ -112,9 +121,15 @@ const breadcrumbSchema = {
           </ul>
         </section>
 
-        <DateFinder min={firstDate} max={latestGroup.date} />
+        <p class="skim-link"><a href="#front-pages">Skim the last three days</a></p>
 
-        <h2>Browse by month</h2>
+        <div class="find-row">
+          <DateFinder min={firstDate} max={latestGroup.date} />
+          <ArchiveSearch />
+        </div>
+
+        <h2 id="browse">Browse by month</h2>
+        <ReadingStack />
         <nav class="month-jump" aria-label="Jump to month">
           {recentYears.map(({ year, months }) => (
             <p>
@@ -135,7 +150,7 @@ const breadcrumbSchema = {
 
         <div class="month-grid">
           {recent.map((month) => (
-            <MonthCalendar month={month} latestDate={latestGroup.date} />
+            <MonthCalendar month={month} latestDate={latestGroup.date} stats={statsFor(month)} />
           ))}
         </div>
 
@@ -146,12 +161,17 @@ const breadcrumbSchema = {
               <summary>Show {months.length} {months.length === 1 ? 'month' : 'months'}</summary>
               <div class="month-grid">
                 {months.map((month) => (
-                  <MonthCalendar month={month} latestDate={latestGroup.date} />
+                  <MonthCalendar month={month} latestDate={latestGroup.date} stats={statsFor(month)} />
                 ))}
               </div>
             </details>
           </section>
         ))}
+
+        <StackTray />
+
+        {/* Below the calendar: picking a date is this page's main job. */}
+        <FrontPages days={gists.slice(1, 4)} />
       </Fragment>
     ) : (
       <p class="empty-state">
@@ -174,7 +194,22 @@ const breadcrumbSchema = {
   }
 
   .latest-digest {
-    margin-bottom: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .skim-link {
+    margin: 0 0 1rem;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+  }
+
+  @media (min-width: 60rem) {
+    .find-row {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      align-items: start;
+      column-gap: 2rem;
+    }
   }
 
   .date-list {

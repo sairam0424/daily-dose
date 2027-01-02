@@ -1,0 +1,66 @@
+---
+// The bar that follows a reader while picking days. Rendered after the
+// calendar, so keyboard order matches the order of use. Wired by
+// ReadingStack.astro's script.
+---
+
+<div class="stack-tray" role="group" aria-label="Picked days" data-stack-tray hidden>
+  <span class="tray-count" data-stack-count></span>
+  <button type="button" class="primary" data-read>Read them</button>
+  <button type="button" data-copy>Copy link</button>
+  <button type="button" data-clear>Clear</button>
+</div>
+
+<style>
+  .stack-tray {
+    font-family: var(--font-body);
+  }
+
+  button {
+    min-height: 2.5rem;
+    padding: 0.3rem 1rem;
+    border: 1px solid var(--accent);
+    border-radius: 4px;
+    background: transparent;
+    color: var(--accent);
+    font: inherit;
+    cursor: pointer;
+  }
+
+  button.primary {
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+
+  /* Leaves the right edge free for the scroll-to-top button. */
+  .stack-tray:not([hidden]) {
+    position: fixed;
+    left: 0.75rem;
+    right: 4.5rem;
+    bottom: 0.75rem;
+    z-index: 40;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    max-width: 34rem;
+    margin-inline: auto;
+    padding: 0.6rem 0.9rem;
+    border: 2px solid var(--accent);
+    border-radius: 8px;
+    background: var(--bg-surface);
+  }
+
+  .tray-count {
+    font-weight: 600;
+  }
+
+  /* Keep the focused element clear of the tray. */
+  :global(html:has([data-stack-tray]:not([hidden]))) {
+    scroll-padding-bottom: 8rem;
+  }
+
+  :global(html:has([data-stack-tray]:not([hidden])) body) {
+    padding-bottom: 7rem;
+  }
+</style>
